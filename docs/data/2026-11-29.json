@@ -1,0 +1,396 @@
+{
+  "updated_at": "2026-11-29 11:20 JST",
+  "date": "2026年11月29日",
+  "headline_summary": "忙しい朝の30秒チェック！主要メディアやエンジニアコミュニティから最新のAI動向・技術アップデートを厳選してお届けします。",
+  "total_count": 30,
+  "categories": [
+    "すべて",
+    "ビジネス・動向",
+    "モデル・技術",
+    "ツール・活用"
+  ],
+  "articles": [
+    {
+      "id": "e3b6e9bf503a",
+      "title": "Claude Code で実際に自動化したタスク10選",
+      "url": "https://qiita.com/NekoByte/items/91162d82bd0a7523abf6",
+      "source": "Qiita (AI)",
+      "published_at": "2026-11-29T11:13:14+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "同じコマンドを毎回手で打ち、コミットメッセージを毎回ゼロから考え、テストが落ちるたびに長いログを目で追う。半年前の自分はそんな作業に毎日30分以上を溶かしていました。重い腰を上げて Claude Code を触り始め、まずは「毎回同じことをしている作業」から順番に任せるよう...",
+      "summary_bullets": [
+        "同じコマンドを毎回手で打ち、コミットメッセージを毎回ゼロから考え、テストが落ちるたびに長い",
+        "半年前の自分はそんな作業に毎日30分以上を溶かしていました",
+        "重い腰を上げて Claude Code を触り始め、まずは「毎回同じことをしている作業」か"
+      ]
+    },
+    {
+      "id": "83d4d05b2f56",
+      "title": "プロンプトの静的解析をブラウザ完結で実装する：5つの柱で採点する監査ツールの作り方",
+      "url": "https://qiita.com/jacksin2003111/items/a1e9620325a2ade52624",
+      "source": "Qiita (AI)",
+      "published_at": "2026-11-29T11:03:08+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "プロンプトの静的解析をブラウザ完結で実装する：5つの柱で採点する監査ツールの作り方 はじめに AIの出力が間違っていたとき、原因はモデルの側にあるとは限りません。多くの場合、プロンプト自体に構造的な欠陥があります。たとえば「事実が足りないのに数値を求めている」「出力形式...",
+      "summary_bullets": [
+        "プロンプトの静的解析をブラウザ完結で実装する：5つの柱で採点する監査ツールの作り方 はじめ",
+        "多くの場合、プロンプト自体に構造的な欠陥があります",
+        "たとえば「事実が足りないのに数値を求めている」「出力形式..."
+      ]
+    },
+    {
+      "id": "d3001de1c746",
+      "title": "ブラウザAI動画プロンプト構造化：Gerador Vídeo IA実践ノート",
+      "url": "https://qiita.com/mryangsd/items/42b8adf21cc219b364a0",
+      "source": "Qiita (AI)",
+      "published_at": "2026-11-29T11:02:44+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "はじめに ブラウザベースのAI動画生成ツール Gerador Vídeo IA（https://geradorvideoia.com/）は、MiniMax H3、Google Veo 3.1、Wan 2.7という3つのモデルを搭載し、ポルトガル語ファーストのインターフェー...",
+      "summary_bullets": [
+        "はじめに ブラウザベースのAI動画生成ツール Gerador Vídeo IA（https"
+      ]
+    },
+    {
+      "id": "bfd34ff198d0",
+      "title": "Générateur Image IA で始める実践プロンプト設計：Seedream/Wan/Qwen対応",
+      "url": "https://qiita.com/mryangsd/items/9c491ffb3ab84f655348",
+      "source": "Qiita (AI)",
+      "published_at": "2026-11-29T11:02:39+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "Générateur Image IA 実践ノート – プロンプト構造・解像度・バッチテスト・クレジット管理 フランス発のブラウザ完結型AI画像・動画スタジオ Générateur Image IA（公式サイト）は、Seedream 5 Pro・Wan 2.7・Qwen ...",
+      "summary_bullets": [
+        "Générateur Image IA 実践ノート – プロンプト構造・解像度・バッチテス"
+      ]
+    },
+    {
+      "id": "5434e9ef6ee9",
+      "title": "戦争、関税…波乱の経済救ったAI投資 ブーム終焉？今後のシナリオ [AIの時代] - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1U2oyVEhkVFYteUhpeFR0alhRSFljbUx0QWxiY1BpTzQxMzE5Nl96VTJqYzlwN3h2Uk04TkRtMmZHczlFYjROejUtNUc0czIxQW9rOTkxbmVMWGNpVjRmUDhSandJQnc?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-29T11:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "戦争、関税…波乱の経済救ったAI投資 ブーム終焉？今後のシナリオ [AIの時代] 朝日新聞",
+      "summary_bullets": [
+        "戦争、関税…波乱の経済救ったAI投資 ブーム終焉",
+        "今後のシナリオ [AIの時代] 朝日新聞"
+      ]
+    },
+    {
+      "id": "9ef5fed80bcc",
+      "title": "意匠性金属板保護フィルムの城山／AI活用ビジネス強化／品質向上、現場の困り事解決 - ニッキンONLINE",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0ZlkzOUhYZ25WQmdhOXlwaFRIOTNwZVpsWUFwZUE5TjdRX3JyRm96WFNLS09ITWhqMHpNTUV4anZYWTZqcmd0cmxBSlllaFlIOE1LX1B3?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-29T11:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "意匠性金属板保護フィルムの城山／AI活用ビジネス強化／品質向上、現場の困り事解決 ニッキンONLINE",
+      "summary_bullets": [
+        "意匠性金属板保護フィルムの城山／AI活用ビジネス強化／品質向上、現場の困り事解決 ニッキン"
+      ]
+    },
+    {
+      "id": "6d3c9554e04a",
+      "title": "AIに揺らぐ韓国 試験での実力・潔白を自ら証明する時代に - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BaTNSY3lCeUhUZ2ZFYThuaEdQUGtBZHgzYXpkRzBtaUppUWVRVngzTEtmdzNXeFZZMlpNbThRX2owUHhjOVEtMm4tUnNEWFozMldzOXFOUGxyekNQZ1UzdnMyeDJSdXBNQnk3aDNuWUtlRnNjcm5UZlQxWm5zbkE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-29T10:54:08+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIに揺らぐ韓国 試験での実力・潔白を自ら証明する時代に Yahoo!ニュース",
+      "summary_bullets": [
+        "AIに揺らぐ韓国 試験での実力・潔白を自ら証明する時代に Yahoo!ニュース"
+      ]
+    },
+    {
+      "id": "7ece958a6cc2",
+      "title": "猛スピードでＡＩロボ開発する中国、このままだと他国は「下請け」に…日本は「負けられない戦い」へ総力戦（読売新聞オンライン） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9la3kxaGpuLWxyVzlDS3BSUXpudW1ucEVKdk9xY0lPZUltUWJCVERkUnZ5ZlVuTkZOMmVhcjJkX0lMeWhWT0VQWGxlc2FfNVlXbFMxLTB6STNhMndaWW9SaG94WXd3bXp0SzA2UlVSSkRPbmpfUmsyM0J5clktcE0?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-29T10:31:32+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "猛スピードでＡＩロボ開発する中国、このままだと他国は「下請け」に…日本は「負けられない戦い」へ総力戦（読売新聞オンライン） Yahoo!ニュース",
+      "summary_bullets": [
+        "猛スピードでＡＩロボ開発する中国、このままだと他国は「下請け」に…日本は「負けられない戦い"
+      ]
+    },
+    {
+      "id": "dde89dada712",
+      "title": "“候補者と別人”AI選挙ポスターが尼崎市議補選で物議も罰則なし 「写真と本人の照合さえ不要」公選法の空白…元市議弁護士が解説 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRbFV6RHNpb1JrU01jNXd6RGVjUjBERGEtcDg4a1dmaGJGUllidWRibkNKS3BZVkNIQy1LVnpCTlJTSnFuUFhtcEJmbXZ5T3FfblQyaGo4aThzdW1KczJSVktmQ2R1U25hNkNaMUlod2ZjbGhaSDh2cHlvSlFRMEk?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-29T10:20:01+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "“候補者と別人”AI選挙ポスターが尼崎市議補選で物議も罰則なし 「写真と本人の照合さえ不要」公選法の空白…元市議弁護士が解説 Yahoo!ニュース",
+      "summary_bullets": [
+        "“候補者と別人”AI選挙ポスターが尼崎市議補選で物議も罰則なし 「写真と本人の照合さえ不要"
+      ]
+    },
+    {
+      "id": "6f35e33b6046",
+      "title": "自律型AI実装で工場高度化、アマダ・日立製作所が協業（ニュースイッチ） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BbnV5U29jako0SzYtc2t3OW5SQThCSGQxOXB4bGQ1TW5NZGVPNUUxTTJxOE1Ec0xWdGdqUTdOMXhBS2drRzIxS1FMUlNFMV8yYmZrbFNHQ0l6S3dRYmJTVXNqOWdHUjVyOVVSU01lS1BiRFh2dDJaTGQ5QVJmNFE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-29T10:19:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "自律型AI実装で工場高度化、アマダ・日立製作所が協業（ニュースイッチ） Yahoo!ニュース",
+      "summary_bullets": [
+        "自律型AI実装で工場高度化、アマダ・日立製作所が協業（ニュースイッチ） Yahoo!ニュー"
+      ]
+    },
+    {
+      "id": "30b3384f2ee7",
+      "title": "「AIを使い始めたきっかけは、自分の仕事がなくなるという危機感」それでも又吉直樹がAIを「小説の執筆」に使わない理由 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsWWVlWWxhRDNWTGhfV2VqSno1bHE0Y25SOEhIa3hMbDZscUtpZ1VJTU1pMUJJbk42Q2paU0tvT3BPa2ZReWlGQVlTSUtyMzZMQlFJUGd6TERiWEVPQ3BCVlgwdGxybTNBY1E4S1JZSzgtYlV4QmFDNi13VllJSE0?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-29T10:12:16+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "「AIを使い始めたきっかけは、自分の仕事がなくなるという危機感」それでも又吉直樹がAIを「小説の執筆」に使わない理由 Yahoo!ニュース",
+      "summary_bullets": [
+        "「AIを使い始めたきっかけは、自分の仕事がなくなるという危機感」それでも又吉直樹がAIを「"
+      ]
+    },
+    {
+      "id": "e0c9db749ff4",
+      "title": "「超知能AIが誕生すれば99.99％の確率で人類は滅ぶ」 20歳の現役東大生がAIの開発停止を訴える切実な理由（デイリー新潮） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxMHJaQ2p1ajhtajRCdlBVZVhnMlNTUTRJRGI4cHc4bGhvNDZEOW9VNHd1V0V5b0ZNWERkMVNzWW56d1JsT1lrWTA0eC1QekRSeGNiMFpJcHZaSU83MnBKald4SXRCVzlDQnVlREMzM3JQSnF0TEwtTmhWWFJlelE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-29T10:01:05+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "「超知能AIが誕生すれば99.99％の確率で人類は滅ぶ」 20歳の現役東大生がAIの開発停止を訴える切実な理由（デイリー新潮） Yahoo!ニュース",
+      "summary_bullets": [
+        "「超知能AIが誕生すれば99.99％の確率で人類は滅ぶ」 20歳の現役東大生がAIの開発停"
+      ]
+    },
+    {
+      "id": "f65b67c86dde",
+      "title": "「AI配当」はまだ小さい ― Stripe CFOが語る投資成果と全社業務の再設計【Singapore FinTech Festival 2026 海外現地レポート⑥】 - グッドウェイ",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBRZGt3OFFDYlBUTTRvSUF3NFlzYTJFMXRmVFRmNEhfaW90ZEZ5ZkswRkh4cDdMR1VRUUJicGlWR3VNZVA1Tkszc0xB?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-29T09:58:45+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "「AI配当」はまだ小さい ― Stripe CFOが語る投資成果と全社業務の再設計【Singapore FinTech Festival 2026 海外現地レポート⑥】 グッドウェイ",
+      "summary_bullets": [
+        "「AI配当」はまだ小さい ― Stripe CFOが語る投資成果と全社業務の再設計【Sin"
+      ]
+    },
+    {
+      "id": "42af80164454",
+      "title": "SKのK-AIアライアンス、100社・合算価値100兆ウォンを目指す - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DWWtMYjBzMkRVWFVqcDk5Tk45YmtLeDlkcS1CWXFPeXdEZHlNVFpZM0hiTmpBNGw0cWhWb2hSWlRtczZ4OWRxT1N2SzhvdHhUdk1URDh2akVMNzVIOFpfYUh2V3ZBdTNYXzAzVkFqVmRwYmZv?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-29T09:55:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "SKのK-AIアライアンス、100社・合算価値100兆ウォンを目指す BigGo ファイナンス",
+      "summary_bullets": [
+        "SKのK-AIアライアンス、100社・合算価値100兆ウォンを目指す BigGo ファイナ"
+      ]
+    },
+    {
+      "id": "341dbd2495e3",
+      "title": "「AIは漫画を描けるようになりますか？」→「島耕作」を生んだ弘兼憲史の結論が深すぎた…（ダイヤモンド・オンライン） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjNVNubjZkemNQa1REV3ppWE5LSDNoZjdyakhMeE8xRGNRaWZLNEt5Z016a0JIMEJiM01sR21xU1pwTk5HSmpGY19rQmtRenhlZ2FqTXpPcGczbFJ0bW5EVHd1SmhPZ0hpM0NsSzQzU0trNkdRcEtVMHprYU5MVk0?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-29T09:00:34+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "「AIは漫画を描けるようになりますか？」→「島耕作」を生んだ弘兼憲史の結論が深すぎた…（ダイヤモンド・オンライン） Yahoo!ニュース",
+      "summary_bullets": [
+        "「AIは漫画を描けるようになりますか",
+        "」→「島耕作」を生んだ弘兼憲史の結論が深すぎた…（ダイヤモンド・オンライン） Yahoo!"
+      ]
+    },
+    {
+      "id": "ec2c6c1294a2",
+      "title": "Playwright MCPのトークン消費を55%〜95%削減する軽量ブラウザMCPサーバー「Agent First Browse」",
+      "url": "https://zenn.dev/sandeepai369/articles/1f765c8175cc9d",
+      "source": "Zenn (AI)",
+      "published_at": "2026-11-29T08:33:29+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "Claude Code や Cursor で標準の Playwright MCP を使っていると、1ページ読み込むだけでアクセシビリティツリーやDOMが数万トークンに達し、コンテキスト制限やAPIコストが一気に膨らむ問題があります。 この課題を解決するために開発した、Python + Playwright 製のオープンソースブラウザMCPサーバー兼自律エージェント Agent First Browse（Apache-2.0）を紹介します。 GitHub: PyPI: 従来のブラウザエージェントは",
+      "summary_bullets": [
+        "Claude Code や Cursor で標準の Playwright MCP を使って",
+        "この課題を解決するために開発した、Python + Playwright 製のオープンソー",
+        "GitHub: PyPI: 従来のブラウザエージェントは"
+      ]
+    },
+    {
+      "id": "6e3f7e0f0d9f",
+      "title": "「もう研究に意味はないのか」…AIが未解決問題を次々突破、数学の若手研究者たちが抱く絶望とリーダー層への怒り - Business Insider Japan",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdDFyQW8ydUM3R0VfWkFCM0l6TF84QlhuVE9TblhXbkdpNjRKZjZHREJndktBWHg0WnhyYUNCMlp4cEhKZmRBOTVLbDQ5VFBtVkFMY3JwZWd2QUg1Z3E1UllGRmtyOVdHRXZKaVhqZkpqdW1XelNVUzdXbHRITk9vdW5HU0ctNFc4ZzJBdV9TVW5rN1YwRWo0cTk1UDl0QUU?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-29T08:30:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "「もう研究に意味はないのか」…AIが未解決問題を次々突破、数学の若手研究者たちが抱く絶望とリーダー層への怒り Business Insider Japan",
+      "summary_bullets": [
+        "「もう研究に意味はないのか」…AIが未解決問題を次々突破、数学の若手研究者たちが抱く絶望と"
+      ]
+    },
+    {
+      "id": "02ef959557ee",
+      "title": "｢AIを学べば月収24万円｣のはずがカモに…習近平政権の国策で中国各地に広がる\"怪しいAI講座\"の実態 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ORVFnOHZpUWltdjVrWFpMZzhLTl91VlFxejdMUWlJck1JWWoycGt5WFpNTERIakQyWmxTU3I3bDF5cnBfS08zd2h2TWpYdVhjaktVdHpTWjlHeDYwWEtrcE1JaldMWFpXQkQ5QkY1a1lfek1nS1FnaTItZW11YVE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-29T08:15:36+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "｢AIを学べば月収24万円｣のはずがカモに…習近平政権の国策で中国各地に広がる\"怪しいAI講座\"の実態 Yahoo!ニュース",
+      "summary_bullets": [
+        "｢AIを学べば月収24万円｣のはずがカモに…習近平政権の国策で中国各地に広がる\"怪しいAI"
+      ]
+    },
+    {
+      "id": "34f47335380a",
+      "title": "ルールを増やすな、検証を自動化しろ",
+      "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-11-29T08:03:37+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "CLAUDE.mdの一番目立つ場所に「xxx/api/drizzle/配下のSQLは絶対に編集しないこと」と書いた日の夜、私はClaude Codeに修正を頼んで、コーヒーを淹れに席を立ち、数分後に戻ると、画面には 「0001.sqlを直接書き換えて直しました」 という無邪気なAIからの報告が表示されていました。 それを見た瞬間カッとなりましたが...",
+      "summary_bullets": [
+        "CLAUDE.mdの一番目立つ場所に「xxx/api/drizzle/配下のSQLは絶対に",
+        "それを見た瞬間カッとなりましたが..."
+      ]
+    },
+    {
+      "id": "9af356e08be7",
+      "title": "親子で話す時間がない、そこへAIが来た 失われる「面倒な対話」 - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUUFV6V2dHMUFZMkhrUHAtV19WeTZmRG9TanZRcFNYY3FWLVNKenItVVVFV3JzOTBDVVl6MTQzQVVXbmk5WnZoU1BPTEh1LVF2VjNGRFg2R3U5RVE1czVjRnVYSzZKdHc?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-29T08:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "親子で話す時間がない、そこへAIが来た 失われる「面倒な対話」 朝日新聞",
+      "summary_bullets": [
+        "親子で話す時間がない、そこへAIが来た 失われる「面倒な対話」 朝日新聞"
+      ]
+    },
+    {
+      "id": "16d0c4a462a2",
+      "title": "Claude Codeで業務ツールを作る進め方：設計→テスト→実行と、AIの安全確認で止まった3つの操作",
+      "url": "https://zenn.dev/andyailab/articles/8dd03d9410102f",
+      "source": "Zenn (AI)",
+      "published_at": "2026-11-29T07:44:35+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "テストは通るのに、本番で外部APIを呼んでしまう。やり直しが増えるのは、この場面から。 AIに「このファイルを消してもいいですか」と聞かれて、手が止まった。この記事は、Claude Codeを使って実務用の小さなツール群（note原稿の生成・入力、画像生成、宣伝文作成など）を1〜2日で作った記録です。うまくいった進め方と、AI側の安全確認で操作が止められた場面、その後どう設計を変えたかをまとめます。 ■ 対象読者 Claude Codeで、業務用のスクリプトを作り始めた方 AIに任せた結果、既存",
+      "summary_bullets": [
+        "テストは通るのに、本番で外部APIを呼んでしまう",
+        "やり直しが増えるのは、この場面から",
+        "AIに「このファイルを消してもいいですか」と聞かれて、手が止まった"
+      ]
+    },
+    {
+      "id": "c00c25885598",
+      "title": "AIクラウド株急落で露呈、「資金調達バブルの転換点」と数兆円規模の債務 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IejVUZEZUTTY4b096dDRGY0JVT3JPcEFTXy14MjN2X19UaUhEMGZJWmFucXNrd1JXT3lTejRMSkZZZmlHcHpoSnFKR29yYmFhWXY0S25iS3B6cTk4UUYyQTlzYmNfMEgzcy0tdzBLSVY4d0Z4UDlkM08yTGhHdlE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-29T07:30:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIクラウド株急落で露呈、「資金調達バブルの転換点」と数兆円規模の債務 Yahoo!ニュース",
+      "summary_bullets": [
+        "AIクラウド株急落で露呈、「資金調達バブルの転換点」と数兆円規模の債務 Yahoo!ニュー"
+      ]
+    },
+    {
+      "id": "dc64b330b66c",
+      "title": "HNSWベクトル検索: 20,000本のうち96%をスキップする仕組み",
+      "url": "https://zenn.dev/systemdesignsim/articles/how-search-skips-96-percent-of-vectors",
+      "source": "Zenn (AI)",
+      "published_at": "2026-11-29T07:25:45+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "本記事は System Design Simple の英語記事の日本語版です。原文: HNSWベクトル検索は、「このクエリにいちばん近いベクトルはどれか」に、クエリとすべてのベクトルを比べることなく答えます。近いベクトル同士を結んだ層状のグラフを歩き、結果リストが埋まって、まだ調べていない候補のうちいちばん近いものが、保持している最悪の結果より遠くなったら止めます。代償として、答えは近似です。私たちのラボでは20,000本の合成ベクトルで、このダイヤルがrecallを0.750から0.944へ動",
+      "summary_bullets": [
+        "本記事は System Design Simple の英語記事の日本語版です",
+        "原文: HNSWベクトル検索は、「このクエリにいちばん近いベクトルはどれか」に、クエリとす",
+        "近いベクトル同士を結んだ層状のグラフを歩き、結果リストが埋まって、まだ調べていない候補のう"
+      ]
+    },
+    {
+      "id": "fc4faf50f586",
+      "title": "生成文章の類似性評価するROUGE-L",
+      "url": "https://zenn.dev/yoshinn/articles/recall_oriented_understudy",
+      "source": "Zenn (AI)",
+      "published_at": "2026-11-29T07:02:26+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "LLMが生成した文章をお手本に、正確にお手本通りの文章を生成したいケースがあります。 これは間に余分な語があっても、私、読む、図書館で、のように文章の重要な語が思ったように並んでいてというケースで、語順の影響を受けやすい言語で特に重要です。 こんな時に生成文章の品質を評価する指標として ROUGE-L なる指標があります。 ROUGE-L（Recall-Oriented Understudy for Gisting Evaluation - Longest Common Subsequence）",
+      "summary_bullets": [
+        "LLMが生成した文章をお手本に、正確にお手本通りの文章を生成したいケースがあります",
+        "これは間に余分な語があっても、私、読む、図書館で、のように文章の重要な語が思ったように並ん",
+        "こんな時に生成文章の品質を評価する指標として ROUGE-L なる指標があります"
+      ]
+    },
+    {
+      "id": "a0e31fc87b0c",
+      "title": "エヌビディアを巡る米中AI開発競争―先端半導体の対中輸出規制と中国の半導体国産化・AI学習の効率化 #エキスパートトピ - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSzRZX3ZnU0pBMWE1MWF6WVRJcXZIaUtfSjJFUEpOd2F5MXk4WURVUG9HUk1UREZpQXJfR1hnMzBUSlBNMEF3UmhOdkFzX195UWJjWElwQzBxSllKREFJSVFtdEdlNmJoVEJYT1AwRkF3dkUwTG5qazlucHlHRW5MVEh2b1NJcjJZ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-29T07:00:50+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "エヌビディアを巡る米中AI開発競争―先端半導体の対中輸出規制と中国の半導体国産化・AI学習の効率化 #エキスパートトピ Yahoo!ニュース",
+      "summary_bullets": [
+        "エヌビディアを巡る米中AI開発競争―先端半導体の対中輸出規制と中国の半導体国産化・AI学習"
+      ]
+    },
+    {
+      "id": "afe9367fd004",
+      "title": "YAPC に触発されて、一晩でプログラミング言語「Yuzu」を作った",
+      "url": "https://zenn.dev/kosei28/articles/yapc-tokyo-2026-yuzu",
+      "source": "Zenn (AI)",
+      "published_at": "2026-11-29T07:00:06+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "YAPC::Tokyo 2026 の Day 1 に参加した夜、プログラミング言語を作りました。名前は Yuzu です。 気づけば Day 2 の朝になっていますが、ひとまず言語仕様のコア機能が一通り動くところまでたどり着きました。せっかくなので、熱が冷めないうちに記事にしておくことにしました。 きっかけは、Day 1 の夕方に聴いたDan Kogai さんのセッション「Do we need (any more) computer languages?」でした。 AI 時代に新しい言語は必要なの",
+      "summary_bullets": [
+        "YAPC::Tokyo 2026 の Day 1 に参加した夜、プログラミング言語を作りま",
+        "名前は Yuzu です",
+        "気づけば Day 2 の朝になっていますが、ひとまず言語仕様のコア機能が一通り動くところま"
+      ]
+    },
+    {
+      "id": "6b6b4a6cbf31",
+      "title": "若者が就活本音トーク！「生成ＡＩがフィルター」「採用ページの更新頻度」…長岡商工会議所でセミナー - 新潟日報",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sb0NEYmxVS3FiSW05VE85OGlOTXhvYXBQRUhVTVRCWl9peXdBdjl5SGVxempyM3ljZF9wcl9sV3FXUkl3dlpGeGRvNFdyQ2dFS2ZlVWMtVGpfNWVfa0E?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-29T07:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "若者が就活本音トーク！「生成ＡＩがフィルター」「採用ページの更新頻度」…長岡商工会議所でセミナー 新潟日報",
+      "summary_bullets": [
+        "若者が就活本音トーク",
+        "「生成ＡＩがフィルター」「採用ページの更新頻度」…長岡商工会議所でセミナー 新潟日報"
+      ]
+    },
+    {
+      "id": "04cb718ba07e",
+      "title": "Museを1週間使ってみた — 便利だったこと、微妙だったこと",
+      "url": "https://zenn.dev/soranote/articles/a5b30d0aeddd12",
+      "source": "Zenn (AI)",
+      "published_at": "2026-11-29T06:32:48+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "最近、Museを使い始めました。1週間ほど経ったので、実際にやってみて便利だったことと、ちょっと微妙だったことをまとめてみます。 最初は正直、「また新しいAIか」くらいに思ってました。でも、使ってみるとチャットで話すだけのAIとはちょっと違ってて、気づいたら毎日開いてます。 一番使ってるのは、メールの整理です。 たまったメールを「大事なものだけ教えて」と頼むと、宣伝や通知を飛ばして、返事が必要なものだけをまとめてくれます。自分で一件ずつ開かなくていいのが、地味に楽です。 次によく使うのは、予定の",
+      "summary_bullets": [
+        "最近、Museを使い始めました",
+        "1週間ほど経ったので、実際にやってみて便利だったことと、ちょっと微妙だったことをまとめてみ",
+        "最初は正直、「また新しいAIか」くらいに思ってました"
+      ]
+    },
+    {
+      "id": "674a1baa63a5",
+      "title": "楽天証券の情報漏えいに〝生成AIが追い打ちをかける〟 詐欺の準備期間は数か月から数日に短縮される - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdUl1TkFORmM0VW1OWTVBZkkzZFE4Q2Zqd0dtY0VpeWhnZW9BQUI5WVRtNUhJdXlYZ0w5YmNBdkVIMjMwQmJyempObDhwcFM2YjR3el9Rd1VnTmRtSVN6M0hFYUx5eEhvak80MjBIZmZrZXZqQmhQWHlsOFpDeDZmbm1BYUdaRFkx?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-29T06:27:55+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "楽天証券の情報漏えいに〝生成AIが追い打ちをかける〟 詐欺の準備期間は数か月から数日に短縮される Yahoo!ニュース",
+      "summary_bullets": [
+        "楽天証券の情報漏えいに〝生成AIが追い打ちをかける〟 詐欺の準備期間は数か月から数日に短縮"
+      ]
+    },
+    {
+      "id": "e3797a1de5e4",
+      "title": "「まだ人間が分析してるの？」の背景: AIの傾きと、分析する仕事のゆくえ",
+      "url": "https://zenn.dev/laiken/articles/20261129-still-human-analysis",
+      "source": "Zenn (AI)",
+      "published_at": "2026-11-29T06:20:56+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "この記事は、LTの準備でAIと交わした議論の記録をもとに、AIがまとめたものです。数値は2026年11月21日時点の調査に基づきます。 2026年11月28日、Tableau巣鴨会というイベントで「まだ人間が分析してるの？」というLTをした。その準備で11月1日からChatGPTと議論を始め、11月15日から23日までの構成の見直しを経て、主題そのものが一度入れ替わった。 この記事では、その議論を論点ごとに並べ直す。結論だけでなく、途中で撤回した案や、その理由も残す。LTでは問いを一つ提示するこ",
+      "summary_bullets": [
+        "この記事は、LTの準備でAIと交わした議論の記録をもとに、AIがまとめたものです",
+        "数値は2026年11月21日時点の調査に基づきます",
+        "2026年11月28日、Tableau巣鴨会というイベントで「まだ人間が分析してるの"
+      ]
+    }
+  ]
+}
