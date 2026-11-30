@@ -1,0 +1,393 @@
+{
+  "updated_at": "2026-11-30 11:47 JST",
+  "date": "2026年11月30日",
+  "headline_summary": "忙しい朝の30秒チェック！主要メディアやエンジニアコミュニティから最新のAI動向・技術アップデートを厳選してお届けします。",
+  "total_count": 30,
+  "categories": [
+    "すべて",
+    "ビジネス・動向",
+    "モデル・技術",
+    "ツール・活用"
+  ],
+  "articles": [
+    {
+      "id": "4317c455742f",
+      "title": "AIエージェントを利用するエンドポイント向けセキュリティサービスを提供開始 リスクの可視化・制御で、企業の安全なAI活用を支援 - ＪＢＣＣホールディングス株式会社",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WMVJLby14RXJUODhvU0J4Wl9NU2JGNlNVaThFd1JSVHZ1ZGhBa2FfT0NYTDRhZHN3NWhRLUJJYXlWOUVWLXRPNk1iSTNTMUppdWd2RU9pVWhiU1VwLUk3TnRn?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-30T11:33:05+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIエージェントを利用するエンドポイント向けセキュリティサービスを提供開始 リスクの可視化・制御で、企業の安全なAI活用を支援 ＪＢＣＣホールディングス株式会社",
+      "summary_bullets": [
+        "AIエージェントを利用するエンドポイント向けセキュリティサービスを提供開始 リスクの可視化"
+      ]
+    },
+    {
+      "id": "ae7af8ba8d85",
+      "title": "明日12月1日からGemini 4が2倍、GPT-5.6 Solのプロモも今日まで — AI API料金の変わり目と今日やること",
+      "url": "https://qiita.com/svcpricewatch/items/42e6c81de700e03575d4",
+      "source": "Qiita (AI)",
+      "published_at": "2026-11-30T11:32:02+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "はじめに：料金の変わり目が、今日と明日に集中している AI APIの料金は、静かに書き換わります。とくに気をつけたいのが「発効日つき」の変更で、発表された日ではなく、切り替わる日にコストへ効いてきます。 今日2026年11月30日と明日12月1日は、その切り替わりが2つ重...",
+      "summary_bullets": [
+        "はじめに：料金の変わり目が、今日と明日に集中している AI APIの料金は、静かに書き換わ",
+        "とくに気をつけたいのが「発効日つき」の変更で、発表された日ではなく、切り替わる日にコストへ",
+        "今日2026年11月30日と明日12月1日は、その切り替わりが2つ重..."
+      ]
+    },
+    {
+      "id": "89d53be68516",
+      "title": "SQLiteのWALでDB本体だけコピーすると行が欠ける理由",
+      "url": "https://qiita.com/hironakamura_ai/items/4de799599acf45a4f4c8",
+      "source": "Qiita (AI)",
+      "published_at": "2026-11-30T11:29:29+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "手元のSQLiteで2件目をコミットしてから eval.db をコピーしたら、コピー先は普通に開けたのに、結果が1件しか入っていなかった。PRAGMA integrity_check は ok。評価ジョブが回っている間にDBを回収するなら、自分はここでファイルコピーをやめて...",
+      "summary_bullets": [
+        "手元のSQLiteで2件目をコミットしてから eval.db をコピーしたら、コピー先は普",
+        "PRAGMA integrity_check は ok",
+        "評価ジョブが回っている間にDBを回収するなら、自分はここでファイルコピーをやめて..."
+      ]
+    },
+    {
+      "id": "6c9eb44d268a",
+      "title": "今週の AI 技術書：新刊 5 冊・近日発売 3 冊（11/30）",
+      "url": "https://qiita.com/ai_shinkan/items/d80eaf345d0086abdf8c",
+      "source": "Qiita (AI)",
+      "published_at": "2026-11-30T11:22:55+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "AI・LLM を扱う技術書の新刊を毎週まとめています。出版社が公開している内容紹介と目次をもとに、扱っているテーマと向いている読者を一冊ずつ書いています。 2026年11月30日時点の情報です。 新刊 因果機械学習入門 意思決定のための因果推論と機械学習 著者：...",
+      "summary_bullets": [
+        "AI・LLM を扱う技術書の新刊を毎週まとめています",
+        "出版社が公開している内容紹介と目次をもとに、扱っているテーマと向いている読者を一冊ずつ書い",
+        "2026年11月30日時点の情報です"
+      ]
+    },
+    {
+      "id": "bd272b208c7b",
+      "title": "あえて抽象度を下げる技術選定",
+      "url": "https://qiita.com/maskot1977/items/b093bdbc46fa20fa1b7f",
+      "source": "Qiita (AI)",
+      "published_at": "2026-11-30T11:16:57+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "提供されているソース群は、単なる個別技術の解説にとどまらず、「現代のソフトウェア開発におけるAIとの協働」「堅牢な認証・セキュリティ対策の実装」「クラウド・インフラ基盤の最適な選定」「低レイヤー技術への探究」「データ構造とナレッジの体系化」 という、実務開発者が直面する極...",
+      "summary_bullets": [
+        "提供されているソース群は、単なる個別技術の解説にとどまらず、「現代のソフトウェア開発におけ"
+      ]
+    },
+    {
+      "id": "2eec1e6bfc69",
+      "title": "大和総研、大和証券での活用実績を有するAI音声認識・要約システム「Daiwa Speech Assistant」を京都銀行に導入 - 大和総研",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03cUt5M3lMYmRXeS10LUpiNGFwR3hZanlBdjF0cUdubG5Gc0lHNS1iR2JUN1pmQ2JZVS16dHFDcEF0ODVtUVFibVBBNUFXakhYdFBSa25kVU5mZTFUT3BV?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-30T11:11:56+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "大和総研、大和証券での活用実績を有するAI音声認識・要約システム「Daiwa Speech Assistant」を京都銀行に導入 大和総研",
+      "summary_bullets": [
+        "大和総研、大和証券での活用実績を有するAI音声認識・要約システム「Daiwa Speech"
+      ]
+    },
+    {
+      "id": "7dbe73ce945f",
+      "title": "2027年、AIは3年分の進化を遂げる――元OpenAI研究者が示した根拠 - 株式会社エクサウィザーズ",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQZFdKUEtvSmlJSW1aOWtmMG9OSkwyUHNXQjExMDFjWmFqUWFldjc4RWh1WlZBeXNpTFg0alNsV1dRTWRrSXRSUnJEWVZ5elhybUU0ek56MzF0NzNFYWFtUWsxeGF3VDdK?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-30T11:07:08+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "2027年、AIは3年分の進化を遂げる――元OpenAI研究者が示した根拠 株式会社エクサウィザーズ",
+      "summary_bullets": [
+        "2027年、AIは3年分の進化を遂げる――元OpenAI研究者が示した根拠 株式会社エクサ"
+      ]
+    },
+    {
+      "id": "03ad0f4c3123",
+      "title": "AIで広報の常識が変わった!!「選ばれる会社」は何をどう発信しているのか？ 満足度10点満点中9.5点の人気広報PR講座が全面リニューアル！ - KADOKAWAグループ ポータルサイト",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWHN3dklodDJybXlmRmRwcV8zblN1eWp4RU5pdWQ3UVNuMlE5TUlmVHRTM3E2ODhOTHNVSFVSVnI5ZDZOc3hpOUVJR2gyd2Z4eDk3MXg4enpGejhBQ2dJQ1otUmphZ18wRnppeEVabHp0Q3NNT083a1ZHa2hoZndTVkZiWHc?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-30T11:03:38+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIで広報の常識が変わった!!「選ばれる会社」は何をどう発信しているのか？ 満足度10点満点中9.5点の人気広報PR講座が全面リニューアル！ KADOKAWAグループ ポータルサイト",
+      "summary_bullets": [
+        "AIで広報の常識が変わった!!「選ばれる会社」は何をどう発信しているのか",
+        "満足度10点満点中9.5点の人気広報PR講座が全面リニューアル",
+        "KADOKAWAグループ ポータルサイト"
+      ]
+    },
+    {
+      "id": "4c1f68734e2c",
+      "title": "受講者94％が「業務で活用できる」と回答 『ビルスピアカデミー』、AIエージェント活用人材の育成ポイントをまとめた 無料ホワイトペーパーを公開 - PERSOL INNOVATION",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HTWJ4c1ZWQjBkWEM3RmhLLVR2VVREQUtBdlBiMjJ1T2ZFSERxZXZxbGxhLVEwck5vUzA5QmRGbHU0RDBkT0NEX25SV0JBNnFYQmJWbnROY3A2dUJKN2xta1Bn?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-30T11:02:42+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "受講者94％が「業務で活用できる」と回答 『ビルスピアカデミー』、AIエージェント活用人材の育成ポイントをまとめた 無料ホワイトペーパーを公開 PERSOL INNOVATION",
+      "summary_bullets": [
+        "受講者94％が「業務で活用できる」と回答 『ビルスピアカデミー』、AIエージェント活用人材"
+      ]
+    },
+    {
+      "id": "22af98dc88f0",
+      "title": "Microsoft Copilot を起点に、AI ネイティブ企業への進化を目指すアライドテレシス - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcXl6akE4QW05anVva2hrMzZuSmRwOUdxNlpMTU5iSThwcEx5M1VLeHJwYTJXaWhRM0hQcXVTdXZsejkwamd3aGEzQTZFRjZHT1E1d0txSEVCd0FXTWN4V1pzVmxfWWlzTjgxZGpTdm1OMDItcWZ0MmJ0RzE3S1hQbjBhR3NjM1ZISWc?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-30T11:01:10+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "Microsoft Copilot を起点に、AI ネイティブ企業への進化を目指すアライドテレシス Microsoft",
+      "summary_bullets": [
+        "Microsoft Copilot を起点に、AI ネイティブ企業への進化を目指すアライド"
+      ]
+    },
+    {
+      "id": "759aeef3ecda",
+      "title": "エージェント時代のAIガバナンス ～経営・プロセス・技術の3層ガードレールによる攻めと守りの両立～｜ウェビナー開催レポート - Nomura Research Institute (NRI)",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02TnI1bEplMHpJUVU2VTV4ZWtNVXhCSlU1T09iaGtKNDVCbVFqSWd6Y29xNVV3MXdiaFo0TFVnQ3lDck14bDNKMGRpYmJGbHJhMDFTNmgtWmlnMzRrSm56N0gwTnZxTkREUUE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-30T11:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "エージェント時代のAIガバナンス ～経営・プロセス・技術の3層ガードレールによる攻めと守りの両立～｜ウェビナー開催レポート Nomura Research Institute (NRI)",
+      "summary_bullets": [
+        "エージェント時代のAIガバナンス ～経営・プロセス・技術の3層ガードレールによる攻めと守り"
+      ]
+    },
+    {
+      "id": "0acf6a8d1990",
+      "title": "Ｏｒｃｈｅｓｔｒａ Ｈｏｌｄｉｎｇｓ[6533]：デジタルアイデンティティ、AIネイティブなマーケティングの実現に向け、AIオーケストレーション型ワークスペース「Forte.Workspace」の提供を開始 2026年11月30日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTm9ZcnluaUFhcldrcWNlQ3BrLUo2TXdPbmNCZG9fSGpJM3BfOVNBX2N4ejRZSk1IVmtYaHgwUjRGY2x6UFNGSEJGMjdSMHNTQjk2QXNVVVppMHFkODdNSFZjQ0ZGcWxMUllQeVBzSjF4NnI4LVpXaW5DeEFMSHhNWmF5Z2NVXzNHbWJLOERXazFoSVZtSS1kRU0yTDU2OGdqVmppWXBGbUVTSUxDWG5RTTNsdFdvX1dHQS0xdVA0dzRDNDNXV2llSUNRc3A?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-30T11:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "Ｏｒｃｈｅｓｔｒａ Ｈｏｌｄｉｎｇｓ[6533]：デジタルアイデンティティ、AIネイティブなマーケティングの実現に向け、AIオーケストレーション型ワークスペース「Forte.Workspace」の提供を開始 2026年11月30日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
+      "summary_bullets": [
+        "Ｏｒｃｈｅｓｔｒａ Ｈｏｌｄｉｎｇｓ[6533]：デジタルアイデンティティ、AIネイティブ"
+      ]
+    },
+    {
+      "id": "4cf6a220ea4b",
+      "title": "オプテックスグループ[6914]：シーシーエスとHPCシステムズ、AI外観検査の課題解決に向けた協業を強化 2026年11月30日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSzhEOG5CekxOS2xxMTNqZndTT3g3NTVmczBzS2cwMU9NbExseE9KOF9aekN2bUVyUXV3cDh1ZzdNWGhsNmhOWmZRcG8zV0JOSjlmWlZMWjN1bEJEellqLW5pYnJ0RG55SjZGNTJqQnJOSmVvcGJBVjhneENZVGU1VUF6bEMyX2ZSY2lobGFEY204Tm5IN0VOdE5GLVh5eUdfTW1OSDdnOVhwOEJaZ0pDeXFPWXVsYXl6anp2M3pQS0JTaVVQT0lVZkNkS2k?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-30T11:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "オプテックスグループ[6914]：シーシーエスとHPCシステムズ、AI外観検査の課題解決に向けた協業を強化 2026年11月30日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
+      "summary_bullets": [
+        "オプテックスグループ[6914]：シーシーエスとHPCシステムズ、AI外観検査の課題解決に"
+      ]
+    },
+    {
+      "id": "6658066937e3",
+      "title": "MSI社製、NVIDIA RTX Spark™を搭載するウルトラコンパクトPC「EdgeMesa N AI+ X」シリーズを発表 - 株式会社アスク",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kNmVSMWNrYklDTTJmQkl6WFRKMjZ1azBLMzg2b3RZWE5VWEpTUk5NXzlTQzB1UGJLQlBWYkh1bm5hX0FRbVRaaFF5WG81dFFGZFE3a1pFWTQ1R1A1dzMtU2JlSHNZRFVwRFVrbGhvMEtFRDl2?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-30T10:56:48+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "MSI社製、NVIDIA RTX Spark™を搭載するウルトラコンパクトPC「EdgeMesa N AI+ X」シリーズを発表 株式会社アスク",
+      "summary_bullets": [
+        "MSI社製、NVIDIA RTX Spark™を搭載するウルトラコンパクトPC「EdgeM"
+      ]
+    },
+    {
+      "id": "9216a86607a5",
+      "title": "店長がAIポップ好きなので、プロンプトをギチギチにやって作った1枚目と、ポン出しさせた2枚目を見せたら「2枚目いいね〜！」と返されて、なるほど…となった",
+      "url": "https://togetter.com/li/2776710",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-11-30T10:36:54+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "龍 @lIvIFq 店長がAIポップ好きすぎだからnanobanana2.1でちゃんとプロンプトギチギチにやったほうがいいですよってめっちゃ縛った1枚目とポン出しさせた2枚目を見せたんだけど「2枚目いいね〜！湯気あって👍」って返されて、なるほど、なるほど…ってなった pic.x.com/it5gsAr4dH 2026-11-29 23:13:54",
+      "summary_bullets": [
+        "龍 @lIvIFq 店長がAIポップ好きすぎだからnanobanana2.1でちゃんとプロ",
+        "湯気あって👍」って返されて、なるほど、なるほど…ってなった pic.x.com/it5gs"
+      ]
+    },
+    {
+      "id": "73551fa6bedc",
+      "title": "世界で存在感を高める、中国のAI企業に投資 - 三菱UFJ eスマート証券",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53OGxmRktjTTBjdnB5ZXdXWUJxRnM0WkJFT3NHMzdmc0hDOGZOc3lXc0k4SWdNVEY5cXFVREVxYlFRUjZ6RGo0a2pmMld2UE0?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-30T10:21:15+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "世界で存在感を高める、中国のAI企業に投資 三菱UFJ eスマート証券",
+      "summary_bullets": [
+        "世界で存在感を高める、中国のAI企業に投資 三菱UFJ eスマート証券"
+      ]
+    },
+    {
+      "id": "a114aaa67b2e",
+      "title": "KLab、AI生成 縦型ショートアニメの制作・配信事業に参入 ～第1作「魔法泥棒ラン」のトレーラー動画を公開～ - KLab.Inc",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jTVBjTVlWLVoxV2h6eVVNbUJYcWx5a21XdWxGR1VUbXpnVkNVMlNaZUxqMmFreTJHTGRmQWgxU3dKMno5eG5vT29xbTZRbTlicTQyTVlISDhtay1ISm1rRDhMcG41NUdQWVYxbzVxQ1RnVUk?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-30T10:15:31+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "KLab、AI生成 縦型ショートアニメの制作・配信事業に参入 ～第1作「魔法泥棒ラン」のトレーラー動画を公開～ KLab.Inc",
+      "summary_bullets": [
+        "KLab、AI生成 縦型ショートアニメの制作・配信事業に参入 ～第1作「魔法泥棒ラン」のト"
+      ]
+    },
+    {
+      "id": "f0a02d6f9d22",
+      "title": "「Arch Linux」ベースの「EnigmarsOS」--ゲームもローカルAIも動作は快適 - ZDNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wQzhwR01SWnhzNUFrLVp5WnA0WHBrMTZ6R3JjbkhQTXhlMjJwMG13dTdDd1FYN2J4UUNYaDFSbU03dW56SV9zQzBhOTRJOG1DMVpj?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-30T10:08:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "「Arch Linux」ベースの「EnigmarsOS」--ゲームもローカルAIも動作は快適 ZDNET Japan",
+      "summary_bullets": [
+        "「Arch Linux」ベースの「EnigmarsOS」--ゲームもローカルAIも動作は快"
+      ]
+    },
+    {
+      "id": "5e770078f20c",
+      "title": "生成AIの先へ 人の「心」をモデル化するAI | MRIオピニオン（2026年12月号） | ナレッジ・コラム - MRI 三菱総合研究所",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEZDFycFU4MW44LUlQeC1zNlFRRnlucGdYQXZheW5Pdk1NSi01cV9hcEFRblp4cUJzTEJLNTFWdTNPUkdWM3NVbGZUR1I0aTR3STJBNVNHekk4X1ZLR3IyZGp2QVppSzRjTmc?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-30T10:07:16+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "生成AIの先へ 人の「心」をモデル化するAI | MRIオピニオン（2026年12月号） | ナレッジ・コラム MRI 三菱総合研究所",
+      "summary_bullets": [
+        "生成AIの先へ 人の「心」をモデル化するAI | MRIオピニオン（2026年12月号） "
+      ]
+    },
+    {
+      "id": "b3817155ba44",
+      "title": "Google復活の原動力は「AIがAIを作る力」だった 開発トップが明言 - 株式会社エクサウィザーズ",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VSTJKTWhneFJlMnRjbEZUWXl3cXc1cmhGbm0wNWItbVFBQ2wzNDBXMURnMGhYR3ZoSjVVSVJBTWx4VmtYQXhnZXp4cms5bUJENVVIeV94MkNwVExmTmxDS2h1TWcwUQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-30T09:36:45+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "Google復活の原動力は「AIがAIを作る力」だった 開発トップが明言 株式会社エクサウィザーズ",
+      "summary_bullets": [
+        "Google復活の原動力は「AIがAIを作る力」だった 開発トップが明言 株式会社エクサウ"
+      ]
+    },
+    {
+      "id": "9245ad4e0d64",
+      "title": "【イベントレポート】AIが業務を動かすためのエンタープライズアーキテクチャとは――「マイクロオントロジー」で業務とデータの断絶を埋める | インサイト | ABeam Consulting - ABeam Consulting",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZdDBFSHFSTl90bE8zbHl4QjJKZ0tRMjVOWWl0WV9OVUR0SFhLRVppZThLRzVtcHNOX3dFdEItSFlIWTJ0SzBxUGVrNzhrckpab0pZ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-30T09:14:19+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "【イベントレポート】AIが業務を動かすためのエンタープライズアーキテクチャとは――「マイクロオントロジー」で業務とデータの断絶を埋める | インサイト | ABeam Consulting ABeam Consulting",
+      "summary_bullets": [
+        "【イベントレポート】AIが業務を動かすためのエンタープライズアーキテクチャとは――「マイク"
+      ]
+    },
+    {
+      "id": "73468526c480",
+      "title": "AIがもたらす“未来の展望”と、その実現に向けたアプローチをAIアンバサダーへ質問！ - ジチタイワークスWEB",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpa3I0UWNTS1lCUFd1SG1CSS00NEpKNzl0Ums4d3MwR2ozcVFjaGhPNWN5YXFuTlVXdTdQYWZwRDZmdW85RlVMdnZXOEM?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-30T09:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIがもたらす“未来の展望”と、その実現に向けたアプローチをAIアンバサダーへ質問！ ジチタイワークスWEB",
+      "summary_bullets": [
+        "AIがもたらす“未来の展望”と、その実現に向けたアプローチをAIアンバサダーへ質問",
+        "ジチタイワークスWEB"
+      ]
+    },
+    {
+      "id": "57aaa305ddd3",
+      "title": "AIガバナンスの運用モデルを見直す［前編］ ―IT部門が把握できないAI活用が生むリスク - gihyo.jp",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fNlk5aHc0bDRMUF85Rm1aYktnRmJnSmpaQU0xcHVQVUtsSnc1ek5JUVlqc0I0WUxpT3ZUM2hlMlBLNUYyTEgwcFlvdHBSdi12ckhxN1p3M0xLa0Nhek02SnRtQzYxZw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-30T09:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIガバナンスの運用モデルを見直す［前編］ ―IT部門が把握できないAI活用が生むリスク gihyo.jp",
+      "summary_bullets": [
+        "AIガバナンスの運用モデルを見直す［前編］ ―IT部門が把握できないAI活用が生むリスク "
+      ]
+    },
+    {
+      "id": "990b82ffbb28",
+      "title": "イーロン・マスク「2027年はとんでもないことになる」…データセンター稼働遅延でAI企業に資金不足の恐れ（海外） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QVFNGSWtUb2ZUVUpfNVF5QktfaV9EVkNZbUZoSXVhTnNlX1NKWmRLeW0xODdycUtNMDNGaXZCNlFhTnFVZnl2alltSmVucVl2YldEVHBOZzlxUHdSZTFMQ190V1pTcHFmbHZQN0JtUTNVUEQ3WmFIWVJJN3RpT1k?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-30T07:10:02+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "イーロン・マスク「2027年はとんでもないことになる」…データセンター稼働遅延でAI企業に資金不足の恐れ（海外） Yahoo!ニュース",
+      "summary_bullets": [
+        "イーロン・マスク「2027年はとんでもないことになる」…データセンター稼働遅延でAI企業に"
+      ]
+    },
+    {
+      "id": "e13f140d5f96",
+      "title": "OpenAIはAIの性能よりもコスト削減を優先し始めた可能性がある",
+      "url": "https://gigazine.net/news/20261130-openai-cost-control-mode/",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-11-30T06:56:53+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "OpenAIの最新モデルであるAstra 6.2とSol 6.2の性能が以前のバージョンと比較して低下していることが、AIコーディングエージェント関連のオープンソースツールの開発元であるBottomlessによる分析で明らかになりました。性能低下の理由として、コスト削減を目的としたチューニングの結果である可能性が高いと指摘されて...",
+      "summary_bullets": [
+        "OpenAIの最新モデルであるAstra 6.2とSol 6.2の性能が以前のバージョンと",
+        "性能低下の理由として、コスト削減を目的としたチューニングの結果である可能性が高いと指摘され"
+      ]
+    },
+    {
+      "id": "27702ce902c7",
+      "title": "生成AI専門企業「Sakana AI」 早ければ来年の上場目指す - NHKニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4XzhsYmNsQkZrYWhzb2FoMUNqN1NzLXFLZnpReVBwcU9NUW5rRF81TFRMQzhjRGhSYWJ5NFlEWmxPWGNEUDNBYl9Cei1PZ0U2SmptMkxKenNUMFZJejI4?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-11-30T06:38:40+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "生成AI専門企業「Sakana AI」 早ければ来年の上場目指す NHKニュース",
+      "summary_bullets": [
+        "生成AI専門企業「Sakana AI」 早ければ来年の上場目指す NHKニュース"
+      ]
+    },
+    {
+      "id": "33cd00670186",
+      "title": "スペースX、実態は宇宙より「設備貸し」　衛星通信でAI投資の資金捻出 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOGN151DK0V11C26A1000000/",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-11-30T06:34:12+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "米スペースXが宇宙から人工知能（AI）の会社に変貌している。実態はAI計算設備を貸し出す「ネオクラウド」だ。データセンターへの重い先行投資を通信部門の稼ぎと社債による借金で支える。高成長の道筋を示せなければ、株価は米テスラ統合の「秘策」頼みとなる。AI半導体を載せた人工衛星100万基の配備を認める――。スペ...",
+      "summary_bullets": [
+        "米スペースXが宇宙から人工知能（AI）の会社に変貌している",
+        "実態はAI計算設備を貸し出す「ネオクラウド」だ",
+        "データセンターへの重い先行投資を通信部門の稼ぎと社債による借金で支える"
+      ]
+    },
+    {
+      "id": "8edbb5eda99c",
+      "title": "MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表",
+      "url": "https://www.publickey1.jp/blog/26/mcp39.html",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-11-30T06:17:37+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "Linux Foundation傘下でMCP（Model Context Protocol）の仕様策定を行っている「Agentic AI Foundation（AAIF）」は、今後のMCP仕様のアップデートを3月と9月の半年ごとに行うことを基本とすると発表しました。 MCPは毎年3月と9月にアップデートへ MCPはAIエージェントと外部ツールを接続するためのプロトコルです。2年...",
+      "summary_bullets": [
+        "Linux Foundation傘下でMCP（Model Context Protocol",
+        "MCPは毎年3月と9月にアップデートへ MCPはAIエージェントと外部ツールを接続するため",
+        "2年..."
+      ]
+    },
+    {
+      "id": "d3169092a57f",
+      "title": "Claude Codeのクラウド定期実行・13回の実行記録：「成功なのに成果0件」など5つの学び",
+      "url": "https://zenn.dev/sometools_lab/articles/claude-code-cloud-routine-13-runs",
+      "source": "Zenn (AI)",
+      "published_at": "2026-11-30T03:14:07+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "試したこと：契約済みの AI サービスだけ（追加課金なし）で、Claude Code に日次の事業作業をどこまで任せられるか。クラウドの定期実行を13回分の実行記録として残しました（初回は手動起動）。 分かったこと：「正常終了」は成果を意味しない。通知が出ていても、止める判断が設定に反映されなければ空の実行が続く。本番に触れずに試す隔離台帳は、受入試験で役立った。自動マージの許可リスト検査は、通常の状態PRの通過と自動マージが実運用で動き、危険な変更の拒否は単体テストで確認した。本番の PR で",
+      "summary_bullets": [
+        "試したこと：契約済みの AI サービスだけ（追加課金なし）で、Claude Code に日",
+        "クラウドの定期実行を13回分の実行記録として残しました（初回は手動起動）",
+        "分かったこと：「正常終了」は成果を意味しない"
+      ]
+    },
+    {
+      "id": "07322ba84752",
+      "title": "ダンステンプレートから始めるか、自分で撮った参考クリップから始めるか",
+      "url": "https://zenn.dev/harrisgu_mt/articles/ce399c01cd6225",
+      "source": "Zenn (AI)",
+      "published_at": "2026-11-30T02:40:14+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "ダンスのように順番と間が重要な動きは、テキストプロンプトだけで指定しにくい典型例です。「この振りを再現したい」と思ったとき、必要なのは長い説明文よりも、動きそのものを見せる手段です。 その手段は、大きく二つあります。すでに用意されているテンプレートの振りを使う方法と、自分で撮った参考クリップをアップロードする方法です。どちらが上級で、どちらが手抜き、という話ではありません。先に決めたい動きが、すでにテンプレートとして存在しているかどうかの違いです。 Motion Transfer AI では、ど",
+      "summary_bullets": [
+        "ダンスのように順番と間が重要な動きは、テキストプロンプトだけで指定しにくい典型例です",
+        "「この振りを再現したい」と思ったとき、必要なのは長い説明文よりも、動きそのものを見せる手段",
+        "その手段は、大きく二つあります"
+      ]
+    }
+  ]
+}
