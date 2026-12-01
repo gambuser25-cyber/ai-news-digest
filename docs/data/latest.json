@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30 11:47 JST",
-  "date": "2026年11月30日",
+  "updated_at": "2026-12-01 18:59 JST",
+  "date": "2026年12月01日",
   "headline_summary": "忙しい朝の30秒チェック！主要メディアやエンジニアコミュニティから最新のAI動向・技術アップデートを厳選してお届けします。",
   "total_count": 30,
   "categories": [
@@ -11,382 +11,384 @@
   ],
   "articles": [
     {
-      "id": "4317c455742f",
-      "title": "AIエージェントを利用するエンドポイント向けセキュリティサービスを提供開始 リスクの可視化・制御で、企業の安全なAI活用を支援 - ＪＢＣＣホールディングス株式会社",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WMVJLby14RXJUODhvU0J4Wl9NU2JGNlNVaThFd1JSVHZ1ZGhBa2FfT0NYTDRhZHN3NWhRLUJJYXlWOUVWLXRPNk1iSTNTMUppdWd2RU9pVWhiU1VwLUk3TnRn?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-11-30T11:33:05+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "AIエージェントを利用するエンドポイント向けセキュリティサービスを提供開始 リスクの可視化・制御で、企業の安全なAI活用を支援 ＪＢＣＣホールディングス株式会社",
-      "summary_bullets": [
-        "AIエージェントを利用するエンドポイント向けセキュリティサービスを提供開始 リスクの可視化"
-      ]
-    },
-    {
-      "id": "ae7af8ba8d85",
-      "title": "明日12月1日からGemini 4が2倍、GPT-5.6 Solのプロモも今日まで — AI API料金の変わり目と今日やること",
-      "url": "https://qiita.com/svcpricewatch/items/42e6c81de700e03575d4",
+      "id": "f76a6b3a6fa2",
+      "title": "AIで順番待ちアプリを作った【個人開発】",
+      "url": "https://qiita.com/yangon/items/a90c092bc79dc8997588",
       "source": "Qiita (AI)",
-      "published_at": "2026-11-30T11:32:02+09:00",
+      "published_at": "2026-12-01T18:59:17+09:00",
       "category": "モデル・技術",
-      "clean_desc": "はじめに：料金の変わり目が、今日と明日に集中している AI APIの料金は、静かに書き換わります。とくに気をつけたいのが「発効日つき」の変更で、発表された日ではなく、切り替わる日にコストへ効いてきます。 今日2026年11月30日と明日12月1日は、その切り替わりが2つ重...",
+      "clean_desc": "デモ: https://github30.github.io/opus55-wait/ （登録不要・無料。スマホでもPCでもそのまま動きます） ソースコード: https://github.com/GitHub30/opus55-wait （MIT） TL;DR...",
       "summary_bullets": [
-        "はじめに：料金の変わり目が、今日と明日に集中している AI APIの料金は、静かに書き換わ",
-        "とくに気をつけたいのが「発効日つき」の変更で、発表された日ではなく、切り替わる日にコストへ",
-        "今日2026年11月30日と明日12月1日は、その切り替わりが2つ重..."
+        "デモ: https://github30.github.io/opus55-wait/ （",
+        "スマホでもPCでもそのまま動きます） ソースコード: https://github.com"
       ]
     },
     {
-      "id": "89d53be68516",
-      "title": "SQLiteのWALでDB本体だけコピーすると行が欠ける理由",
-      "url": "https://qiita.com/hironakamura_ai/items/4de799599acf45a4f4c8",
+      "id": "fe941d5c86ee",
+      "title": "Gemini 4 NeonとClaude Opus 5.5の比較：APIパラメータの挙動、ツール呼び出し、料金体系の違い",
+      "url": "https://qiita.com/whitemarshall/items/606805efc9d7560fd8bf",
       "source": "Qiita (AI)",
-      "published_at": "2026-11-30T11:29:29+09:00",
+      "published_at": "2026-12-01T18:50:27+09:00",
       "category": "モデル・技術",
-      "clean_desc": "手元のSQLiteで2件目をコミットしてから eval.db をコピーしたら、コピー先は普通に開けたのに、結果が1件しか入っていなかった。PRAGMA integrity_check は ok。評価ジョブが回っている間にDBを回収するなら、自分はここでファイルコピーをやめて...",
+      "clean_desc": "この検証で確かめたかったこと 単価表だけを見れば、Gemini 4 NeonはClaude Opus 5.5より25%安い。入力が100万トークンあたり3ドル対4ドル、出力が15ドル対20ドル。キャッシュ割引はどちらも入力価格の5%、バッチはどちらも半額なので、この比率は...",
       "summary_bullets": [
-        "手元のSQLiteで2件目をコミットしてから eval.db をコピーしたら、コピー先は普",
-        "PRAGMA integrity_check は ok",
-        "評価ジョブが回っている間にDBを回収するなら、自分はここでファイルコピーをやめて..."
+        "この検証で確かめたかったこと 単価表だけを見れば、Gemini 4 NeonはClaude",
+        "入力が100万トークンあたり3ドル対4ドル、出力が15ドル対20ドル",
+        "キャッシュ割引はどちらも入力価格の5%、バッチはどちらも半額なので、この比率は..."
       ]
     },
     {
-      "id": "6c9eb44d268a",
-      "title": "今週の AI 技術書：新刊 5 冊・近日発売 3 冊（11/30）",
-      "url": "https://qiita.com/ai_shinkan/items/d80eaf345d0086abdf8c",
+      "id": "dbaf9a476878",
+      "title": "アンソロピック、次期AI開発を延期 安全優先、上場後も姿勢強調 - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jREdDd3B5Z0hZUFdjQ2g1ekJubDhSTHVxUEgtODByLWZORUQycHdrcDYxd2RaMmNjSWZ1dnI0b3gtU3dHOW04MHdrN0VCYkoxaTE0SF9RTkM4Y3pWRTBLYWJIdXRjUzA?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-01T18:27:41+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "アンソロピック、次期AI開発を延期 安全優先、上場後も姿勢強調 朝日新聞",
+      "summary_bullets": [
+        "アンソロピック、次期AI開発を延期 安全優先、上場後も姿勢強調 朝日新聞"
+      ]
+    },
+    {
+      "id": "d4e7f832280c",
+      "title": "自治体DX事例｜生成AIの活用 - 自治体通信Online",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBma2VabVI3d1laQnRBNktERXI4NEhuR0QxaEpRQWxxRkNXNTgwZnJGWmVmang2eTltbTAwU0JmMjF6amh1SjB0Q2F1UFUySldOSGU2VUx4dGgwRkU2QXFrMnhMWkQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-01T18:23:16+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "自治体DX事例｜生成AIの活用 自治体通信Online",
+      "summary_bullets": [
+        "自治体DX事例｜生成AIの活用 自治体通信Online"
+      ]
+    },
+    {
+      "id": "7cdff55a93f6",
+      "title": "メガスピード、規制対象のエヌビディア製ＡＩ機器契約 内部文書で判明 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPandjWlNmYXVWTDh3XzFBZzRUd2FLUXMxSUE1UkJhYjlEWEszWndualFOVE1RMVNuT0lQUnVPeDVsWFZwYUVfSHBlamFjZk14Z09zczNqcFBwM0Z3UFNTTHAxSmt1TXpyeG1MY3BpS3Zqd2JHMnEzZGdXRHRZUDZXaFNzdw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-01T18:18:47+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "メガスピード、規制対象のエヌビディア製ＡＩ機器契約 内部文書で判明 Reuters",
+      "summary_bullets": [
+        "メガスピード、規制対象のエヌビディア製ＡＩ機器契約 内部文書で判明 Reuters"
+      ]
+    },
+    {
+      "id": "db1da089cb98",
+      "title": "PCを閉じても個人開発を進めたい。Codex CloudとDotsで、翌朝GitHubのPRを確認するまで",
+      "url": "https://qiita.com/Tachiuo/items/15c32717a47e57d4c37a",
       "source": "Qiita (AI)",
-      "published_at": "2026-11-30T11:22:55+09:00",
+      "published_at": "2026-12-01T18:17:28+09:00",
       "category": "モデル・技術",
-      "clean_desc": "AI・LLM を扱う技術書の新刊を毎週まとめています。出版社が公開している内容紹介と目次をもとに、扱っているテーマと向いている読者を一冊ずつ書いています。 2026年11月30日時点の情報です。 新刊 因果機械学習入門 意思決定のための因果推論と機械学習 著者：...",
+      "clean_desc": "寝る前に「この修正だけ進めておいて」と頼んで、PCを閉じる。翌朝はGitHubのプルリクエスト（PR）を開いて、変更とテスト結果を見る。外出する日も、手元のPCを起動したままにせず、同じように作業を任せられます。 私が個人開発で使っているのは、Codex Cloudで実装を...",
       "summary_bullets": [
-        "AI・LLM を扱う技術書の新刊を毎週まとめています",
-        "出版社が公開している内容紹介と目次をもとに、扱っているテーマと向いている読者を一冊ずつ書い",
-        "2026年11月30日時点の情報です"
+        "寝る前に「この修正だけ進めておいて」と頼んで、PCを閉じる",
+        "翌朝はGitHubのプルリクエスト（PR）を開いて、変更とテスト結果を見る",
+        "外出する日も、手元のPCを起動したままにせず、同じように作業を任せられます"
       ]
     },
     {
-      "id": "bd272b208c7b",
-      "title": "あえて抽象度を下げる技術選定",
-      "url": "https://qiita.com/maskot1977/items/b093bdbc46fa20fa1b7f",
+      "id": "0027d71854ae",
+      "title": "Codexで並列ワークフローを組む：待ち時間を別タスクに変える7つの手順",
+      "url": "https://qiita.com/whitemarshall/items/456e98571a24d32e5925",
       "source": "Qiita (AI)",
-      "published_at": "2026-11-30T11:16:57+09:00",
+      "published_at": "2026-12-01T18:13:47+09:00",
       "category": "モデル・技術",
-      "clean_desc": "提供されているソース群は、単なる個別技術の解説にとどまらず、「現代のソフトウェア開発におけるAIとの協働」「堅牢な認証・セキュリティ対策の実装」「クラウド・インフラ基盤の最適な選定」「低レイヤー技術への探究」「データ構造とナレッジの体系化」 という、実務開発者が直面する極...",
+      "clean_desc": "· Codexはもう「コードの補完」ではなく「作業そのものを引き受ける」道具になった。 · リポジトリを読み、ファイルを書き換え、コマンドを実行し、テストの結果を見て自分で直す。 · ここまでできるのに、使い方だけが対話時代のまま止まっている人が多い。 · ひとつのウィンド...",
       "summary_bullets": [
-        "提供されているソース群は、単なる個別技術の解説にとどまらず、「現代のソフトウェア開発におけ"
+        "· Codexはもう「コードの補完」ではなく「作業そのものを引き受ける」道具になった",
+        "· リポジトリを読み、ファイルを書き換え、コマンドを実行し、テストの結果を見て自分で直す",
+        "· ここまでできるのに、使い方だけが対話時代のまま止まっている人が多い"
       ]
     },
     {
-      "id": "2eec1e6bfc69",
-      "title": "大和総研、大和証券での活用実績を有するAI音声認識・要約システム「Daiwa Speech Assistant」を京都銀行に導入 - 大和総研",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03cUt5M3lMYmRXeS10LUpiNGFwR3hZanlBdjF0cUdubG5Gc0lHNS1iR2JUN1pmQ2JZVS16dHFDcEF0ODVtUVFibVBBNUFXakhYdFBSa25kVU5mZTFUT3BV?oc=5",
+      "id": "833601bdce9a",
+      "title": "ティアフォー、エージェント型AIによる自動運転の新たな開発手法を発表 - ティアフォー（Tier IV）",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcExBaUpZQ1J5ZTIzUjhZMWFzSUZka3NTLUhoZHBIN3pWR19ETjJCTWRGM1pLVkhuY0hVaWtxX2lnWFZiVjlmdHVRN2Z6V2dXb0FhMVlnNWxTa0VZR0Y2dWF6MnRKN2F4Z3FmYko3cG5mX0lReVNuS3pHWTViaUY3UEp6UlhvdTREOXA1ZmJjX0NWdjNqTWZGTWJaMNIBqwFBVV95cUxPNUJKVmpMT1I3SlNqeDN3YXB1SUgyUDFkUjBsYk8yanVqSDlMaFlOZDhXY2xlSFFlZXB3Uk1ITzlObDBqNklQZEtibS1HWFNGbWFFVi1aLWNTV1kwcGlfLXh0Ul9qYlBwemVvbDl3UlhKeW9nOXV0TnpOQ0FPbzNwZzZvbjNoRnZTRWZnWmhNenowZjBlamdnSXFTR0VqWDhxR3JiSDh5VFc2WkE?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-11-30T11:11:56+09:00",
+      "published_at": "2026-12-01T17:25:36+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "大和総研、大和証券での活用実績を有するAI音声認識・要約システム「Daiwa Speech Assistant」を京都銀行に導入 大和総研",
+      "clean_desc": "ティアフォー、エージェント型AIによる自動運転の新たな開発手法を発表 ティアフォー（Tier IV）",
       "summary_bullets": [
-        "大和総研、大和証券での活用実績を有するAI音声認識・要約システム「Daiwa Speech"
+        "ティアフォー、エージェント型AIによる自動運転の新たな開発手法を発表 ティアフォー（Tie"
       ]
     },
     {
-      "id": "7dbe73ce945f",
-      "title": "2027年、AIは3年分の進化を遂げる――元OpenAI研究者が示した根拠 - 株式会社エクサウィザーズ",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQZFdKUEtvSmlJSW1aOWtmMG9OSkwyUHNXQjExMDFjWmFqUWFldjc4RWh1WlZBeXNpTFg0alNsV1dRTWRrSXRSUnJEWVZ5elhybUU0ek56MzF0NzNFYWFtUWsxeGF3VDdK?oc=5",
+      "id": "43476ea21ffd",
+      "title": "資源・エネルギー戦略調査会 AIデータセンター等による電力需要の増加に対応した電力供給の確保に関する提言 - 自由民主党",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6cy0yc3paeFB5c3hPWDhSZkdxTy1VczdrOEcyc2p1cUNoaDhZeXI4VXZyc2M5bFA3ZTc2TVY3U0VfX2RJSkRad2lNdFVlc2ZGN0xWSUI4dw?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-11-30T11:07:08+09:00",
+      "published_at": "2026-12-01T17:11:36+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "2027年、AIは3年分の進化を遂げる――元OpenAI研究者が示した根拠 株式会社エクサウィザーズ",
+      "clean_desc": "資源・エネルギー戦略調査会 AIデータセンター等による電力需要の増加に対応した電力供給の確保に関する提言 自由民主党",
       "summary_bullets": [
-        "2027年、AIは3年分の進化を遂げる――元OpenAI研究者が示した根拠 株式会社エクサ"
+        "資源・エネルギー戦略調査会 AIデータセンター等による電力需要の増加に対応した電力供給の確"
       ]
     },
     {
-      "id": "03ad0f4c3123",
-      "title": "AIで広報の常識が変わった!!「選ばれる会社」は何をどう発信しているのか？ 満足度10点満点中9.5点の人気広報PR講座が全面リニューアル！ - KADOKAWAグループ ポータルサイト",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWHN3dklodDJybXlmRmRwcV8zblN1eWp4RU5pdWQ3UVNuMlE5TUlmVHRTM3E2ODhOTHNVSFVSVnI5ZDZOc3hpOUVJR2gyd2Z4eDk3MXg4enpGejhBQ2dJQ1otUmphZ18wRnppeEVabHp0Q3NNT083a1ZHa2hoZndTVkZiWHc?oc=5",
+      "id": "2b4771d661de",
+      "title": "中部電力、AIロボット協会に参画 トヨタなど他業界と知見生かす - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uc2VOX0IxM1ItVTZvMy1vWUY2TXZkckwwVGpGMXRraTNEUGwxWHRWOUdvOTA5aUdoYjlzdUIyV3RUUkVndjRYVUJWc2luamRuQ3VGa3huSU5vWUZkOFNxSXRQRjFtT190NzBjVQ?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-11-30T11:03:38+09:00",
+      "published_at": "2026-12-01T17:09:04+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "AIで広報の常識が変わった!!「選ばれる会社」は何をどう発信しているのか？ 満足度10点満点中9.5点の人気広報PR講座が全面リニューアル！ KADOKAWAグループ ポータルサイト",
+      "clean_desc": "中部電力、AIロボット協会に参画 トヨタなど他業界と知見生かす 日本経済新聞",
       "summary_bullets": [
-        "AIで広報の常識が変わった!!「選ばれる会社」は何をどう発信しているのか",
-        "満足度10点満点中9.5点の人気広報PR講座が全面リニューアル",
-        "KADOKAWAグループ ポータルサイト"
+        "中部電力、AIロボット協会に参画 トヨタなど他業界と知見生かす 日本経済新聞"
       ]
     },
     {
-      "id": "4c1f68734e2c",
-      "title": "受講者94％が「業務で活用できる」と回答 『ビルスピアカデミー』、AIエージェント活用人材の育成ポイントをまとめた 無料ホワイトペーパーを公開 - PERSOL INNOVATION",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HTWJ4c1ZWQjBkWEM3RmhLLVR2VVREQUtBdlBiMjJ1T2ZFSERxZXZxbGxhLVEwck5vUzA5QmRGbHU0RDBkT0NEX25SV0JBNnFYQmJWbnROY3A2dUJKN2xta1Bn?oc=5",
+      "id": "a96244c8b1fa",
+      "title": "\"なんとなくAI\" を卒業する。データ活用・生成AI実践コース｜Kan-Daiリカレント+ - 関西大学",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5URHhPSGpUZnk0cW1iSmxscGMtZzJhVXVHemowQzZkRnFHUG9CR29lTE91RmpJRVM5VG1qMDN5azd6YW9sMFNIdTA4YWt3dXhiMVl5Z0VwNFdFbnQwUkMydHhVTnVrVjJMMkdEVE9ETkpYS2M?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-11-30T11:02:42+09:00",
+      "published_at": "2026-12-01T17:00:03+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "受講者94％が「業務で活用できる」と回答 『ビルスピアカデミー』、AIエージェント活用人材の育成ポイントをまとめた 無料ホワイトペーパーを公開 PERSOL INNOVATION",
+      "clean_desc": "\"なんとなくAI\" を卒業する。データ活用・生成AI実践コース｜Kan-Daiリカレント+ 関西大学",
       "summary_bullets": [
-        "受講者94％が「業務で活用できる」と回答 『ビルスピアカデミー』、AIエージェント活用人材"
+        "\"なんとなくAI\" を卒業する",
+        "データ活用・生成AI実践コース｜Kan-Daiリカレント+ 関西大学"
       ]
     },
     {
-      "id": "22af98dc88f0",
-      "title": "Microsoft Copilot を起点に、AI ネイティブ企業への進化を目指すアライドテレシス - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcXl6akE4QW05anVva2hrMzZuSmRwOUdxNlpMTU5iSThwcEx5M1VLeHJwYTJXaWhRM0hQcXVTdXZsejkwamd3aGEzQTZFRjZHT1E1d0txSEVCd0FXTWN4V1pzVmxfWWlzTjgxZGpTdm1OMDItcWZ0MmJ0RzE3S1hQbjBhR3NjM1ZISWc?oc=5",
+      "id": "8a5d2f30be2e",
+      "title": "暗号化技術、AI耐性は？ アンソロピックは次世代技術のリスク発見 [AIの時代] - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiSUVxU3M2WWptS2VJV0ZoN3RpazV4V3RzX3BOVm4ySndaeEpjd2lJUlRWX2o5dlc5clJJQ3ZHMkpRWElMR01Uc0VkcWFMb3Bsams4Z1BRaGFuVVUyS1JxbEY0cWh5Nzg?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-11-30T11:01:10+09:00",
+      "published_at": "2026-12-01T17:00:00+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "Microsoft Copilot を起点に、AI ネイティブ企業への進化を目指すアライドテレシス Microsoft",
+      "clean_desc": "暗号化技術、AI耐性は？ アンソロピックは次世代技術のリスク発見 [AIの時代] 朝日新聞",
       "summary_bullets": [
-        "Microsoft Copilot を起点に、AI ネイティブ企業への進化を目指すアライド"
+        "暗号化技術、AI耐性は",
+        "アンソロピックは次世代技術のリスク発見 [AIの時代] 朝日新聞"
       ]
     },
     {
-      "id": "759aeef3ecda",
-      "title": "エージェント時代のAIガバナンス ～経営・プロセス・技術の3層ガードレールによる攻めと守りの両立～｜ウェビナー開催レポート - Nomura Research Institute (NRI)",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02TnI1bEplMHpJUVU2VTV4ZWtNVXhCSlU1T09iaGtKNDVCbVFqSWd6Y29xNVV3MXdiaFo0TFVnQ3lDck14bDNKMGRpYmJGbHJhMDFTNmgtWmlnMzRrSm56N0gwTnZxTkREUUE?oc=5",
+      "id": "089a7e1a252e",
+      "title": "［徹底予測］大企業のピラミッド型組織が終焉へ AIが人の役割を塗り替えた先の「3形態」 - 日経ビジネス電子版",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EbGVSR18yRU1hTVhqN3ZOVVJ0SXR6MlVJUk82OGpoOXhWME9CYzlOd2xQZDRTSjZMM2RwNWVMbWxISTlCVUNTaWtvV1lqY2pwMXRjR0RrbllwdlFTMnFJTng1QVNBQ00?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-11-30T11:00:00+09:00",
+      "published_at": "2026-12-01T17:00:00+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "エージェント時代のAIガバナンス ～経営・プロセス・技術の3層ガードレールによる攻めと守りの両立～｜ウェビナー開催レポート Nomura Research Institute (NRI)",
+      "clean_desc": "［徹底予測］大企業のピラミッド型組織が終焉へ AIが人の役割を塗り替えた先の「3形態」 日経ビジネス電子版",
       "summary_bullets": [
-        "エージェント時代のAIガバナンス ～経営・プロセス・技術の3層ガードレールによる攻めと守り"
+        "［徹底予測］大企業のピラミッド型組織が終焉へ AIが人の役割を塗り替えた先の「3形態」 日"
       ]
     },
     {
-      "id": "0acf6a8d1990",
-      "title": "Ｏｒｃｈｅｓｔｒａ Ｈｏｌｄｉｎｇｓ[6533]：デジタルアイデンティティ、AIネイティブなマーケティングの実現に向け、AIオーケストレーション型ワークスペース「Forte.Workspace」の提供を開始 2026年11月30日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTm9ZcnluaUFhcldrcWNlQ3BrLUo2TXdPbmNCZG9fSGpJM3BfOVNBX2N4ejRZSk1IVmtYaHgwUjRGY2x6UFNGSEJGMjdSMHNTQjk2QXNVVVppMHFkODdNSFZjQ0ZGcWxMUllQeVBzSjF4NnI4LVpXaW5DeEFMSHhNWmF5Z2NVXzNHbWJLOERXazFoSVZtSS1kRU0yTDU2OGdqVmppWXBGbUVTSUxDWG5RTTNsdFdvX1dHQS0xdVA0dzRDNDNXV2llSUNRc3A?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-11-30T11:00:00+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "Ｏｒｃｈｅｓｔｒａ Ｈｏｌｄｉｎｇｓ[6533]：デジタルアイデンティティ、AIネイティブなマーケティングの実現に向け、AIオーケストレーション型ワークスペース「Forte.Workspace」の提供を開始 2026年11月30日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
-      "summary_bullets": [
-        "Ｏｒｃｈｅｓｔｒａ Ｈｏｌｄｉｎｇｓ[6533]：デジタルアイデンティティ、AIネイティブ"
-      ]
-    },
-    {
-      "id": "4cf6a220ea4b",
-      "title": "オプテックスグループ[6914]：シーシーエスとHPCシステムズ、AI外観検査の課題解決に向けた協業を強化 2026年11月30日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSzhEOG5CekxOS2xxMTNqZndTT3g3NTVmczBzS2cwMU9NbExseE9KOF9aekN2bUVyUXV3cDh1ZzdNWGhsNmhOWmZRcG8zV0JOSjlmWlZMWjN1bEJEellqLW5pYnJ0RG55SjZGNTJqQnJOSmVvcGJBVjhneENZVGU1VUF6bEMyX2ZSY2lobGFEY204Tm5IN0VOdE5GLVh5eUdfTW1OSDdnOVhwOEJaZ0pDeXFPWXVsYXl6anp2M3pQS0JTaVVQT0lVZkNkS2k?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-11-30T11:00:00+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "オプテックスグループ[6914]：シーシーエスとHPCシステムズ、AI外観検査の課題解決に向けた協業を強化 2026年11月30日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
-      "summary_bullets": [
-        "オプテックスグループ[6914]：シーシーエスとHPCシステムズ、AI外観検査の課題解決に"
-      ]
-    },
-    {
-      "id": "6658066937e3",
-      "title": "MSI社製、NVIDIA RTX Spark™を搭載するウルトラコンパクトPC「EdgeMesa N AI+ X」シリーズを発表 - 株式会社アスク",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kNmVSMWNrYklDTTJmQkl6WFRKMjZ1azBLMzg2b3RZWE5VWEpTUk5NXzlTQzB1UGJLQlBWYkh1bm5hX0FRbVRaaFF5WG81dFFGZFE3a1pFWTQ1R1A1dzMtU2JlSHNZRFVwRFVrbGhvMEtFRDl2?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-11-30T10:56:48+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "MSI社製、NVIDIA RTX Spark™を搭載するウルトラコンパクトPC「EdgeMesa N AI+ X」シリーズを発表 株式会社アスク",
-      "summary_bullets": [
-        "MSI社製、NVIDIA RTX Spark™を搭載するウルトラコンパクトPC「EdgeM"
-      ]
-    },
-    {
-      "id": "9216a86607a5",
-      "title": "店長がAIポップ好きなので、プロンプトをギチギチにやって作った1枚目と、ポン出しさせた2枚目を見せたら「2枚目いいね〜！」と返されて、なるほど…となった",
-      "url": "https://togetter.com/li/2776710",
+      "id": "2b68c60c92bf",
+      "title": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
+      "url": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
       "source": "はてブ (IT/AI)",
-      "published_at": "2026-11-30T10:36:54+09:00",
+      "published_at": "2026-12-01T16:53:01+09:00",
       "category": "ツール・活用",
-      "clean_desc": "龍 @lIvIFq 店長がAIポップ好きすぎだからnanobanana2.1でちゃんとプロンプトギチギチにやったほうがいいですよってめっちゃ縛った1枚目とポン出しさせた2枚目を見せたんだけど「2枚目いいね〜！湯気あって👍」って返されて、なるほど、なるほど…ってなった pic.x.com/it5gsAr4dH 2026-11-29 23:13:54",
+      "clean_desc": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証 Amazon Web Servicesは、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、AIエージェントと数学的な論理の検証を用いて、非常に稀にしか発生しないよう...",
       "summary_bullets": [
-        "龍 @lIvIFq 店長がAIポップ好きすぎだからnanobanana2.1でちゃんとプロ",
-        "湯気あって👍」って返されて、なるほど、なるほど…ってなった pic.x.com/it5gs"
+        "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表",
+        "AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証 Amazon W"
       ]
     },
     {
-      "id": "73551fa6bedc",
-      "title": "世界で存在感を高める、中国のAI企業に投資 - 三菱UFJ eスマート証券",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53OGxmRktjTTBjdnB5ZXdXWUJxRnM0WkJFT3NHMzdmc0hDOGZOc3lXc0k4SWdNVEY5cXFVREVxYlFRUjZ6RGo0a2pmMld2UE0?oc=5",
+      "id": "09b83513acc0",
+      "title": "工務店AI活用EXPO 2026 12/8開催 - 共同通信PRワイヤー",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByNHZ5aEdWYk1DQWh4Q0JoQkFMa2VNT1lKMS12MHZ3ZURNdEs1TldyekpjQllXRnZXeGx6VWFZaFh2YWxEd2NHZl8tc0p0cENuYkpISzJDYnAybVk?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-11-30T10:21:15+09:00",
+      "published_at": "2026-12-01T16:30:00+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "世界で存在感を高める、中国のAI企業に投資 三菱UFJ eスマート証券",
+      "clean_desc": "工務店AI活用EXPO 2026 12/8開催 共同通信PRワイヤー",
       "summary_bullets": [
-        "世界で存在感を高める、中国のAI企業に投資 三菱UFJ eスマート証券"
+        "工務店AI活用EXPO 2026 12/8開催 共同通信PRワイヤー"
       ]
     },
     {
-      "id": "a114aaa67b2e",
-      "title": "KLab、AI生成 縦型ショートアニメの制作・配信事業に参入 ～第1作「魔法泥棒ラン」のトレーラー動画を公開～ - KLab.Inc",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jTVBjTVlWLVoxV2h6eVVNbUJYcWx5a21XdWxGR1VUbXpnVkNVMlNaZUxqMmFreTJHTGRmQWgxU3dKMno5eG5vT29xbTZRbTlicTQyTVlISDhtay1ISm1rRDhMcG41NUdQWVYxbzVxQ1RnVUk?oc=5",
+      "id": "5ea83844c32e",
+      "title": "AWS Quick で HIPAA 対応の環境に AI をデプロイする - Amazon Web Services (AWS)",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXVqM2tjcDE2S0hUZkFJSW9Hak41WkNBelQzQl9VdUt2cGFMbGoyLWtnaTVDTkxsdDhGTW9TVngyenBJM0o3NGt3anlSaXZBT0MyV2ZNZEdnZEppVmN2LWdaQkRZbGxRRGpHVHpueTd6akQ1M0xRY0hzbmR1TU82bGFPOHp6SzVGT25WSmt2SnZyeGQtdHdyY2lHbTBmZw?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-11-30T10:15:31+09:00",
+      "published_at": "2026-12-01T16:20:20+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "KLab、AI生成 縦型ショートアニメの制作・配信事業に参入 ～第1作「魔法泥棒ラン」のトレーラー動画を公開～ KLab.Inc",
+      "clean_desc": "AWS Quick で HIPAA 対応の環境に AI をデプロイする Amazon Web Services (AWS)",
       "summary_bullets": [
-        "KLab、AI生成 縦型ショートアニメの制作・配信事業に参入 ～第1作「魔法泥棒ラン」のト"
+        "AWS Quick で HIPAA 対応の環境に AI をデプロイする Amazon We"
       ]
     },
     {
-      "id": "f0a02d6f9d22",
-      "title": "「Arch Linux」ベースの「EnigmarsOS」--ゲームもローカルAIも動作は快適 - ZDNET Japan",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wQzhwR01SWnhzNUFrLVp5WnA0WHBrMTZ6R3JjbkhQTXhlMjJwMG13dTdDd1FYN2J4UUNYaDFSbU03dW56SV9zQzBhOTRJOG1DMVpj?oc=5",
+      "id": "906c06caa1f3",
+      "title": "投資先企業のAI管理体制、「方針の策定や開示」を重視――ESG投資実態調査2026 - 株式会社QUICK",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BWVotUGVqcW5LR1lhdVdJcmRPVGpkcnM5MkVneGxIRHJUaFhhM3VNVGJlY2FKcjc3SWM5WmhBNEVGRl9XZHI4Z0l1Xy1lbFMtZE0xUnhneEJyT1YxQ0dXN3F0dmphWnVH?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-11-30T10:08:00+09:00",
+      "published_at": "2026-12-01T16:01:48+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "「Arch Linux」ベースの「EnigmarsOS」--ゲームもローカルAIも動作は快適 ZDNET Japan",
+      "clean_desc": "投資先企業のAI管理体制、「方針の策定や開示」を重視――ESG投資実態調査2026 株式会社QUICK",
       "summary_bullets": [
-        "「Arch Linux」ベースの「EnigmarsOS」--ゲームもローカルAIも動作は快"
+        "投資先企業のAI管理体制、「方針の策定や開示」を重視――ESG投資実態調査2026 株式会"
       ]
     },
     {
-      "id": "5e770078f20c",
-      "title": "生成AIの先へ 人の「心」をモデル化するAI | MRIオピニオン（2026年12月号） | ナレッジ・コラム - MRI 三菱総合研究所",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEZDFycFU4MW44LUlQeC1zNlFRRnlucGdYQXZheW5Pdk1NSi01cV9hcEFRblp4cUJzTEJLNTFWdTNPUkdWM3NVbGZUR1I0aTR3STJBNVNHekk4X1ZLR3IyZGp2QVppSzRjTmc?oc=5",
+      "id": "9dc80d8ef8ba",
+      "title": "ぐるなび、Google検索「AIモード」でも予約可能に - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qU1ZYSkI3MzJhQ0ZKZGFYX0FYTkVZQldkU1hHX1Vqc2sxMnduMXBtSG5RT2x1TURVRURaajZVMHhyMmJEUVFGaXZ0UWJ3alZrS09nZlZ4OURWNm9uMzFOeWxQV0F1MVExa2tMdg?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-11-30T10:07:16+09:00",
+      "published_at": "2026-12-01T16:00:43+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "生成AIの先へ 人の「心」をモデル化するAI | MRIオピニオン（2026年12月号） | ナレッジ・コラム MRI 三菱総合研究所",
+      "clean_desc": "ぐるなび、Google検索「AIモード」でも予約可能に 日本経済新聞",
       "summary_bullets": [
-        "生成AIの先へ 人の「心」をモデル化するAI | MRIオピニオン（2026年12月号） "
+        "ぐるなび、Google検索「AIモード」でも予約可能に 日本経済新聞"
       ]
     },
     {
-      "id": "b3817155ba44",
-      "title": "Google復活の原動力は「AIがAIを作る力」だった 開発トップが明言 - 株式会社エクサウィザーズ",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VSTJKTWhneFJlMnRjbEZUWXl3cXc1cmhGbm0wNWItbVFBQ2wzNDBXMURnMGhYR3ZoSjVVSVJBTWx4VmtYQXhnZXp4cms5bUJENVVIeV94MkNwVExmTmxDS2h1TWcwUQ?oc=5",
+      "id": "71aa38fa8fca",
+      "title": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証 - Publickey",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50RWlpOHA3eWVlWm5mZ0NvbTE3eG9vSkJYS3hQNkN5dlJjN3dBa3VRWDZkNTV4Rnp4aURoR2c2NmswWGZpaGlwX0lHSVhHUThVVUFFakVWQ3o5Uk9CSjNqWlBobkxPUmFhWXc?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-11-30T09:36:45+09:00",
+      "published_at": "2026-12-01T15:42:36+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "Google復活の原動力は「AIがAIを作る力」だった 開発トップが明言 株式会社エクサウィザーズ",
+      "clean_desc": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証 Publickey",
       "summary_bullets": [
-        "Google復活の原動力は「AIがAIを作る力」だった 開発トップが明言 株式会社エクサウ"
+        "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表",
+        "AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証 Publicke"
       ]
     },
     {
-      "id": "9245ad4e0d64",
-      "title": "【イベントレポート】AIが業務を動かすためのエンタープライズアーキテクチャとは――「マイクロオントロジー」で業務とデータの断絶を埋める | インサイト | ABeam Consulting - ABeam Consulting",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZdDBFSHFSTl90bE8zbHl4QjJKZ0tRMjVOWWl0WV9OVUR0SFhLRVppZThLRzVtcHNOX3dFdEItSFlIWTJ0SzBxUGVrNzhrckpab0pZ?oc=5",
+      "id": "40657d09523d",
+      "title": "真庭市とNTT西日本、生成AIを活用した体験型の脱炭素市民会議を開催 - NTT西日本",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oSlR1bF93YUxydmF2aUM4VXpmT2drOXRhRGVVc0t0MXpad1ZrUms0Z0ZMQjZtUXE1eVlneGo2dGJXVXlrcHlFaEhWVHZCUmVwcFV3V0l6Q25NWnNtSUE?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-11-30T09:14:19+09:00",
+      "published_at": "2026-12-01T15:07:44+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "【イベントレポート】AIが業務を動かすためのエンタープライズアーキテクチャとは――「マイクロオントロジー」で業務とデータの断絶を埋める | インサイト | ABeam Consulting ABeam Consulting",
+      "clean_desc": "真庭市とNTT西日本、生成AIを活用した体験型の脱炭素市民会議を開催 NTT西日本",
       "summary_bullets": [
-        "【イベントレポート】AIが業務を動かすためのエンタープライズアーキテクチャとは――「マイク"
+        "真庭市とNTT西日本、生成AIを活用した体験型の脱炭素市民会議を開催 NTT西日本"
       ]
     },
     {
-      "id": "73468526c480",
-      "title": "AIがもたらす“未来の展望”と、その実現に向けたアプローチをAIアンバサダーへ質問！ - ジチタイワークスWEB",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpa3I0UWNTS1lCUFd1SG1CSS00NEpKNzl0Ums4d3MwR2ozcVFjaGhPNWN5YXFuTlVXdTdQYWZwRDZmdW85RlVMdnZXOEM?oc=5",
+      "id": "f0e39837b290",
+      "title": "「AI暴走」流行語10選 受賞者が“不穏”な発言「来年の流行語までに人類が存続していることを願う」（スポニチアネックス） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XMlVsU09hU21faFJRTlVMTEd5MEFJYWpCdVdzU0xKTEM0c05ZSklKcHVzSk8zVGcyZnJ6VDZST2xJT2xTRzQ5ajJ0RGtFYlNfZU96cWdiN0RrdnBDN0EzYmdEclBqWFpsaWx4YW1oTTJXZjFKTkdqcDgwbnRLbnc?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-11-30T09:00:00+09:00",
+      "published_at": "2026-12-01T14:42:41+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "AIがもたらす“未来の展望”と、その実現に向けたアプローチをAIアンバサダーへ質問！ ジチタイワークスWEB",
+      "clean_desc": "「AI暴走」流行語10選 受賞者が“不穏”な発言「来年の流行語までに人類が存続していることを願う」（スポニチアネックス） Yahoo!ニュース",
       "summary_bullets": [
-        "AIがもたらす“未来の展望”と、その実現に向けたアプローチをAIアンバサダーへ質問",
-        "ジチタイワークスWEB"
+        "「AI暴走」流行語10選 受賞者が“不穏”な発言「来年の流行語までに人類が存続していること"
       ]
     },
     {
-      "id": "57aaa305ddd3",
-      "title": "AIガバナンスの運用モデルを見直す［前編］ ―IT部門が把握できないAI活用が生むリスク - gihyo.jp",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fNlk5aHc0bDRMUF85Rm1aYktnRmJnSmpaQU0xcHVQVUtsSnc1ek5JUVlqc0I0WUxpT3ZUM2hlMlBLNUYyTEgwcFlvdHBSdi12ckhxN1p3M0xLa0Nhek02SnRtQzYxZw?oc=5",
+      "id": "6c6253923503",
+      "title": "バーナム英首相、新たなAI安全対策が必要と警告　来年のG20サミットでの合意目指す - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tMTlMc1R0MF9XWGVlbzJRTWRmeFpYdVl3a29mTmNCdEdPUGRsWUdoZTFXcGpLeVFiaXpwMGpBRExPUWJJNmpFOE56LUhVVXRQdkp2TGd2ak5sUGVSWGV0bNIBZkFVX3lxTE5VTnlaZGQ0OHBVTXRrXzJWTHNRcXd2TFNEdTdZempWQnNmWWd2TmJHbTB4cjMyVVpsZzhaRk9wXzI2bVpPVW02aUxiNVZyaDVON0hnWTMyMGRLVmItUGwyU2g2bUFmdw?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-11-30T09:00:00+09:00",
+      "published_at": "2026-12-01T14:40:24+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "AIガバナンスの運用モデルを見直す［前編］ ―IT部門が把握できないAI活用が生むリスク gihyo.jp",
+      "clean_desc": "バーナム英首相、新たなAI安全対策が必要と警告 来年のG20サミットでの合意目指す BBC",
       "summary_bullets": [
-        "AIガバナンスの運用モデルを見直す［前編］ ―IT部門が把握できないAI活用が生むリスク "
+        "バーナム英首相、新たなAI安全対策が必要と警告 来年のG20サミットでの合意目指す BBC"
       ]
     },
     {
-      "id": "990b82ffbb28",
-      "title": "イーロン・マスク「2027年はとんでもないことになる」…データセンター稼働遅延でAI企業に資金不足の恐れ（海外） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QVFNGSWtUb2ZUVUpfNVF5QktfaV9EVkNZbUZoSXVhTnNlX1NKWmRLeW0xODdycUtNMDNGaXZCNlFhTnFVZnl2alltSmVucVl2YldEVHBOZzlxUHdSZTFMQ190V1pTcHFmbHZQN0JtUTNVUEQ3WmFIWVJJN3RpT1k?oc=5",
+      "id": "020393d11326",
+      "title": "AWS re:Invent 2026 におけるフィジカル AI - Amazon Web Services (AWS)",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RWndjQ0hIYXJxcFY5eDJyelpScmpqS0lGNW5WaC14bTBtR0lhVXVYS2pvZzdRY1NvcEdBdmxrbHp1bWVJMjAyRkhHLWM1M3ZuQkFiaDhaYW5YbS1QdVhZTGN1bU43NDIwb2I5WVRSTVMwbE0tR0NKTXBn?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-11-30T07:10:02+09:00",
+      "published_at": "2026-12-01T14:31:07+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "イーロン・マスク「2027年はとんでもないことになる」…データセンター稼働遅延でAI企業に資金不足の恐れ（海外） Yahoo!ニュース",
+      "clean_desc": "AWS re:Invent 2026 におけるフィジカル AI Amazon Web Services (AWS)",
       "summary_bullets": [
-        "イーロン・マスク「2027年はとんでもないことになる」…データセンター稼働遅延でAI企業に"
+        "AWS re:Invent 2026 におけるフィジカル AI Amazon Web Se"
       ]
     },
     {
-      "id": "e13f140d5f96",
-      "title": "OpenAIはAIの性能よりもコスト削減を優先し始めた可能性がある",
-      "url": "https://gigazine.net/news/20261130-openai-cost-control-mode/",
+      "id": "4e3294fea6a1",
+      "title": "RSA-2048がAIで破られたとする噂についてまとめてみた - piyolog",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/01/141605",
       "source": "はてブ (IT/AI)",
-      "published_at": "2026-11-30T06:56:53+09:00",
+      "published_at": "2026-12-01T14:16:35+09:00",
       "category": "ツール・活用",
-      "clean_desc": "OpenAIの最新モデルであるAstra 6.2とSol 6.2の性能が以前のバージョンと比較して低下していることが、AIコーディングエージェント関連のオープンソースツールの開発元であるBottomlessによる分析で明らかになりました。性能低下の理由として、コスト削減を目的としたチューニングの結果である可能性が高いと指摘されて...",
+      "clean_desc": "2026年11月30日、ドイツ連邦情報セキュリティ庁(BSI)がRSA-2048が破られたとする主張の精査を表明しました。主張はAI研究所の1つが破ったとして11月下旬にX上で広まった噂とみられ、piyokangoはこれまでのところRSA-2048を破ったとする公表や証拠を確認していません。また同時期にAnthropicが公開した論文はRSAではなく...",
       "summary_bullets": [
-        "OpenAIの最新モデルであるAstra 6.2とSol 6.2の性能が以前のバージョンと",
-        "性能低下の理由として、コスト削減を目的としたチューニングの結果である可能性が高いと指摘され"
+        "2026年11月30日、ドイツ連邦情報セキュリティ庁(BSI)がRSA-2048が破られた",
+        "主張はAI研究所の1つが破ったとして11月下旬にX上で広まった噂とみられ、piyokang",
+        "また同時期にAnthropicが公開した論文はRSAではなく..."
       ]
     },
     {
-      "id": "27702ce902c7",
-      "title": "生成AI専門企業「Sakana AI」 早ければ来年の上場目指す - NHKニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4XzhsYmNsQkZrYWhzb2FoMUNqN1NzLXFLZnpReVBwcU9NUW5rRF81TFRMQzhjRGhSYWJ5NFlEWmxPWGNEUDNBYl9Cei1PZ0U2SmptMkxKenNUMFZJejI4?oc=5",
+      "id": "a04b55a8b2ce",
+      "title": "マルチプロダクト SaaS における認証基盤の立ち上げ 〜人と AI エージェントが混在する環境で基盤が担う責務〜",
+      "url": "https://speakerdeck.com/dada4386/loglass-multi-product-auth-platform-ai-agent",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-01T13:36:02+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "2026年11月30日「マルチプロダクト基盤の立ち上げとどう向き合ってきたか」での登壇資料です。 https://loglass-tech.connpass.com/event/408330/participation/ ログラスでは、事業を広げるためにプロダクトを増やし続けています。 プロダ…",
+      "summary_bullets": [
+        "2026年11月30日「マルチプロダクト基盤の立ち上げとどう向き合ってきたか」での登壇資料",
+        "https://loglass-tech.connpass.com/event/40833",
+        "プロダ…"
+      ]
+    },
+    {
+      "id": "7507d4fd58cc",
+      "title": "第５号：AIに関する不都合な真実（The Uncomfortable Truth About AI） - Keywords Studios Limited",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQWYyOGVfMGtiY0RfWXhvUkQ3UnAzSE5HbVB3WE9zelFXY1QxWDJ5cFVHSFI0LVpsSlpVcDVNckdwWkdGenVYdk04WFVldDdaMjMyS3ByNjlkU0NQTFdhR2RQaHdKbWFCdEFReGxDMEdhYTg3elJMRndMQXZpV0E4aGxGWUxWTjRXamNjLU9nYXM5RTVqa2Q5VHp3?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-11-30T06:38:40+09:00",
+      "published_at": "2026-12-01T13:08:15+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "生成AI専門企業「Sakana AI」 早ければ来年の上場目指す NHKニュース",
+      "clean_desc": "第５号：AIに関する不都合な真実（The Uncomfortable Truth About AI） Keywords Studios Limited",
       "summary_bullets": [
-        "生成AI専門企業「Sakana AI」 早ければ来年の上場目指す NHKニュース"
+        "第５号：AIに関する不都合な真実（The Uncomfortable Truth Abou"
       ]
     },
     {
-      "id": "33cd00670186",
-      "title": "スペースX、実態は宇宙より「設備貸し」　衛星通信でAI投資の資金捻出 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOGN151DK0V11C26A1000000/",
+      "id": "5cbff3a090ba",
+      "title": "COMMENTARY: コラム：ＡＩバブル崩壊か、米株価は大底見えず 一段安に要警戒 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0zREItTnh3emVnX2pTUHFGUVBmcDBTc1R2eWlXempsdExxZWZBS2dyT1JiejFKMF91ZjdXdnVUUXdKYVEwMl9KYUdfaFJPQnJvMzFvMGl4MkNXWXhWa0ZIUWtMTFpjVG9OdEFNaFgzTGVjaWFwT2g4OEZLRGl1UQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-01T12:46:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "COMMENTARY: コラム：ＡＩバブル崩壊か、米株価は大底見えず 一段安に要警戒 Reuters",
+      "summary_bullets": [
+        "COMMENTARY: コラム：ＡＩバブル崩壊か、米株価は大底見えず 一段安に要警戒 Re"
+      ]
+    },
+    {
+      "id": "abddfc4346ee",
+      "title": "たった2万円で10年脳が若返った？自宅で完結！遺伝子検査×AI＝自分専用サプリメント設計を作る全手順｜木谷 一登／Kitani Kazuto",
+      "url": "https://note.com/kitaniwine/n/ne4885124453c",
       "source": "はてブ (IT/AI)",
-      "published_at": "2026-11-30T06:34:12+09:00",
+      "published_at": "2026-12-01T12:11:46+09:00",
       "category": "ツール・活用",
-      "clean_desc": "米スペースXが宇宙から人工知能（AI）の会社に変貌している。実態はAI計算設備を貸し出す「ネオクラウド」だ。データセンターへの重い先行投資を通信部門の稼ぎと社債による借金で支える。高成長の道筋を示せなければ、株価は米テスラ統合の「秘策」頼みとなる。AI半導体を載せた人工衛星100万基の配備を認める――。スペ...",
+      "clean_desc": "※本記事にはアフィリエイトリンク（PR）が含まれます。 ※本記事は個人の実践記録であり、医療アドバイスではありません。疾患のある方、服薬中の方は、サプリメントの導入前に医師・薬剤師にご相談ください。 人生で最も劇的だった体質改善はまさかのサプリメント服用でした。本記事では、私の人生を最も変えた（しかも...",
       "summary_bullets": [
-        "米スペースXが宇宙から人工知能（AI）の会社に変貌している",
-        "実態はAI計算設備を貸し出す「ネオクラウド」だ",
-        "データセンターへの重い先行投資を通信部門の稼ぎと社債による借金で支える"
+        "※本記事にはアフィリエイトリンク（PR）が含まれます",
+        "※本記事は個人の実践記録であり、医療アドバイスではありません",
+        "疾患のある方、服薬中の方は、サプリメントの導入前に医師・薬剤師にご相談ください"
       ]
     },
     {
-      "id": "8edbb5eda99c",
-      "title": "MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表",
-      "url": "https://www.publickey1.jp/blog/26/mcp39.html",
+      "id": "d40445d43f14",
+      "title": "テスト設計を自動化！Claude Artifactsを利用したQA基盤『MirraQ』 - Mirrativ Tech Blog",
+      "url": "https://tech.mirrativ.stream/entry/2026/12/01/110310",
       "source": "はてブ (IT/AI)",
-      "published_at": "2026-11-30T06:17:37+09:00",
+      "published_at": "2026-12-01T11:07:26+09:00",
       "category": "ツール・活用",
-      "clean_desc": "Linux Foundation傘下でMCP（Model Context Protocol）の仕様策定を行っている「Agentic AI Foundation（AAIF）」は、今後のMCP仕様のアップデートを3月と9月の半年ごとに行うことを基本とすると発表しました。 MCPは毎年3月と9月にアップデートへ MCPはAIエージェントと外部ツールを接続するためのプロトコルです。2年...",
+      "clean_desc": "はじめに こんにちは。株式会社ミラティブ 技術戦略本部 品質保証部の木川広基です。 2026年9月より新たに発足した当組織の部長として入社いたしました。 これまで、第三者検証会社におけるQA事業の責任者や、事業会社での内製QA組織の立ち上げを経験してきました。テストを「請け負う側」と社内でQAの組織・文化を「創...",
       "summary_bullets": [
-        "Linux Foundation傘下でMCP（Model Context Protocol",
-        "MCPは毎年3月と9月にアップデートへ MCPはAIエージェントと外部ツールを接続するため",
-        "2年..."
+        "はじめに こんにちは",
+        "株式会社ミラティブ 技術戦略本部 品質保証部の木川広基です",
+        "2026年9月より新たに発足した当組織の部長として入社いたしました"
       ]
     },
     {
-      "id": "d3169092a57f",
-      "title": "Claude Codeのクラウド定期実行・13回の実行記録：「成功なのに成果0件」など5つの学び",
-      "url": "https://zenn.dev/sometools_lab/articles/claude-code-cloud-routine-13-runs",
-      "source": "Zenn (AI)",
-      "published_at": "2026-11-30T03:14:07+09:00",
-      "category": "モデル・技術",
-      "clean_desc": "試したこと：契約済みの AI サービスだけ（追加課金なし）で、Claude Code に日次の事業作業をどこまで任せられるか。クラウドの定期実行を13回分の実行記録として残しました（初回は手動起動）。 分かったこと：「正常終了」は成果を意味しない。通知が出ていても、止める判断が設定に反映されなければ空の実行が続く。本番に触れずに試す隔離台帳は、受入試験で役立った。自動マージの許可リスト検査は、通常の状態PRの通過と自動マージが実運用で動き、危険な変更の拒否は単体テストで確認した。本番の PR で",
+      "id": "a76e4c4c65a3",
+      "title": "Museの異常な愛情 または私は如何にして心配するのを止めてAIに管理されるようになったか - 脳髄にアイスピック",
+      "url": "https://lobotomy.hatenadiary.org/entry/2026/12/01/083549",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-01T08:49:04+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "以前、今はもう凍結されたXのアカウントで「巴マミの姿をしたベイマックスができたら、人類はもう滅ぶよね」なんて話をしたことがある。 この発言がよくわからない人のために説明すると、ベイマックスとは人間に常に寄りそってくれるマシュマロマンみたいな外見のロボットである。ベイマックスは知らないけどマシュマロ...",
       "summary_bullets": [
-        "試したこと：契約済みの AI サービスだけ（追加課金なし）で、Claude Code に日",
-        "クラウドの定期実行を13回分の実行記録として残しました（初回は手動起動）",
-        "分かったこと：「正常終了」は成果を意味しない"
-      ]
-    },
-    {
-      "id": "07322ba84752",
-      "title": "ダンステンプレートから始めるか、自分で撮った参考クリップから始めるか",
-      "url": "https://zenn.dev/harrisgu_mt/articles/ce399c01cd6225",
-      "source": "Zenn (AI)",
-      "published_at": "2026-11-30T02:40:14+09:00",
-      "category": "モデル・技術",
-      "clean_desc": "ダンスのように順番と間が重要な動きは、テキストプロンプトだけで指定しにくい典型例です。「この振りを再現したい」と思ったとき、必要なのは長い説明文よりも、動きそのものを見せる手段です。 その手段は、大きく二つあります。すでに用意されているテンプレートの振りを使う方法と、自分で撮った参考クリップをアップロードする方法です。どちらが上級で、どちらが手抜き、という話ではありません。先に決めたい動きが、すでにテンプレートとして存在しているかどうかの違いです。 Motion Transfer AI では、ど",
-      "summary_bullets": [
-        "ダンスのように順番と間が重要な動きは、テキストプロンプトだけで指定しにくい典型例です",
-        "「この振りを再現したい」と思ったとき、必要なのは長い説明文よりも、動きそのものを見せる手段",
-        "その手段は、大きく二つあります"
+        "以前、今はもう凍結されたXのアカウントで「巴マミの姿をしたベイマックスができたら、人類はも",
+        "この発言がよくわからない人のために説明すると、ベイマックスとは人間に常に寄りそってくれるマ",
+        "ベイマックスは知らないけどマシュマロ..."
       ]
     }
   ]
