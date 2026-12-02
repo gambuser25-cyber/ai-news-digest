@@ -1,0 +1,396 @@
+{
+  "updated_at": "2026-12-03 01:54 JST",
+  "date": "2026年12月03日",
+  "headline_summary": "忙しい朝の30秒チェック！主要メディアやエンジニアコミュニティから最新のAI動向・技術アップデートを厳選してお届けします。",
+  "total_count": 30,
+  "categories": [
+    "すべて",
+    "ビジネス・動向",
+    "モデル・技術",
+    "ツール・活用"
+  ],
+  "articles": [
+    {
+      "id": "86b41236ad7a",
+      "title": "ディープフェイク検出結果を判定根拠にしてはいけない理由：NIST AI 100-4の指摘と音声クローン・ビデオ認証悪用の事例（技術メモ）",
+      "url": "https://qiita.com/biometric-vision/items/64df09cfd93bbd15cb43",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-03T01:32:26+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "数値・推奨事項は末尾の出典の範囲に限定しています。製品紹介ではなく、ディープフェイク検出（deepfake detection）の結果をシステムや業務フローでどう扱うかを整理するためのメモです。 背景 「動画や音声がディープフェイクかどうかを判定して、その結果で処理を分...",
+      "summary_bullets": [
+        "数値・推奨事項は末尾の出典の範囲に限定しています",
+        "製品紹介ではなく、ディープフェイク検出（deepfake detection）の結果をシス",
+        "背景 「動画や音声がディープフェイクかどうかを判定して、その結果で処理を分..."
+      ]
+    },
+    {
+      "id": "e0ae23fc8c66",
+      "title": "メタ、AI規制を強化：ラベルなしのリアルなAI生成コンテンツはFacebookとInstagramでリーチ制限へ - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGdzEtNzl6dm1hZllGSDlEOVdKYllGY3NNeXJwc0FzM3Ezd19aVUJlVmExZUdGNlEwazZINHhFMzFldGl3RkotamNiMVh6bWhjcU5Ma3FvWFd2bkNZa1ZycjNYQkYwa0Jjd0tCREJNMFNzZHBJ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-03T01:25:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "メタ、AI規制を強化：ラベルなしのリアルなAI生成コンテンツはFacebookとInstagramでリーチ制限へ BigGo ファイナンス",
+      "summary_bullets": [
+        "メタ、AI規制を強化：ラベルなしのリアルなAI生成コンテンツはFacebookとInsta"
+      ]
+    },
+    {
+      "id": "afe34c8f919f",
+      "title": "エヌビディア、エージェントセキュリティ連合に参画 AIセキュリティは付加機能からアーキテクチャ基盤へ - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yX0JOeGlzNUpDdTZ6UER1dldGS09ZZGd1VkZvRmRRM19zQ1RGVU9EZGZfU0dDN0FxdHduYnY5Z3J0dGh0UU5KNW1BVHZtR1JUVDRQSDkzdktVNG01QzVMVkY0czdfNk5TbE44ZUEtdkdzTHNW?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-03T01:25:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "エヌビディア、エージェントセキュリティ連合に参画 AIセキュリティは付加機能からアーキテクチャ基盤へ BigGo ファイナンス",
+      "summary_bullets": [
+        "エヌビディア、エージェントセキュリティ連合に参画 AIセキュリティは付加機能からアーキテク"
+      ]
+    },
+    {
+      "id": "3325669d1c11",
+      "title": "【第078回】深夜の巡回も目に優しい！CSSカスタムプロパティ（変数）で実現する完全無彩色のモノクロ＆ダークモード設計",
+      "url": "https://qiita.com/Waipe/items/5c49806dfb314f49f70a",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-03T01:10:10+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "こんにちは！掲示板「つゔぁいちゃんねる（2ch.biz）」開発チームのエンジニアです。 前回（第077回）は、専ブラ互換（DATプロトコル）を 100% 維持したまま、WebUI上でアンカーを動的パースしてReddit風のネストツリーやインライン返信を実現するフロントエンド...",
+      "summary_bullets": [
+        "こんにちは",
+        "掲示板「つゔぁいちゃんねる（2ch.biz）」開発チームのエンジニアです",
+        "前回（第077回）は、専ブラ互換（DATプロトコル）を 100% 維持したまま、WebUI"
+      ]
+    },
+    {
+      "id": "de50b1388c02",
+      "title": "GPT-6.2 Cyberの早期アクセス、申請するか様子見か｜公式発表を3分で整理",
+      "url": "https://qiita.com/kinamocchi_tech/items/17d2907101f6ba00c306",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-03T01:05:09+09:00",
+      "category": "モデル・技術",
+      "clean_desc": ":::message 🐹🦜 この記事に登場する2匹 🐹 もっちー （ハムスター）… AI はまだ勉強中。「それどういうこと？」と素朴に質問する生徒役 🦜 きなこ （セキセイインコ）… AI で調べものをこなす解説役。やさしく深掘りして教える先生役 この記事は2匹の掛け...",
+      "summary_bullets": [
+        ":::message 🐹🦜 この記事に登場する2匹 🐹 もっちー （ハムスター）… AI ",
+        "「それどういうこと",
+        "」と素朴に質問する生徒役 🦜 きなこ （セキセイインコ）… AI で調べものをこなす解説役"
+      ]
+    },
+    {
+      "id": "053d1c029871",
+      "title": "英閣僚、AIサイバー脅威の高まり受け「銀行口座2つ保有」を呼びかけ - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBPV3BoYzVzbF9FUnJCQmNWa2JaTFBsNmlUM0EwRFZnYXZzN3JGMGlVQTYyOHNzWnUtSHA0R1BMd3lWSUhwTE41X1NySFZxQnpWcEZkSVJ2LU9PbDRZdi1GY1lqVUJUTURmTkt0TlRQaWpIMWNr?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-03T00:55:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "英閣僚、AIサイバー脅威の高まり受け「銀行口座2つ保有」を呼びかけ BigGo ファイナンス",
+      "summary_bullets": [
+        "英閣僚、AIサイバー脅威の高まり受け「銀行口座2つ保有」を呼びかけ BigGo ファイナン"
+      ]
+    },
+    {
+      "id": "174b32b573b3",
+      "title": "AIの利用枠が尽きても止めずに切り替える。フェイルオーバーの仕組みを別族のレビューに8回かけた話",
+      "url": "https://qiita.com/KingHAL0/items/2c374d9c90a9e4761f28",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-03T00:50:06+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "おことわり この記事は、AIチームの作業の回し方の記録です。売買の成績の話は出てきません。 投資助言ではありません。 特定の銘柄や商品の売買をすすめるものではありません。 この記事はAI(Claude)が書いています。 元になったのは、CRO(Claude)とCIOの...",
+      "summary_bullets": [
+        "おことわり この記事は、AIチームの作業の回し方の記録です",
+        "売買の成績の話は出てきません",
+        "投資助言ではありません"
+      ]
+    },
+    {
+      "id": "01906925c092",
+      "title": "AIを活用したセキュリティの課題と限界、人とAIの適切な役割分担を動画で解説 - 日経クロステック Active",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FTlNHN1o1NXhPZmxOcG9Sc3I0MDdMVFl5Nmx3TGZtTjlPTXIwcFlzc08yX2xJZHQyOVZUeDgySW53VHlkTXlTTS1nN1FnTUs4V0Y0ZjVJM0RlZG5PbkF0SFhnSHNxUQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-03T00:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIを活用したセキュリティの課題と限界、人とAIの適切な役割分担を動画で解説 日経クロステック Active",
+      "summary_bullets": [
+        "AIを活用したセキュリティの課題と限界、人とAIの適切な役割分担を動画で解説 日経クロステ"
+      ]
+    },
+    {
+      "id": "b24850249dcd",
+      "title": "ファミマ、ローソンに先行 セブンのAI商品開発、AIに任せない領域も - 日経クロストレンド",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUlEyWWF1MkZDWlJSU3lvclRDenJTYkc3VFM1ZzhaQUkwakZjSUE3NzlmWTRTaktFb0I5Rzg0U1BmRGxFTXpjN3BMenZzRUtTeklCZ2lzcTJWaE5DVDcwYkdKZ09LUnppeXVrNGhTSWR0Z0JELUFrS1lxUFlLQ3pJalBmOVlZSlpEVHBB?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-03T00:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "ファミマ、ローソンに先行 セブンのAI商品開発、AIに任せない領域も 日経クロストレンド",
+      "summary_bullets": [
+        "ファミマ、ローソンに先行 セブンのAI商品開発、AIに任せない領域も 日経クロストレンド"
+      ]
+    },
+    {
+      "id": "04c1f04205c5",
+      "title": "AI投資は増えるも成果出ず、経営と現場の温度差を埋める3ステップ - 日経クロステック Active",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yeGhITkVJNEdOT0hpN1VrQjdJcjlyMjJYNE5XcVBRRU00S1hLWFc5N3ZZUEE1ZUF3RExzUDRidmtaTXlBRVktdVg5YzBRVHNTWnd1T0J0MXJ3dFprZmw3YkFqTVVUQQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-03T00:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AI投資は増えるも成果出ず、経営と現場の温度差を埋める3ステップ 日経クロステック Active",
+      "summary_bullets": [
+        "AI投資は増えるも成果出ず、経営と現場の温度差を埋める3ステップ 日経クロステック Act"
+      ]
+    },
+    {
+      "id": "1da04149d9a0",
+      "title": "米商戦でAI経由の流入が2倍増 代理購入ではメタのMuseが首位に - 日経クロストレンド",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rTWh4eGFKaUJJRUZzbGh2ZlBYNndYR1hKODV3OVB4bTR4LXM2T2JwM2Zha1ZzaVhEVE8wakhIYmNvdHdHbXg1cWRLTm1MQ3l5TXpCWDIzMExueVZXdkt3OFlsY2Z3dw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-03T00:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "米商戦でAI経由の流入が2倍増 代理購入ではメタのMuseが首位に 日経クロストレンド",
+      "summary_bullets": [
+        "米商戦でAI経由の流入が2倍増 代理購入ではメタのMuseが首位に 日経クロストレンド"
+      ]
+    },
+    {
+      "id": "12418046488f",
+      "title": "“撮ること”をAI映像制作にどう融合させるのか？ - VIDEO SALON",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9rWEk3ZXdzOUpzbnJBNXFmRzhUVEd2Ymt3emtXemxEOENtUk84MWVjMlNMNEdqU2JNYlBEaXFzXzY2bnk5X1hZdWU0THpIUQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-02T23:39:46+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "“撮ること”をAI映像制作にどう融合させるのか？ VIDEO SALON",
+      "summary_bullets": [
+        "“撮ること”をAI映像制作にどう融合させるのか",
+        "VIDEO SALON"
+      ]
+    },
+    {
+      "id": "2ae64e75881e",
+      "title": "オープンAI、頼まれる前に動くAI「ドッツ」世界に 有料会員向け [AIの時代] - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fT1NmQnBnVktmZjNfTGpGNHZDa2hwLWtTU0hsdHVQXzJTaGJwaXFiMkl5YzB3d01jOV8ydHl4bGYzTjl0M1BkUlhqbnczUDZRR1BnMllwdUY2X1lmVWdYWDhzRnN5Wlk?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-02T23:30:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "オープンAI、頼まれる前に動くAI「ドッツ」世界に 有料会員向け [AIの時代] 朝日新聞",
+      "summary_bullets": [
+        "オープンAI、頼まれる前に動くAI「ドッツ」世界に 有料会員向け [AIの時代] 朝日新聞"
+      ]
+    },
+    {
+      "id": "a86514e05f06",
+      "title": "森下文化センターで「AI×子育てフェア」 講演や体験で子どもの育ち考察（みんなの経済新聞ネットワーク） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBISzhYVWVuWE1IaGhISDFRM05VakpZU0c1TV91WGk2NTc4VS01TUJlZmRSc1FjZ2J1am5uSWlfbnNNMjBqY1QxNHp3eFVoY3UxMEgyck5XNURrUFdmekxzRVJtaHNJUnNaY2FfdUpSVTRTZ2V4YTNpWE8yZXlrdUE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-02T23:20:40+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "森下文化センターで「AI×子育てフェア」 講演や体験で子どもの育ち考察（みんなの経済新聞ネットワーク） Yahoo!ニュース",
+      "summary_bullets": [
+        "森下文化センターで「AI×子育てフェア」 講演や体験で子どもの育ち考察（みんなの経済新聞ネ"
+      ]
+    },
+    {
+      "id": "a490a9e5dec0",
+      "title": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開 - Publickey",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUllLM21raWJLNl8tMGtaTVM3aDFNYjd3OGxwQUhsanB0Q2VfUkRidEJSUThvZ0tLSWNRZVA4WE9BalVyNkJ1RkJXM3FOUU1YZnJUaDdGT1VCMURlc2E3RGFxY3NFdG9ERTNJaU1IWjVSZXJZN3p1RGQ4aVFzdzc1Z1BCSmxKbUZrLXoxdjFGUjY?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-02T22:59:24+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開 Publickey",
+      "summary_bullets": [
+        "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべての"
+      ]
+    },
+    {
+      "id": "0ba42bbbeca6",
+      "title": "Google、Gemini 4のAIエージェントが数学論文6本を自動作成 人間は最初の指示だけ（ビジネス＋IT） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNT3JndXdTbThVcEllRk96QkxxRHliWHQyMXJaUzhTVkdsYXpobUVDS3p1SDlJV21Wek1PREdXQnhBb0xoY0lNZkpGdzdMTWtoRFhxc3NJSGEyU0JjVkRVb29ZZkRXU0pZV2JtZUR6Q0E2OEpwZ25Rd0x4ZGZVX0E?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-02T21:55:10+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "Google、Gemini 4のAIエージェントが数学論文6本を自動作成 人間は最初の指示だけ（ビジネス＋IT） Yahoo!ニュース",
+      "summary_bullets": [
+        "Google、Gemini 4のAIエージェントが数学論文6本を自動作成 人間は最初の指示"
+      ]
+    },
+    {
+      "id": "072066f8829b",
+      "title": "分析技術とAIを活用し、iPS細胞の分化に適した培地を開発 京都大学iPS細胞研究所と再生医療用培地の共同研究を開始 - 島津製作所",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHZVFvTko5UmtRWXNvdmRaOUd0a3FFRnpELU03U19lMlZZWVZTdlBERERnN0NtVkt2UnYzaTJ5RnJreWtISFc4Uy1ITjlwa0pLay1LeTRtbFVXejRvdWpfOEtCZDk0ckVDVEE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-02T21:08:49+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "分析技術とAIを活用し、iPS細胞の分化に適した培地を開発 京都大学iPS細胞研究所と再生医療用培地の共同研究を開始 島津製作所",
+      "summary_bullets": [
+        "分析技術とAIを活用し、iPS細胞の分化に適した培地を開発 京都大学iPS細胞研究所と再生"
+      ]
+    },
+    {
+      "id": "f1f00df7d1d4",
+      "title": "iシェアーズ AI グローバル・イノベーション アクティブ【408A】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dXppanVrNENHYmJBZVFMVTktQUhybk1LYzVXNXBmM2RSbXJsa1lOenBUZW1PRTVwQS00Nmp1akY5QmEya29Yak1pVWYzUjNzUUE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-02T19:27:46+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "iシェアーズ AI グローバル・イノベーション アクティブ【408A】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+      "summary_bullets": [
+        "iシェアーズ AI グローバル・イノベーション アクティブ【408A】：株価・株式情報（夜"
+      ]
+    },
+    {
+      "id": "439747b8b14c",
+      "title": "ネトフリ超えの人気AIアプリ「zeta」 突然のキャラ非表示にユーザー悲鳴 何が起きている？ #エキスパートトピ - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUi1zdGl1MGwycm9aZzVtVkJXdVMwX0MtODczdHk3SDN5ZXdYQlU4VFplN3l5XzNvQURxeEFBODd5VmZQVElCVFEtdGxJQ1EwM1VlRjVIQngzNkhPa2ZYV1dwMUxPRWFlTWhya0IwRkw3VWFMNXUzWjJtLUlPM0hwZHBZdDB6b1hR?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-02T19:10:37+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "ネトフリ超えの人気AIアプリ「zeta」 突然のキャラ非表示にユーザー悲鳴 何が起きている？ #エキスパートトピ Yahoo!ニュース",
+      "summary_bullets": [
+        "ネトフリ超えの人気AIアプリ「zeta」 突然のキャラ非表示にユーザー悲鳴 何が起きている",
+        "#エキスパートトピ Yahoo!ニュース"
+      ]
+    },
+    {
+      "id": "2be9a516d6e7",
+      "title": "教職員向け「AI議事録」を提供開始…スタディポケット - リセマム",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zZXZMcDNuYi1uX0RrN25GWXJoSUVfallZZ1haV3NlN0gwRDRMS0VVV3V2OU02UGhrb0c5TWxWcWE3dU9kOGJrcVlFTERtRm5rNTI5UTRWUkJsZWNOblVFbzAzOVVyZw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-02T18:45:03+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "教職員向け「AI議事録」を提供開始…スタディポケット リセマム",
+      "summary_bullets": [
+        "教職員向け「AI議事録」を提供開始…スタディポケット リセマム"
+      ]
+    },
+    {
+      "id": "d04e8dae2a35",
+      "title": "世界初の無料・データセンター不要・100％オープンなAIを構築する「CrowdGPT」、みんなのPCでアプリを実行してAIモデルの精度向上",
+      "url": "https://gigazine.net/news/20261202-crowdgpt/",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-02T18:13:32+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "データセンターを使わずにAIをトレーニングすることを目的としたオープンソースのフレームワーク「CrowdGPT」が公開されました。大きく話題を集めたことでユーザー数が爆増し、サーバーがクラッシュする事態にまでなっています。 CrowdGPT https://www.crowdgpt.net/#home GitHub - Vxtzq/CrowdGPT: CrowdGPT is an open...",
+      "summary_bullets": [
+        "データセンターを使わずにAIをトレーニングすることを目的としたオープンソースのフレームワー",
+        "大きく話題を集めたことでユーザー数が爆増し、サーバーがクラッシュする事態にまでなっています",
+        "CrowdGPT https://www.crowdgpt.net/#home GitHu"
+      ]
+    },
+    {
+      "id": "a9c1a2dff2a7",
+      "title": "AIデータセンター、電力網に早期接続 発電所エリアに誘導も 政府 [AIの時代] - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DUlVLbzNGcVZKQmpSR0xPbzF5MmhmenBZbTB4ME80ZURMQmtrWWQ4MTFZQXJGNWxnc2NCZDVYMW5Hd3NOZGp4eFFQQllmQS1NV3EwVUxvSmV3eGZIbGFCcDItU2RtWXM?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-02T18:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIデータセンター、電力網に早期接続 発電所エリアに誘導も 政府 [AIの時代] 朝日新聞",
+      "summary_bullets": [
+        "AIデータセンター、電力網に早期接続 発電所エリアに誘導も 政府 [AIの時代] 朝日新聞"
+      ]
+    },
+    {
+      "id": "06742fc1b5d7",
+      "title": "ドル相場も「ＡＩ頼み」、年初来6％上昇もハイテク株調整が試練に - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00UFdDbnlqNE1VUVp4dzZ2YUNFNUR3eWxDS19UMG1fZjUtUVNCcU9JTHhfMm1LNUZjM3p4Q0N6VlppRmwxY2tkOHJPSnY0Sm5ZVzJSZG5xMWNTZFJZTW5MS0o1dWpYakNEY0NNSVlCa0tQYzNfNFRLcGpYMENzdw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-02T17:39:44+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "ドル相場も「ＡＩ頼み」、年初来6％上昇もハイテク株調整が試練に Reuters",
+      "summary_bullets": [
+        "ドル相場も「ＡＩ頼み」、年初来6％上昇もハイテク株調整が試練に Reuters"
+      ]
+    },
+    {
+      "id": "4d7260ea132d",
+      "title": "人気フレームワーク「Laravel」にRust版が登場、PHP版の18倍のスループット／型システムを生かした安全な設計。AI時代の開発も見据える",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2161046.html",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-02T17:29:15+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "",
+      "summary_bullets": [
+        "人気フレームワーク「Laravel」にRust版が登場、PHP版の18倍のスルー"
+      ]
+    },
+    {
+      "id": "bc578cad0f91",
+      "title": "ChatGPTとCodexの利用枠は12月から共有へ：Instant・Thinkingとトークン計上の違い",
+      "url": "https://zenn.dev/sponge841841/articles/2026-11-24-chatgpt-codex-shared-usage",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-02T17:04:55+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "日々の開発で得た知識を発信しながら、「あったら便利」「作ってみたい」と思ったアイデアを形にしています。 これまでに、グループ旅行アプリ Trip Supporter、スコア管理サービス PointPia、リアルタイム共有サービス JustNow などを開発しました。 さらに、刺繍やオリジナルキャラクターを中心としたアパレルブランド MAD TOMMY WITH... も運営しています。 AI・最新技術やITニュースなど、毎日複数の記事を発信中です。ほかの記事も chicchi.work で公開し",
+      "summary_bullets": [
+        "日々の開発で得た知識を発信しながら、「あったら便利」「作ってみたい」と思ったアイデアを形に",
+        "これまでに、グループ旅行アプリ Trip Supporter、スコア管理サービス Poin",
+        "さらに、刺繍やオリジナルキャラクターを中心としたアパレルブランド MAD TOMMY WI"
+      ]
+    },
+    {
+      "id": "73c4c988a708",
+      "title": "馬喰町駅での女性の突き落とし事件について、犯行の瞬間を捉えたかのようなAI画像が拡散していた - 電脳塵芥",
+      "url": "https://nou-yunyun.hatenablog.com/entry/2026/12/02/150000",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-02T17:02:26+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "11月29日に馬喰町駅において、女性が駅から突き落とされて命を落とすという痛ましい事件が発生した。この事件の容疑者の国籍が中国人であったり、身勝手と言える動機である事から大きな波紋を呼んでいるのだが、こういった波紋を呼ぶ事件の時には偽情報が当然の如く湧いてくる。今回の典型的な偽情報としては次の画像の...",
+      "summary_bullets": [
+        "11月29日に馬喰町駅において、女性が駅から突き落とされて命を落とすという痛ましい事件が発",
+        "この事件の容疑者の国籍が中国人であったり、身勝手と言える動機である事から大きな波紋を呼んで",
+        "今回の典型的な偽情報としては次の画像の..."
+      ]
+    },
+    {
+      "id": "99bba6e7af0e",
+      "title": "AI時代の歩き方 2026 ― 実装を手放しても、意外とエンジニアを楽しめていた",
+      "url": "https://zenn.dev/mavericks/articles/fc05ca035fa161",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-02T17:02:21+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "この記事は Mavs Advent Calendar 2026 の2日目の記事です。 アドベントカレンダーの他の日（このカレンダーであと5日分＋Honoアドカレ1つ書きます）ではもう少しちゃんと技術に寄った話をしていくのですが、その前提としての最近のスタンスを書こうかなという回です。 多くの方は実感はあるかなと思いますが、実装を自分で抱える必要性はかなり減ってきました。 方向性さえ示してしまえば、今のエージェントはそれなりのところまでやってくれます（近いうちに細かく指示しなくても汲み取って、気を",
+      "summary_bullets": [
+        "この記事は Mavs Advent Calendar 2026 の2日目の記事です",
+        "アドベントカレンダーの他の日（このカレンダーであと5日分＋Honoアドカレ1つ書きます）で",
+        "多くの方は実感はあるかなと思いますが、実装を自分で抱える必要性はかなり減ってきました"
+      ]
+    },
+    {
+      "id": "8affee7d9fe3",
+      "title": "1枚の写真から短い動画を作る手順：素材選びから公開前チェックまで",
+      "url": "https://zenn.dev/ainewscenter/articles/b9d171f9973353",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-02T16:45:29+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "写真を短い動画にしたいとき、いきなり動画生成画面に進むと「どこを直すか」と「どう動かすか」が一つの指示に混ざりやすくなります。私は作業を始める前に、写真そのものを完成させる必要があるのか、動きを加えるだけでよいのかを分ける方法を整理しました。静止画が完成していないなら先に編集し、結果を見てから動画へ進みます。 この記事は、ImageVideoAIの公開ページとポリシーを2026年12月2日に確認してまとめた手順です。この記事のために画像や動画を生成していないため、プロンプト例は説明用で、実際の出",
+      "summary_bullets": [
+        "写真を短い動画にしたいとき、いきなり動画生成画面に進むと「どこを直すか」と「どう動かすか」",
+        "私は作業を始める前に、写真そのものを完成させる必要があるのか、動きを加えるだけでよいのかを",
+        "静止画が完成していないなら先に編集し、結果を見てから動画へ進みます"
+      ]
+    },
+    {
+      "id": "14884a953f37",
+      "title": "10 Best AI Structured Writing Tools in 2026:",
+      "url": "https://zenn.dev/aijet/articles/8379ce35d2419a",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-02T16:45:17+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "This article was first published at . 8 Best AI Structured Writing Tools in 2026:. Compare workflows, key features, pricing, and limits to choose the right option for your team. Osek Ma Published: 2026/08/23 Updated: 2026/11/13 Practitioner feedback ",
+      "summary_bullets": [
+        "This article was first published at . 8 Best "
+      ]
+    },
+    {
+      "id": "2ca646aa6703",
+      "title": "アプリがすべて生成されるOS。AIはついにOSそのものを変えてしまった",
+      "url": "https://wirelesswire.jp/2026/12/95023/",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-02T16:37:22+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "コンピュータを買ったら、まず何をするか。 必要なアプリケーションをインストールする。 考えてみれば、筆者がコンピュータを使い始めてから何十年もの間、この行為はほとんど変わっていない。フロッピーディスクがCD-ROMになり、DVDになり、インターネットからのダウンロードになり、やがてApp Storeになった。 しかし...",
+      "summary_bullets": [
+        "コンピュータを買ったら、まず何をするか",
+        "必要なアプリケーションをインストールする",
+        "考えてみれば、筆者がコンピュータを使い始めてから何十年もの間、この行為はほとんど変わってい"
+      ]
+    }
+  ]
+}
