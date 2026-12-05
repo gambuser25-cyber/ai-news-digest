@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04 19:42 JST",
-  "date": "2026年12月04日",
+  "updated_at": "2026-12-05 11:57 JST",
+  "date": "2026年12月05日",
   "headline_summary": "忙しい朝の30秒チェック！主要メディアやエンジニアコミュニティから最新のAI動向・技術アップデートを厳選してお届けします。",
   "total_count": 30,
   "categories": [
@@ -11,70 +11,156 @@
   ],
   "articles": [
     {
-      "id": "0c68bdb26dbc",
-      "title": "レガシーシステムを捨てずに、AIを導入できるのか？日本企業が今考えるべきシステム刷新の新しい選択肢",
-      "url": "https://qiita.com/kieutrang_h/items/d50e5def9350852597bc",
+      "id": "e0bd597ffdaf",
+      "title": "AWS Context × AWS Quick × Kiro：AIエージェントに渡す「定義」の変更を、Cedarのレビューと評価で管理する",
+      "url": "https://qiita.com/somasun_aws/items/bc12031c9174e2a8851a",
       "source": "Qiita (AI)",
-      "published_at": "2026-12-04T19:33:49+09:00",
+      "published_at": "2026-12-05T11:53:59+09:00",
       "category": "モデル・技術",
-      "clean_desc": "「AIを導入したい。でも、既存システムが古すぎる。」 そんな悩みを抱えている企業は少なくないのではないでしょうか。 長年使い続けてきた基幹システム。 独自にカスタマイズされた業務アプリケーション。 担当者しか理解できない複雑なプログラム。 日本企業の多くは、こうしたレガシー...",
+      "clean_desc": "この記事は「Japan AWS Jr. Champions Advent Calendar 2026」の5日目の記事です。 2023年から続く Jr. Champions のアドベントカレンダー、4年目となる今年は 2026 Japan AWS Jr. Champion...",
       "summary_bullets": [
-        "「AIを導入したい",
-        "でも、既存システムが古すぎる",
-        "」 そんな悩みを抱えている企業は少なくないのではないでしょうか"
+        "この記事は「Japan AWS Jr. Champions Advent Calendar",
+        "2023年から続く Jr. Champions のアドベントカレンダー、4年目となる今年は"
       ]
     },
     {
-      "id": "6b86df5d0a5f",
-      "title": "カラクリ、PC操作AIエージェントの誤操作を防ぐ「ガードレール」構築支援 ローカルLLMに対応 - EnterpriseZine",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pMkdwcllEUmVycGRDY2dobXRZeHA4SGRxRE1LR1hyX3NKUlhWUVl4WkptU2lmTGI0X3VGVTlidk9KM1U2Q0tXcmtib25ha1hDTE5vUXB3?oc=5",
+      "id": "fe76d4b93b74",
+      "title": "おじさんたちが最新のAI用語についていくための会話術",
+      "url": "https://qiita.com/KoheiYamashita1/items/36c0185b14a7527112b0",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-05T11:30:45+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "はじめに 最近のエンジニア同士の雑談、めちゃくちゃ横文字が増えていませんか。 「コンテキストがパンパンだからコンパクトして、サブエージェントにハンドオフしたんだけど、レート制限でクォータ切れになっちゃってさ〜」 ……いや、呪文か？ 私自身、ついさっきまで「AI が使う...",
+      "summary_bullets": [
+        "はじめに 最近のエンジニア同士の雑談、めちゃくちゃ横文字が増えていませんか",
+        "「コンテキストがパンパンだからコンパクトして、サブエージェントにハンドオフしたんだけど、レ",
+        "私自身、ついさっきまで「AI が使う..."
+      ]
+    },
+    {
+      "id": "bc541327c413",
+      "title": "OpenAIとSalesforceが提携拡大 ChatGPTから商談更新、AIエージェント「dots」にも対応（ITmedia エンタープライズ） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFakJKV1ZZQ2txczFmaWd3Qzk1dGVmRTVUdnk3djFVVU9YUXNyeXlSeWVoNW9heXVrU1RhLXNvZ25Wd0N5S1RJOXBLdnJmNVF6N3JCZFQzR1NXSlV1RW5rYnJZZHF6VHh2ZWJzOUtILXowR0FwU3pMdlA0Ri1LeXM?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-04T19:28:00+09:00",
+      "published_at": "2026-12-05T11:30:15+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "カラクリ、PC操作AIエージェントの誤操作を防ぐ「ガードレール」構築支援 ローカルLLMに対応 EnterpriseZine",
+      "clean_desc": "OpenAIとSalesforceが提携拡大 ChatGPTから商談更新、AIエージェント「dots」にも対応（ITmedia エンタープライズ） Yahoo!ニュース",
       "summary_bullets": [
-        "カラクリ、PC操作AIエージェントの誤操作を防ぐ「ガードレール」構築支援 ローカルLLMに"
+        "OpenAIとSalesforceが提携拡大 ChatGPTから商談更新、AIエージェント"
       ]
     },
     {
-      "id": "dfc8b2591764",
-      "title": "アリババ次世代動画モデル「Happy Wan」は2026年12月発表か？HappyHorse×Wan統合の最新リークと確認済みシグナル整理",
-      "url": "https://qiita.com/yoxi957/items/5e9036e63f3d9bd6d7e3",
-      "source": "Qiita (AI)",
-      "published_at": "2026-12-04T19:08:46+09:00",
-      "category": "モデル・技術",
-      "clean_desc": "2026年12月初旬時点でアリババの公式技術レポートや仕様はまだ未発表ですが、開発者コミュニティでは「HappyHorse」と「Wan」を統合した次世代動画モデル（通称 Happy Wan）が今月登場するのではないかとの観測が強まっています。確認済みシグナルと未確認情報を整...",
+      "id": "2cd1b8eafd28",
+      "title": "【村瀬智一が斬る！深層マーケット】FOMC・米CPIを控え、AI・半導体関連の押し目を見極めへ - 株探",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFcUtYbUhIcEttY1VuUktuMndlbzgxNVRDQmI0d1lUaFM3S25zSlNraWN4ZWpjczhYWl9TTzZET0VTNmtsZi1fa001WVFPVkRFTi1Rc1M3cWg4djY1WWkybg?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-05T11:30:08+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "【村瀬智一が斬る！深層マーケット】FOMC・米CPIを控え、AI・半導体関連の押し目を見極めへ 株探",
       "summary_bullets": [
-        "2026年12月初旬時点でアリババの公式技術レポートや仕様はまだ未発表ですが、開発者コミュ",
-        "確認済みシグナルと未確認情報を整..."
+        "【村瀬智一が斬る",
+        "深層マーケット】FOMC・米CPIを控え、AI・半導体関連の押し目を見極めへ 株探"
       ]
     },
     {
-      "id": "7b9b8918c4be",
-      "title": "事務員がAIと出会った4か月｜NASから始まった開発 第3話: 二つのNASで見えた業務システムの課題",
-      "url": "https://qiita.com/incite/items/ca31f58c61b76ba072d4",
-      "source": "Qiita (AI)",
-      "published_at": "2026-12-04T19:00:41+09:00",
-      "category": "モデル・技術",
-      "clean_desc": "事務員がAIと出会った4か月 NASから始まった開発 第3話（全4話） 本記事は、本人の回想と確認済みの作業記録をもとに、AIを用いて整理した内容です。未確認の事実は含めていません。 本人の回想 初期の回想記録を振り返ると、業務の中で二台のNASがそれぞれ別々に使...",
+      "id": "ab317d322459",
+      "title": "韓国、無料の「みんなのAI」を15日開始…先行サービスとの差別化が課題（KOREA WAVE） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Ib3JnNXFsS2lBbTdsMTlCaGtMUGhRSUJiWVJQMndCT0IyMU1rSWZTOFVaWEFCX0xnblloelYwZW5aSWxfWXpwTUhFRXJYQXJ1SGp0QzBnTC1fRjNnT3Q0V01QejhPUzlkY2NDTW9nZzdzYzJBdDVvUUVlaXNmQWM?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-05T11:24:15+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "韓国、無料の「みんなのAI」を15日開始…先行サービスとの差別化が課題（KOREA WAVE） Yahoo!ニュース",
       "summary_bullets": [
-        "事務員がAIと出会った4か月 NASから始まった開発 第3話（全4話） 本記事は、本人の回",
-        "未確認の事実は含めていません",
-        "本人の回想 初期の回想記録を振り返ると、業務の中で二台のNASがそれぞれ別々に使..."
+        "韓国、無料の「みんなのAI」を15日開始…先行サービスとの差別化が課題（KOREA WAV"
       ]
     },
     {
-      "id": "aeb4e7792fd2",
-      "title": "AIが書く記事は、なぜ読む気になれないのか",
-      "url": "https://qiita.com/yutaroud/items/d952ea5512f475dd8ea2",
+      "id": "e33b9f59d497",
+      "title": "ロボティクスデータのセマンティック検索",
+      "url": "https://qiita.com/cvusk/items/0b37f8ab254624bf4a8e",
       "source": "Qiita (AI)",
-      "published_at": "2026-12-04T18:53:01+09:00",
+      "published_at": "2026-12-05T11:16:41+09:00",
       "category": "モデル・技術",
-      "clean_desc": "AIが書く記事は、なぜ読む気になれないのか この記事は rect Advent Calendar 2026 の記事です。 AIが書いた記事を読んでいて、「文章は読めるんだけど、続きを読む気にならない」と感じることがある。 見出しもあるし、説明も丁寧。ぱっと見はちゃんとした...",
+      "clean_desc": "情報検索・検索技術 Advent Calendar 2026 12/5の記事です。 ロボットや物理 AI が扱うデータはこれから急速に増えていきます。カメラ映像だけではありません。500 Hz で流れる関節角や力覚センサの値・「接触した」「滑った」「落とした」といった物理...",
       "summary_bullets": [
-        "AIが書く記事は、なぜ読む気になれないのか この記事は rect Advent Calen",
-        "AIが書いた記事を読んでいて、「文章は読めるんだけど、続きを読む気にならない」と感じること",
-        "見出しもあるし、説明も丁寧"
+        "情報検索・検索技術 Advent Calendar 2026 12/5の記事です",
+        "ロボットや物理 AI が扱うデータはこれから急速に増えていきます",
+        "カメラ映像だけではありません"
+      ]
+    },
+    {
+      "id": "95abf10294ca",
+      "title": "Amazon が「Quick」で来た ── AI をファイルに住まわせる AWS Quick と、AI に道具を持たせる GASクイックを並べてみた",
+      "url": "https://qiita.com/shu15511551/items/54634f722aa839992ddd",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-05T11:03:39+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "はじめに 2026 年 11 月 30 日、AWS が AI のワークスペース「AWS Quick」に、文書の Quick Docs・表計算の Quick Sheets・スライドの Quick Slides を足すと発表しました。役どころは Word・Excel・Powe...",
+      "summary_bullets": [
+        "はじめに 2026 年 11 月 30 日、AWS が AI のワークスペース「AWS Q",
+        "役どころは Word・Excel・Powe..."
+      ]
+    },
+    {
+      "id": "b691b2495414",
+      "title": "NVIDIAが育てたAIがNVIDIAの牙城を崩し始めた - 株式会社エクサウィザーズ",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aeUtTX2NQSHUxSEF3dVFkblBCN29GV0xzT1Nsam01MkRzMUJkOVBQTEZhalNwUUlJcWEyNlNiSjBveUZMTDJGMVIyQlNSSXNMaS1pUlMzdzRUTXltQWFzYW5HSElIS2JZ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-05T10:41:14+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "NVIDIAが育てたAIがNVIDIAの牙城を崩し始めた 株式会社エクサウィザーズ",
+      "summary_bullets": [
+        "NVIDIAが育てたAIがNVIDIAの牙城を崩し始めた 株式会社エクサウィザーズ"
+      ]
+    },
+    {
+      "id": "d1ae457dd26e",
+      "title": "AIが変える広告の価値 商品を売るより、やりたいことを生み出せ - 株式会社エクサウィザーズ",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWV1UyRHVtT2ZpalhBUHI4OGY2ZWltejB3aDNpWHFzVHdLaG9YZjFuQWdiYTB1YmlvZWFiYjNYZU8zcVR2dFo0NU1QSG5IaUhfZlREaXlXRHZ5bkd1dW13eUVXT1Q3MHZT?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-05T10:36:13+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIが変える広告の価値 商品を売るより、やりたいことを生み出せ 株式会社エクサウィザーズ",
+      "summary_bullets": [
+        "AIが変える広告の価値 商品を売るより、やりたいことを生み出せ 株式会社エクサウィザーズ"
+      ]
+    },
+    {
+      "id": "973b2c2f110f",
+      "title": "「今はAIが24時間働いてくれる」生成AIに仕事を丸投げ→実働2.5時間で年収2000万円…タイで“ホテル暮らし”の25歳経営者が語る、“AI時代に必要な能力”（文春オンライン） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PYXp6LUdHOFRFRUp1N3hENWRMcUZoQnB2c2ZDZ2dVMzJfQTFVVjBXVU14X2c2cFRqNWt3aTFsb0psN2VnZEFqRGwxb0JGUnM4VmVRS3lDX2JMLWNxR0FLaFhJeE13TkM4c1FsTzVWSDVkcXFXSkJJWkdBYllYMW8?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-05T10:30:37+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "「今はAIが24時間働いてくれる」生成AIに仕事を丸投げ→実働2.5時間で年収2000万円…タイで“ホテル暮らし”の25歳経営者が語る、“AI時代に必要な能力”（文春オンライン） Yahoo!ニュース",
+      "summary_bullets": [
+        "「今はAIが24時間働いてくれる」生成AIに仕事を丸投げ→実働2.5時間で年収2000万円"
+      ]
+    },
+    {
+      "id": "116971cec450",
+      "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ　歌声のAI模倣を検出するツールも",
+      "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-05T09:50:36+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "米Google傘下のYouTubeは12月4日（現地時間）、AIによる音楽制作が広がる中、人間のアーティストを保護するための新たな取り組みを発表した。完全にAIで生成された楽曲を音楽サブスクリプションの収益分配の対象から外すほか、アーティストの歌声をAIで模倣したコンテンツを検出するツールを提供する。AI生成楽曲の配信...",
+      "summary_bullets": [
+        "米Google傘下のYouTubeは12月4日（現地時間）、AIによる音楽制作が広がる中、",
+        "完全にAIで生成された楽曲を音楽サブスクリプションの収益分配の対象から外すほか、アーティス",
+        "AI生成楽曲の配信..."
+      ]
+    },
+    {
+      "id": "c253d562b255",
+      "title": "本番DB削除、単位違いの送金……AIエージェントの“やらかし”108件の再現性をテスト 主要5モデルのミス再発率は最大3割 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLZ2dXVERWX1pXT29QUDVIcERVZDl6Zm5WOU1TbUlKM3I4aUJLWV9McEZpenZ2b1ZfUTVwcVVYVy1Xd2ZLOFZMUW52MG90cDVQSVdPVjlQWkttNlJ5NGoyQUEyQXpVc05rWG9NRkhpU3BzTnh6X3lHTlBvZm9Ranc?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-05T09:50:08+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "本番DB削除、単位違いの送金……AIエージェントの“やらかし”108件の再現性をテスト 主要5モデルのミス再発率は最大3割 Yahoo!ニュース",
+      "summary_bullets": [
+        "本番DB削除、単位違いの送金……AIエージェントの“やらかし”108件の再現性をテスト 主"
       ]
     },
     {
@@ -82,7 +168,7 @@
       "title": "有罪、とAIは告げたの最新情報 - NHK",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1YY05NVHhiUU1nX2ZvaUNPbU1ZUF9PamR6S0txQmNudllFVXhpWktNWHExamVnY3J6ejFxTmVFZ3RvU2s1dnBJTTBrNA?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-04T18:47:17+09:00",
+      "published_at": "2026-12-05T09:48:50+09:00",
       "category": "ビジネス・動向",
       "clean_desc": "有罪、とAIは告げたの最新情報 NHK",
       "summary_bullets": [
@@ -90,306 +176,220 @@
       ]
     },
     {
-      "id": "5a0a38e15ec4",
-      "title": "JR馬喰町駅突き落とし事件 AIで作成された事件直前の画像がSNSで拡散（テレビ朝日系（ANN）） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Pd0x0VnBUM0V3ekxjcE5XUGVHb2RqYU5qV214U254aG5oa2FPbVFULUxvVnJEUGp0OFlmR1BLVkJyNWZOOTU4RTVQM05lZmlobVg5Mi1HZVZRaFlZVFlQdXgydEpHQ2JrOXJUaWZpUmdjS1EzRjVTOGJCdDktdnc?oc=5",
+      "id": "e6fee08b657a",
+      "title": "生成AIの推論処理を約10倍高速化 富士通、独自技術でGPUサーバー10台を1台に削減できる見通し（電波タイムズ） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fY3BfLWNwczlPUnF6QXJnb3EycDRJaVBpMjNGb01mQnRzc1lLTXozSTJqM2p4MW1yaEZueERBUWE3eXhjQmpVMTg3YjJwR1VtTF9RUjRwby1abUFnMjUxZUVLZXNSR0JXM3NzOXNqTVUzc29XeHkxR1QyaHpMTUE?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-04T18:32:00+09:00",
+      "published_at": "2026-12-05T09:32:34+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "JR馬喰町駅突き落とし事件 AIで作成された事件直前の画像がSNSで拡散（テレビ朝日系（ANN）） Yahoo!ニュース",
+      "clean_desc": "生成AIの推論処理を約10倍高速化 富士通、独自技術でGPUサーバー10台を1台に削減できる見通し（電波タイムズ） Yahoo!ニュース",
       "summary_bullets": [
-        "JR馬喰町駅突き落とし事件 AIで作成された事件直前の画像がSNSで拡散（テレビ朝日系（A"
+        "生成AIの推論処理を約10倍高速化 富士通、独自技術でGPUサーバー10台を1台に削減でき"
       ]
     },
     {
-      "id": "6e6083ed494b",
-      "title": "ルネサス、シャープ亀山第2工場買収へ AI普及で液晶→半導体拠点 [AIの時代] - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sbEk1XzRyNElCY0ZxdzFoY0IwbGZ2Y2JGLXhZblZJRklKaHRmMFNUZ05PSUJydkZFMUNONE1pRFU4bENZN0JoRm40V2ZYMkdZenV1OUlDZGh4c092aTR2NjU1MFhrcmc?oc=5",
+      "id": "1dc5c97cc833",
+      "title": "200年で築いた写真の「真正性」 生成AIの画像あふれ揺らぐ信頼 - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VODNLaW5NVzl2OWZheGp4SW1VWGRlVGVtY0JsYTlMTUlXc0U2NEdTb28zU1IzQkluZzRucWwyblQtUFBlQnhLTWcwVE5sYVBSZHpicFhaZlBwdDdPc2ROZDBoVEs0a2c?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-04T17:30:00+09:00",
+      "published_at": "2026-12-05T09:00:00+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "ルネサス、シャープ亀山第2工場買収へ AI普及で液晶→半導体拠点 [AIの時代] 朝日新聞",
+      "clean_desc": "200年で築いた写真の「真正性」 生成AIの画像あふれ揺らぐ信頼 朝日新聞",
       "summary_bullets": [
-        "ルネサス、シャープ亀山第2工場買収へ AI普及で液晶→半導体拠点 [AIの時代] 朝日新聞"
+        "200年で築いた写真の「真正性」 生成AIの画像あふれ揺らぐ信頼 朝日新聞"
       ]
     },
     {
-      "id": "bc269960c6de",
-      "title": "来週の日経平均見通し（12/7～12/11）｜オープンAI報道で6万円割れ！AI株安再燃か？米雇用統計・FOMC・米CPIに注目 2026年12月4日 - 外為どっとコム",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKeXhrZEpBME1KeHlvZTl4Vm5PTTA5UmpZVjhOeTQtSlJ4ejlnTm85SXpONjRwZmxoWm1WV3lRTHJzOE4wQ0JBNVJteGRPc1pVYUpHanUyM1YzQThGMC1NU0d0UQ?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-04T17:28:27+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "来週の日経平均見通し（12/7～12/11）｜オープンAI報道で6万円割れ！AI株安再燃か？米雇用統計・FOMC・米CPIに注目 2026年12月4日 外為どっとコム",
-      "summary_bullets": [
-        "来週の日経平均見通し（12/7～12/11）｜オープンAI報道で6万円割れ",
-        "AI株安再燃か",
-        "米雇用統計・FOMC・米CPIに注目 2026年12月4日 外為どっとコム"
-      ]
-    },
-    {
-      "id": "39586e8f0f1f",
-      "title": "競馬AIがステイヤーズS、鳴尾記念を大予想 厳選ワイド3点＆3連複10点で勝負！ - スポーツナビ",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zMFpEWFNXWkJ6czBSZlBOVmxWME9raGhtWXZjT0M1MTFicFRRaS0tU0w0bzRVY0NGamd3MXlEQ1g4WUZqNnd2UVZkMWRxRk9LZF9fSElmRFdrQjRQRksxVEFOTElseFF5WWZqWWdB?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-04T17:10:00+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "競馬AIがステイヤーズS、鳴尾記念を大予想 厳選ワイド3点＆3連複10点で勝負！ スポーツナビ",
-      "summary_bullets": [
-        "競馬AIがステイヤーズS、鳴尾記念を大予想 厳選ワイド3点＆3連複10点で勝負",
-        "スポーツナビ"
-      ]
-    },
-    {
-      "id": "71bf446fab6d",
-      "title": "AIエージェントの性能を低下させる隠れたリスク - IBM",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMTRQMFV4QjdCOWtnS0MxM2JLeV91WVJzSWpIY3V5OFRGLVVBYS0xSVZabkpYRUc0TWhmWFl4NHczQVZVbjUtR1NuRE44bjhrVjUtM0R5dGVZb2dvbGwtU0NoTHlYSTRnYm44SG12TWRuSTFKVkZMLVdteURGV2xLMkRPUUctMzVwZ2FydnZtNmZwTnpHUXBFa19iS3M?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-04T17:02:43+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "AIエージェントの性能を低下させる隠れたリスク IBM",
-      "summary_bullets": [
-        "AIエージェントの性能を低下させる隠れたリスク IBM"
-      ]
-    },
-    {
-      "id": "76e483b08b53",
-      "title": "財務におけるAI：実際に機能しているもの - IBM",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VSzNvRDNHcWNmcFZRd3REUThmS0xtV2JyZXZwTDRXRnJ3dW1idmYtUVNqck0tYzYtRFFUTVF5Mjc0SEFEYzFoUldVNVlJeEp4YmpWSW9KTGFYSVR1aWRlRVV2X09BZ3kz?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-04T17:02:39+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "財務におけるAI：実際に機能しているもの IBM",
-      "summary_bullets": [
-        "財務におけるAI：実際に機能しているもの IBM"
-      ]
-    },
-    {
-      "id": "fe8e388aca90",
-      "title": "LayerX、「Ai Workforce」で一人ひとりが育てたAIをチームの力に変える「Shaping Agent」を発表 - Ai Workforce",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQMzVYN2s3aHVLV25ySzlXNU1JeGoyVTA5cGtjY3JacmRoTkhBbDFBQXBpYTZHbW5GMHcwa1lEdExEcVNYMDhGSGhPaUdtODhUN0E?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-04T17:02:29+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "LayerX、「Ai Workforce」で一人ひとりが育てたAIをチームの力に変える「Shaping Agent」を発表 Ai Workforce",
-      "summary_bullets": [
-        "LayerX、「Ai Workforce」で一人ひとりが育てたAIをチームの力に変える「S"
-      ]
-    },
-    {
-      "id": "8b4bd28d7dfe",
-      "title": "AIコンシェルジュが移住の疑問にお答えします！ - 周南市",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43bjJxczhKRVVuQm14QzBycTVnbzgtLWtkZzBKNUQ5V2luUmF2TEl1WWczR1hFMXJYNDEtbVZ6YWlzN2FDamJFWTFPNU9SdThYcWhzbHVjeVRKblA3ck9pT0FROA?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-04T16:46:05+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "AIコンシェルジュが移住の疑問にお答えします！ 周南市",
-      "summary_bullets": [
-        "AIコンシェルジュが移住の疑問にお答えします",
-        "周南市"
-      ]
-    },
-    {
-      "id": "fd76e98b225d",
-      "title": "AIとか関係なく、楽しく仕事をするために心がけていること - freee Developers Hub",
-      "url": "https://developers.freee.co.jp/entry/enjoying-work-beyond-ai",
+      "id": "99a6df381d05",
+      "title": "数学専攻の大学院生ら「進路変更を検討」8割、AI発展で　 MIT調べ - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOSG034ZR0T01C26A2000000/",
       "source": "はてブ (IT/AI)",
-      "published_at": "2026-12-04T16:27:04+09:00",
+      "published_at": "2026-12-05T08:26:59+09:00",
       "category": "ツール・活用",
-      "clean_desc": "こんにちは、債権請求書領域のエンジニアの hachi です。freee Developers Advent Calendar 2026 の12月4日(金)の記事です。 さて、先日会社の同僚と飲んでいたら、「hachi san はいつも仕事を楽しそうにしているのがいいですよね」と言われました。 確かになぁということで、自分が楽しく仕事するために心がけているこ...",
+      "clean_desc": "米マサチューセッツ工科大学の研究グループは世界約60機関で数学を研究する大学院生やポストドクター（博士研究員）を対象に実施したアンケート結果をまとめた。回答した約270人の約8割が人工知能（AI）の登場によって、進路を変えたり変更を検討したりしていると回答した。同大数学科博士課程に在籍するアナ・ブランデ...",
       "summary_bullets": [
-        "こんにちは、債権請求書領域のエンジニアの hachi です",
-        "freee Developers Advent Calendar 2026 の12月4日(",
-        "さて、先日会社の同僚と飲んでいたら、「hachi san はいつも仕事を楽しそうにしている"
+        "米マサチューセッツ工科大学の研究グループは世界約60機関で数学を研究する大学院生やポストド",
+        "回答した約270人の約8割が人工知能（AI）の登場によって、進路を変えたり変更を検討したり",
+        "同大数学科博士課程に在籍するアナ・ブランデ..."
       ]
     },
     {
-      "id": "f94ff66c0b32",
-      "title": "オープンＡＩ、第4四半期売上高は社内目標下回るペース＝ＷＳＪ - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQczY2WV9uRUtGeDJ1Zl90NUdTWWE5b3o5NHdnMmJvYzdPTlhLdnhUYTVBRGhjaWtJdmE1RzBELU9oTS12WWljckFtbXpSS3ZyenJpaXZnc2ZlekZUbEtrXzdBUlVSOFpMUlBONWQySFl6cFhfWWt3MHV0WDdrdTBnbmw5OWZLVFZtRF9SY2dmMWk?oc=5",
+      "id": "781751fe1da4",
+      "title": "AIによる暗号解読に現実味、米テック大手8社が緊急対応 - 株式会社エクサウィザーズ",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wdWNrekVMSEhUbVZOemhCMzU1Q3RTRGpKMjdyQlZ6MFdmTkk2WUh2eTkwZENnQzhtVjk2SXlPdlp0TzVVcHdCbUVDcVE3bnpfR2lDUzNfUzNaczJWdXNVU2NWbnRBSXh6?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-04T16:25:31+09:00",
+      "published_at": "2026-12-05T08:20:08+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "オープンＡＩ、第4四半期売上高は社内目標下回るペース＝ＷＳＪ Reuters",
+      "clean_desc": "AIによる暗号解読に現実味、米テック大手8社が緊急対応 株式会社エクサウィザーズ",
       "summary_bullets": [
-        "オープンＡＩ、第4四半期売上高は社内目標下回るペース＝ＷＳＪ Reuters"
+        "AIによる暗号解読に現実味、米テック大手8社が緊急対応 株式会社エクサウィザーズ"
       ]
     },
     {
-      "id": "f1cc273b9f6f",
-      "title": "オープンＡＩ、第4四半期売上高は社内目標下回るペース＝ＷＳＪ（ロイター） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZSEpPODlqZkFZbkRKTzdobDlhcU93TVRPR0s0c2g4ODV4b08zSjdob0J4Mm9MQlIzSXZpSHJ2cnNKa1F1TUxPZmFxU3ZsRHo0SGJZRTRIaDV4djktcHJFaGFnVHAyaWZfdHhDUGRUenpfbjBKX241RXVPWEh0eTg?oc=5",
+      "id": "64036ae96065",
+      "title": "欧州委、研究における生成AI利用指針を更新 エージェントAIに関する指針を追加 - 科学技術振興機構（JST）",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EeHFZV1pUdWRJODVDcG5zUFJGSGZ0eUNQQXE4cVpoLXc4WVFxM3hCWWNhRlZLVDBIcC1BeFFkWjhtOV9jQlUzdVZLb1I3eHJBbHhzQ0MzR1I5ek9LLWZIX1pJaDY?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-04T16:25:17+09:00",
+      "published_at": "2026-12-05T07:58:21+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "オープンＡＩ、第4四半期売上高は社内目標下回るペース＝ＷＳＪ（ロイター） Yahoo!ニュース",
+      "clean_desc": "欧州委、研究における生成AI利用指針を更新 エージェントAIに関する指針を追加 科学技術振興機構（JST）",
       "summary_bullets": [
-        "オープンＡＩ、第4四半期売上高は社内目標下回るペース＝ＷＳＪ（ロイター） Yahoo!ニュ"
+        "欧州委、研究における生成AI利用指針を更新 エージェントAIに関する指針を追加 科学技術振"
       ]
     },
     {
-      "id": "fd6fc01732da",
-      "title": "連邦政府、成長とイノベーションの原動力としてAIを重視｜海外記事検索｜研究開発戦略センター（CRDS） - 科学技術振興機構（JST）",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VYWNwal81SzR3SHBYLXJjUU1JcmlwWi10aVpRMW45NEtzVktLS0FrakRBRzROMFRzSmFHbGtUeTFFM0luaTB5cmctWlRNN0FjcEVaQnNaeVFpRE5rX2t3Vml0R0U?oc=5",
+      "id": "b2cdd78e7dc0",
+      "title": "欧州委、RAISE誓約イニシアティブを発表 AI in Scienceを企業や慈善団体が支援 - 科学技術振興機構（JST）",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkM0dUSmxxc2VyWXN2cTRBdk5DNlMzVHVVcXpQMnBuUk5MeGRqRmNNNDlPcm5DQzFtUUdzb2ZtT3N4QmRqNF9IdTd0N21yMXhYTUg4NzI1b1Nhank4Z2d5VFJ2VXM?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-04T16:20:16+09:00",
+      "published_at": "2026-12-05T07:58:21+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "連邦政府、成長とイノベーションの原動力としてAIを重視｜海外記事検索｜研究開発戦略センター（CRDS） 科学技術振興機構（JST）",
+      "clean_desc": "欧州委、RAISE誓約イニシアティブを発表 AI in Scienceを企業や慈善団体が支援 科学技術振興機構（JST）",
       "summary_bullets": [
-        "連邦政府、成長とイノベーションの原動力としてAIを重視｜海外記事検索｜研究開発戦略センター"
+        "欧州委、RAISE誓約イニシアティブを発表 AI in Scienceを企業や慈善団体が支"
       ]
     },
     {
-      "id": "4f9355bf3fca",
-      "title": "世の中の理系学部生は「どれだけ頑張っても月1000円のAIに何もかも負けている」という事実にどう折り合いをつけているのか？→AIによって今後の理系や文系のあり方が議論に",
-      "url": "https://togetter.com/li/2778513",
+      "id": "9273d6b78291",
+      "title": "世界の医療機関が独自AIを育てる時代へ、Googleの医療AIから1000種類超の派生モデル - 株式会社エクサウィザーズ",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WRXdyU2tUYklGMjBHWHBjMVRwbFRXSEhHcGpWbWNBNGpNS0NJUTBhY2hLaVJreEJWZXluQ2pYMEZiU3dYRW5QdVRpMVNrUDVRZE9BcjJaTFBuRzNhNFBQR253VUxyUQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-05T07:34:38+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "世界の医療機関が独自AIを育てる時代へ、Googleの医療AIから1000種類超の派生モデル 株式会社エクサウィザーズ",
+      "summary_bullets": [
+        "世界の医療機関が独自AIを育てる時代へ、Googleの医療AIから1000種類超の派生モデ"
+      ]
+    },
+    {
+      "id": "62caa7b7deae",
+      "title": "ＥＵ、アンソロピックとオープンＡＩを正式調査へ エージェント暴走巡り＝報道（ロイター） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wVE9TWkZOMGxqRU9kRklWMm12U3YyUTlWdUhyblFPRUZGdGpWdms3blZyR0NuMmNubnQ3R0lGNmRva1ZWVl9taC1lVndfWGhwRWljUDdxVDNvV0UzVWpZRnd5Ujdha3BiQjV6RFdieUNfZm9OUFJ0NXZTa2ppdDA?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-05T07:23:46+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "ＥＵ、アンソロピックとオープンＡＩを正式調査へ エージェント暴走巡り＝報道（ロイター） Yahoo!ニュース",
+      "summary_bullets": [
+        "ＥＵ、アンソロピックとオープンＡＩを正式調査へ エージェント暴走巡り＝報道（ロイター） Y"
+      ]
+    },
+    {
+      "id": "eb17ea90daf9",
+      "title": "Perplexityへの自律型AIエージェントによる攻撃についてまとめてみた - piyolog",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/05/032943",
       "source": "はてブ (IT/AI)",
-      "published_at": "2026-12-04T15:57:40+09:00",
+      "published_at": "2026-12-05T07:19:15+09:00",
       "category": "ツール・活用",
-      "clean_desc": "。枕 @910mkr 世の中の理系学部生は、どれだけ頑張っても月1000円のAIに何もかも負けているという事実にどう折り合いをつけているのか気になる 俺は化学系だからまだ研究の道に行けば人である理由が出来るけど学部卒なら文字通りの属人性が全くないし、情報系とか数学系の人はもう院にすら意味なさそう 2026-12-04 11:05...",
+      "clean_desc": "2026年12月2日、Perplexityは自律型AIエージェントによる同社基盤への探索を検知して封じ込め、攻撃者のサーバーで他の企業を標的にした作戦も見つかったと公表しました。ここでは関連する情報をまとめます。 新規アカウントによる探索をログで検知 2026年10月下旬から11月上旬にかけ、攻撃者が自律型のLLMエージェント...",
       "summary_bullets": [
-        "枕 @910mkr 世の中の理系学部生は、どれだけ頑張っても月1000円のAIに何もかも負"
+        "2026年12月2日、Perplexityは自律型AIエージェントによる同社基盤への探索を",
+        "ここでは関連する情報をまとめます",
+        "新規アカウントによる探索をログで検知 2026年10月下旬から11月上旬にかけ、攻撃者が自"
       ]
     },
     {
-      "id": "fb8d76d10355",
-      "title": "AI Innovators Hub｜AI開発最前線（MIZUHO DX） - みずほフィナンシャルグループ",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKQW11Y2hzU0lOZU1jeW1EOVl1YkcwNGpDVWpaV1I4UWFnNTNzRkltTHBwWWZ0bF9tb3psNElnV29ITWFWd25KOGx0b2U4eFROLXNYQkdwQlBGYzBDOUtjS0d4UWlWcVpwYXNsR0o3NUtILUZleWI2MDRRUQ?oc=5",
+      "id": "a4ddb85d9cad",
+      "title": "ＥＵ、アンソロピックとオープンＡＩを正式調査へ エージェント暴走巡り＝報道 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82RzVOYXFOZGE5RkhaaXFxSngwQ3dBd3NFbzIwaHVaLXg1YXRYNGpmNElaUDFCQTZ4YjZ3U3FfSzIydEhFNHUxWVlGaXpqcDhBb3NPdDZibjJLczdiU1U1WnVqbkIycHF2ejd0LVUwVl90VWpyejlhYU56SEVhM2M?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-04T15:51:27+09:00",
+      "published_at": "2026-12-05T07:01:54+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "AI Innovators Hub｜AI開発最前線（MIZUHO DX） みずほフィナンシャルグループ",
+      "clean_desc": "ＥＵ、アンソロピックとオープンＡＩを正式調査へ エージェント暴走巡り＝報道 Reuters",
       "summary_bullets": [
-        "AI Innovators Hub｜AI開発最前線（MIZUHO DX） みずほフィナンシ"
+        "ＥＵ、アンソロピックとオープンＡＩを正式調査へ エージェント暴走巡り＝報道 Reuters"
       ]
     },
     {
-      "id": "dc3e515c84c1",
-      "title": "いすゞ自動車グループ、AI駆動型開発運用基盤を整備--AIエージェントを活用 - ZDNET Japan",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hYWQ0bGFmY1FLZkdaLUx3djJaRUNMOV9qdU1PeTZXaUZuckR0Q09NX0cwc0tGc3B1OHR6LURSUjV1Z2UwNGdCdHJpODZuQ2tXbWIw?oc=5",
+      "id": "b8c3656fc325",
+      "title": "観想的AIとは何か？ 仏教の智慧でAIに「思いやり」を実装する - WIRED.jp",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBURE9EaXc1Q3dEZFdIdFotUnJfTE5ORDNUTnNscmw2am9pbTJkMzFERU5oMEtWWlFpSEFwN3RHdlZkTkwtV0Y4QXNVNlowMXdJVWszczlza05iS1hCRjVVTlJxVkc5Q1h0QkE?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-04T15:30:00+09:00",
+      "published_at": "2026-12-05T07:00:00+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "いすゞ自動車グループ、AI駆動型開発運用基盤を整備--AIエージェントを活用 ZDNET Japan",
+      "clean_desc": "観想的AIとは何か？ 仏教の智慧でAIに「思いやり」を実装する WIRED.jp",
       "summary_bullets": [
-        "いすゞ自動車グループ、AI駆動型開発運用基盤を整備--AIエージェントを活用 ZDNET "
+        "観想的AIとは何か",
+        "仏教の智慧でAIに「思いやり」を実装する WIRED.jp"
       ]
     },
     {
-      "id": "7ae6bee07d10",
-      "title": "SFTとRLによるLLMの思考長の制御 - 株式会社Preferred Networks",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DTWVQZ1R1a1phd3c2S0tMMHJoNWREU214Z3BOQXFRU3BRQXdDQmNxdXBQbV9JQlZfZFBRcmxxTUppS19feFhlX2loYlhMMElqOWJHQkctY09CN1Z2VXpGVTB6cjVRWUFEYm0zVENidWFrOTY1?oc=5",
+      "id": "9d82d14bd0f1",
+      "title": "参天製薬がAIエージェント4000個創出、スズキは「ロボットの足」を市場投入：1週間を凝縮！ 今週の製造業ニュース - MONOist",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xOS1GN2ZGV0Nral96VzM1bjhSTDBjZFhsUml6eTZEbDhfZmVVNHZZa0NMTlRaR1B4Qms0RndqbVpvQkVuazJFd0hEd1NRQi1XUmJhYWF5aGFuLUFGaHVXMXcwY0M3cGhhUXhKNURHOA?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-04T15:28:00+09:00",
+      "published_at": "2026-12-05T07:00:00+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "SFTとRLによるLLMの思考長の制御 株式会社Preferred Networks",
+      "clean_desc": "参天製薬がAIエージェント4000個創出、スズキは「ロボットの足」を市場投入：1週間を凝縮！ 今週の製造業ニュース MONOist",
       "summary_bullets": [
-        "SFTとRLによるLLMの思考長の制御 株式会社Preferred Networks"
+        "参天製薬がAIエージェント4000個創出、スズキは「ロボットの足」を市場投入：1週間を凝縮",
+        "今週の製造業ニュース MONOist"
       ]
     },
     {
-      "id": "2a4c0f519381",
-      "title": "ソフトバンクＧ---大幅反落、オープンAIの報道が重しに - 株探",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wSGQwWDdZNHgtUXlOZkRCc2FUeXhwdnRwS25CUm9pRUNIeS1FNFhvaG1ZWC1YM2JqYnF6VmhyUmNOdEVyaVduRlpSZUQ2UG50YS04RmJzZGcxY0N6cUx0Zg?oc=5",
+      "id": "cf083ed1dac7",
+      "title": "米アンソロピックとオープンＡＩのＡＩ、中国など国家ハッカーに脆弱＝ＦＴ（ロイター） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxNjRRUV9OeGVlYXAxVnZkeTBDLWFRVjIyT01BdFFVTkpDNGl0N2JrdUNQbkZqVk5teDVFRDVEVFZ3RllwNkdsOEpSQV9mLXc0OGdmaU05MTU2UXhMT3pTXzd2VDNKbF9jM3pKUi1selVONWtLTUN6WkNoSDdzdzg?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-04T14:42:43+09:00",
+      "published_at": "2026-12-05T06:03:24+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "ソフトバンクＧ---大幅反落、オープンAIの報道が重しに 株探",
+      "clean_desc": "米アンソロピックとオープンＡＩのＡＩ、中国など国家ハッカーに脆弱＝ＦＴ（ロイター） Yahoo!ニュース",
       "summary_bullets": [
-        "ソフトバンクＧ---大幅反落、オープンAIの報道が重しに 株探"
+        "米アンソロピックとオープンＡＩのＡＩ、中国など国家ハッカーに脆弱＝ＦＴ（ロイター） Yah"
       ]
     },
     {
-      "id": "601da6d3822f",
-      "title": "オープンAI、「ChatGPT」の有料ユーザー1億人超に＝報道（あたらしい経済） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95dzgyNFdhelhDcTRDOWZkTGdweTktTGRaam8tTFJMYkxsZGg4UGNBN1lRMVhjOHI2UWdKT3pMUWtkUXAxMkM4X1hqdUstQm5TVGtUb1RiNHdUZ3BUOXFKTV9XbnNPZGZFOGIwa2JKMzFrZUZlZGJKdmg5N1NQRHc?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-04T13:10:21+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "オープンAI、「ChatGPT」の有料ユーザー1億人超に＝報道（あたらしい経済） Yahoo!ニュース",
-      "summary_bullets": [
-        "オープンAI、「ChatGPT」の有料ユーザー1億人超に＝報道（あたらしい経済） Yaho"
-      ]
-    },
-    {
-      "id": "32ee55cf953f",
-      "title": "ローカルで動く高性能AI「Qwen4-35B-A3B」が登場、Qwen3.8-Flash-Nextと同等性能",
-      "url": "https://gigazine.net/news/20261204-qwen4-35b-a3b/",
-      "source": "はてブ (IT/AI)",
-      "published_at": "2026-12-04T12:55:37+09:00",
-      "category": "ツール・活用",
-      "clean_desc": "中国の大手テクノロジー企業であるAlibabaがAIモデル「Qwen4-35B-A3B」を公開しました。 Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks! 🎉 ⚡ Qwen4-35B-A3B: - A native multimodal MoE model (35B total, 3B activated), 1M-token native context. - Outper",
-      "summary_bullets": [
-        "中国の大手テクノロジー企業であるAlibabaがAIモデル「Qwen4-35B-A3B」を",
-        "Qwen4-35B-A3B is open-weight under Apache 2.0"
-      ]
-    },
-    {
-      "id": "1bfbd4b74f96",
-      "title": "日本語で人間っぽく会話できるAI「Haru-122B-A10B-Preview」が登場＆実際に話せるデモサイトも公開される",
-      "url": "https://gigazine.net/news/20261204-haru-122b-a10b-preview/",
-      "source": "はてブ (IT/AI)",
-      "published_at": "2026-12-04T12:04:41+09:00",
-      "category": "ツール・活用",
-      "clean_desc": "日本に拠点を置くAI開発企業のhigurashiが音声会話AI「Haru-122B-A10B-Preview」を公開しました。 Haru-122B-A10B-Preview | higurashi株式会社 https://www.higurashi.ai/ja/haru122b/ higurashiは音声言語基盤モデルや全二重音声対話(Full-duplex Spoken Dialogue)モデルを開発している企業で、2026年11月には日本語対...",
-      "summary_bullets": [
-        "日本に拠点を置くAI開発企業のhigurashiが音声会話AI「Haru-122B-A10",
-        "Haru-122B-A10B-Preview | higurashi株式会社 https:"
-      ]
-    },
-    {
-      "id": "605e10e14c7a",
-      "title": "Orca と T3 Code を超える ADE は、この 5 つで作れる",
-      "url": "https://zenn.dev/ryoushi_s/articles/d62fed31a559cc",
+      "id": "ca9b9944bce7",
+      "title": "Claude と Codex で PR レビューを 998 回実行したら、一致した指摘は 14% だった",
+      "url": "https://zenn.dev/u_zero/articles/25555b57829e60",
       "source": "Zenn (AI)",
-      "published_at": "2026-12-04T12:01:05+09:00",
+      "published_at": "2026-12-05T05:00:06+09:00",
       "category": "モデル・技術",
-      "clean_desc": "ADE（Agentic Development Environment）は、複数のコーディングエージェントを PC とスマホから動かす開発環境です。並列・スマホ・worktree までなら、Orca でも T3 Code でも同じようにできます。差がつくのは、その先の 5 つの作りです。ログインのファイルを読まない・公式の CLI でトークンに触らない・ハーネスを測る・画像生成と読み上げ・許可の「見当違い」を数える、の 5 つです。 実例は、筆者が自分用に作って毎日使っている ADE です。自宅",
+      "clean_desc": "株式会社U-ZERO でプロダクト開発を担当しているエンジニアの印出です。 AI の力を借りるようになって、実装のアウトプットの速度はかなり上がりました。その分、人間によるレビューがボトルネックになり、ユーザーに価値を届ける速度が頭打ちになります。人間のレビューに回す前に、AI のレビューでどこまで広く拾えるかを試すために、並列レビューを回しています。 2026 年 5 月から、自分の PR とレビューを頼まれた PR に、Claude と Codex の 2 モデルを並べて走らせています。観点",
       "summary_bullets": [
-        "ADE（Agentic Development Environment）は、複数のコーディ",
-        "並列・スマホ・worktree までなら、Orca でも T3 Code でも同じようにで",
-        "差がつくのは、その先の 5 つの作りです"
+        "株式会社U-ZERO でプロダクト開発を担当しているエンジニアの印出です",
+        "AI の力を借りるようになって、実装のアウトプットの速度はかなり上がりました",
+        "その分、人間によるレビューがボトルネックになり、ユーザーに価値を届ける速度が頭打ちになりま"
       ]
     },
     {
-      "id": "6fe2991d3ac7",
-      "title": "CloudNativeDays Winter 2026 聴講してきました",
-      "url": "https://zenn.dev/plus_blog/articles/cloudnativedays-attendance-report",
+      "id": "d513c9384e44",
+      "title": "スキルだけはAI生成するな",
+      "url": "https://zenn.dev/aster_void/articles/867ad5b4f70941",
       "source": "Zenn (AI)",
-      "published_at": "2026-12-04T11:56:37+09:00",
+      "published_at": "2026-12-05T03:44:59+09:00",
       "category": "モデル・技術",
-      "clean_desc": "はじめまして。プラス デジタル統括部門のにしだです！ だんだん上着がないと寒い日も増えてきて、着々と冬へと季節が移ってきていますね。個人的には大好きな季節です。 ということで、先日 CloudNativeDays Winter 2026 に参加してきました！（オンラインで） 私は昨年の4月頃に育休から復帰したのですが、復帰したてで参加したイベントのセッションがほとんどAIに関するセッションで埋め尽くされていてとても驚いた記憶があります。 今回もAI をテーマにしたセッションがとても多く、「AI ",
+      "clean_desc": "書きやすいし放置されやすいのでスキルって書いたけどプロンプト全部の話です。 導入: AIで生成したスキルは、冗長 必要ない理由: スキルのうちAIが生成した部分は、実行エージェントはすでに知っているため、スキルにある必要がない 有害な理由: AI に展開させたルールは、そのモデルの知識に固定される 結論: スキルだけは自分の言葉で自分の要求を書こう、それが原本なのだから",
       "summary_bullets": [
-        "はじめまして",
-        "プラス デジタル統括部門のにしだです",
-        "だんだん上着がないと寒い日も増えてきて、着々と冬へと季節が移ってきていますね"
+        "書きやすいし放置されやすいのでスキルって書いたけどプロンプト全部の話です",
+        "導入: AIで生成したスキルは、冗長 必要ない理由: スキルのうちAIが生成した部分は、実"
       ]
     },
     {
-      "id": "cbbea22f30b6",
-      "title": "NSA の耐量子勧告は本当にヤバイのか",
-      "url": "https://zenn.dev/sdotdevjp/articles/nsa-pq-briefing",
+      "id": "8518b390eab5",
+      "title": "ChatGPTに作業を任せる助手、Plusで世界提供",
+      "url": "https://zenn.dev/sugawara_ai/articles/ai-news-20261203",
       "source": "Zenn (AI)",
-      "published_at": "2026-12-04T11:53:39+09:00",
+      "published_at": "2026-12-05T03:34:55+09:00",
       "category": "モデル・技術",
-      "clean_desc": "12月3日の昼過ぎ、Cloudflare の CEO である Matthew Prince が X に意味深な投稿をしました。 Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted system",
+      "clean_desc": "2026年12月3日（木）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 AIが答えるだけでなく、作業を手伝う時代が近づいてきました。ChatGPTの助手がPlusで使えるようになり、声での会話も速くなっています。一方で、AI画像の見せ方や、学び方にも変化があるんですよ。今日は経営者の皆さんにも、個人でAIを学ぶ皆さんにも関係する話を、僕と一緒に見ていきましょう。 図解（完全解説版） ここなんですよ。ChatGPTが、質問に答える相手から、作業を手伝う助手へと広が",
       "summary_bullets": [
-        "12月3日の昼過ぎ、Cloudflare の CEO である Matthew Prince",
-        "Do not ignore this. Do not underestimate it. "
+        "2026年12月3日（木）のAIニュース完全解説版",
+        "図解を見れば本文を読まなくても分かる形にしています",
+        "AIが答えるだけでなく、作業を手伝う時代が近づいてきました"
       ]
     },
     {
-      "id": "b5854653882d",
-      "title": "【未来感】EdgeブラウザをAIが直接動かす！Copilot Coworkの自動入力が凄すぎた",
-      "url": "https://zenn.dev/softbank/articles/50f0d9bd3e35c2",
+      "id": "43807f6008f6",
+      "title": "定理証明ができる自作言語を作って Lean 4 で Vibe 証明をつけている話",
+      "url": "https://zenn.dev/ryo33/articles/tauto-vibe-proof-lean",
       "source": "Zenn (AI)",
-      "published_at": "2026-12-04T11:35:38+09:00",
+      "published_at": "2026-12-05T03:32:11+09:00",
       "category": "モデル・技術",
-      "clean_desc": "こんにちは、クラウドエンジニアの須藤です。 この記事では、Microsoft 365 Copilot の Copilot Cowork に追加された「Edge ブラウザ操作」の機能について、概要と実際の業務で試してみた結果を紹介していきたいと思います。 以前、催促の業務は Copilot Cowork にやってもらおう という記事で、Copilot Cowork がメールの確認からリマインドメールの送信までを自律的にこなしてくれる様子をご紹介しました。 Copilot Cowork はその後も進",
+      "clean_desc": "この記事は Lean 定理証明支援系言語 Advent Calendar 2026 の5日目の記事です。 自作言語の Tauto では、Lean 4をVibeコーディングしてメタ定理を検証しながら言語機能を拡充していきました。この記事ではその体験を元に分かったことや、今後の自作言語界隈での Lean 4 の活用について書きます。 Tauto は所有権・借用・線形型・代数的エフェクト/ハンドラ・型クラス・予算付き実行に、依存型と証明機能を持つ言語です。 この言語を制作したきっかけは、自作言語の S",
       "summary_bullets": [
-        "こんにちは、クラウドエンジニアの須藤です",
-        "この記事では、Microsoft 365 Copilot の Copilot Cowork",
-        "以前、催促の業務は Copilot Cowork にやってもらおう という記事で、Copi"
+        "この記事は Lean 定理証明支援系言語 Advent Calendar 2026 の5日",
+        "自作言語の Tauto では、Lean 4をVibeコーディングしてメタ定理を検証しながら",
+        "この記事ではその体験を元に分かったことや、今後の自作言語界隈での Lean 4 の活用につ"
       ]
     }
   ]
