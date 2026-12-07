@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06 11:28 JST",
-  "date": "2026年12月06日",
+  "updated_at": "2026-12-07 11:41 JST",
+  "date": "2026年12月07日",
   "headline_summary": "忙しい朝の30秒チェック！主要メディアやエンジニアコミュニティから最新のAI動向・技術アップデートを厳選してお届けします。",
   "total_count": 30,
   "categories": [
@@ -11,381 +11,381 @@
   ],
   "articles": [
     {
-      "id": "b3df790b1ee1",
-      "title": "AIアーティストについて解説",
-      "url": "https://qiita.com/good59548/items/fe8db3a99ca90decfd8e",
+      "id": "564a3301c746",
+      "title": "「2026アジアデジタルアート大賞展FUKUOKA」にて、当社AIクリエイターの田中 地平が静止画部門で優秀賞、AI Lab 研究員の田中 康二郎がインタラクティブアート部門で入賞 - 株式会社サイバーエージェント",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XczE3TURQUmNrQ3RmQTgwQmdqeXMwR3hrU3psM20ycnpQTDgwZnVzSjB0REFZVWdieXdHOE9fTEw3bFNCTmFKUkpUdjlSUzV1dFNCamY4WEtpM3VuTVE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T11:40:02+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "「2026アジアデジタルアート大賞展FUKUOKA」にて、当社AIクリエイターの田中 地平が静止画部門で優秀賞、AI Lab 研究員の田中 康二郎がインタラクティブアート部門で入賞 株式会社サイバーエージェント",
+      "summary_bullets": [
+        "「2026アジアデジタルアート大賞展FUKUOKA」にて、当社AIクリエイターの田中 地平"
+      ]
+    },
+    {
+      "id": "8f4275ce1a29",
+      "title": "コードを書く人からレビューする人へ――655社のデータが示すAIエージェント導入の現実",
+      "url": "https://qiita.com/mobileay/items/577bae87c9b2d04859ec",
       "source": "Qiita (AI)",
-      "published_at": "2026-12-06T11:22:53+09:00",
+      "published_at": "2026-12-07T11:33:33+09:00",
       "category": "モデル・技術",
-      "clean_desc": "AIアーティストとは、AI（人工知能）を主要な表現手段・制作基盤として創作活動を行うクリエイター、またはAI技術によって人格・歌声・ビジュアルが構築された仮想的な表現者（バーチャルアーティスト）を指す総称です。 ​従来の「楽器演奏」「絵筆」「手書きコーディング」といった個別...",
+      "clean_desc": "コードを書く人からレビューする人へ――655社のデータが示すAIエージェント導入の現実 元記事：The Coders Became Reviewers - Leslie Li（2026年11月19日公開。Fiona Chen・James Stratton「Artifici...",
       "summary_bullets": [
-        "AIアーティストとは、AI（人工知能）を主要な表現手段・制作基盤として創作活動を行うクリエ",
-        "​従来の「楽器演奏」「絵筆」「手書きコーディング」といった個別..."
+        "コードを書く人からレビューする人へ――655社のデータが示すAIエージェント導入の現実 元",
+        "Fiona Chen・James Stratton「Artifici..."
       ]
     },
     {
-      "id": "674ee9c0e632",
-      "title": "匂いのAI「Osmo」が言う「人間並み」の中身：会社の定義と、2023年の査読論文が示した範囲",
-      "url": "https://qiita.com/quotidia/items/f74e2f2fb888396c9b10",
+      "id": "167d2aab9f19",
+      "title": "Shopifyアプリを12週間で作り直した舞台裏――AIエージェント時代のモバイル開発組織",
+      "url": "https://qiita.com/mobileay/items/9cff69424ca8e50628de",
       "source": "Qiita (AI)",
-      "published_at": "2026-12-06T11:22:40+09:00",
+      "published_at": "2026-12-07T11:33:20+09:00",
       "category": "モデル・技術",
-      "clean_desc": "本記事は筆者が運営する AI Quotidia の海外ニュース解説記事です。 米国のスタートアップOsmoの創業者Alex Wiltschko氏が、人が嗅いで書いた匂いの記述1,000万件超などで学ばせた自社のAIは、人間並みの嗅覚の知能に達したと主張しています。 要...",
+      "clean_desc": "Shopifyアプリを12週間で作り直した舞台裏――AIエージェント時代のモバイル開発組織 元記事：How we rebuilt the Shopify app in 12 weeks - Shopify Engineering（2026年11月10日公開） 要約 Sh...",
       "summary_bullets": [
-        "本記事は筆者が運営する AI Quotidia の海外ニュース解説記事です",
-        "米国のスタートアップOsmoの創業者Alex Wiltschko氏が、人が嗅いで書いた匂い",
-        "要..."
+        "Shopifyアプリを12週間で作り直した舞台裏――AIエージェント時代のモバイル開発組織"
       ]
     },
     {
-      "id": "5f1966ec525a",
-      "title": "【AWS】AIエージェントの本当のコストが見える。AgentCoreとCloudWatch Omniのコスト可視化【AgentCore】",
-      "url": "https://qiita.com/Nana_777/items/207723c7e32bc669c7a6",
+      "id": "57ccee35517c",
+      "title": "AIコーディングでPRは2倍になった――でもレビューがボトルネックになった話",
+      "url": "https://qiita.com/mobileay/items/5a62fe55b5512a46eb33",
       "source": "Qiita (AI)",
-      "published_at": "2026-12-06T11:07:49+09:00",
+      "published_at": "2026-12-07T11:32:57+09:00",
       "category": "モデル・技術",
-      "clean_desc": "はじめに 2026年12月1日の re:Invent で、AI エージェントのコストを見るためのアップデートが発表されました。エージェントは、質問ごとにモデルの呼び出し回数やツールの使い方が変わるため、事前にコストを読みにくいものです。今回のアップデートで、エージェントの...",
+      "clean_desc": "AIコーディングでPRは2倍になった――でもレビューがボトルネックになった話 元記事：AI Writes Faster Than Humans Can Review: A Longitudinal Study of an Enterprise \"2×\" Mandate -...",
       "summary_bullets": [
-        "はじめに 2026年12月1日の re:Invent で、AI エージェントのコストを見る",
-        "エージェントは、質問ごとにモデルの呼び出し回数やツールの使い方が変わるため、事前にコストを",
-        "今回のアップデートで、エージェントの..."
+        "AIコーディングでPRは2倍になった――でもレビューがボトルネックになった話 元記事：AI"
       ]
     },
     {
-      "id": "6c0446f73715",
-      "title": "動画の30言語吹き替え（BGM維持）・無音AI動画への効果音付与・音源分離を1つのAPIで実装する（Seed Audio 1.5実践ガイド）",
-      "url": "https://qiita.com/wqtfdmscd/items/9d619f9f4bacf832359b",
+      "id": "ad80937f0167",
+      "title": "JAPAN AI、CONOCと共同開発した建設業向けAIエージェント「ミツモリAI」「ブザイAI」を提供開始 - Newscast.jp",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hcEJoUzRYb181UEtxWEZNZjBlOXViTXpueUcwbUVBbDBiVzZwekdiR2dSR00tUENFbENHXzNGWHMzXzIwRmZRRFloNWw2M0E?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T11:30:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "JAPAN AI、CONOCと共同開発した建設業向けAIエージェント「ミツモリAI」「ブザイAI」を提供開始 Newscast.jp",
+      "summary_bullets": [
+        "JAPAN AI、CONOCと共同開発した建設業向けAIエージェント「ミツモリAI」「ブザ"
+      ]
+    },
+    {
+      "id": "ea46daf61cae",
+      "title": "FFmpegで音声の欠落を無音補完し、文字起こしの時刻を保つ",
+      "url": "https://qiita.com/hironakamura_ai/items/19c98c7b07f409bdeff0",
       "source": "Qiita (AI)",
-      "published_at": "2026-12-06T11:05:08+09:00",
+      "published_at": "2026-12-07T11:29:03+09:00",
       "category": "モデル・技術",
-      "clean_desc": "はじめに：動画ローカライズとAI動画の「音」パイプラインが複雑すぎる問題 従来のテキスト読み上げ（TTS）APIはテキストを単一トラックのMP3に変換するだけなので、プロダクトデモ動画の多言語展開やAI生成動画の後処理を行う際、開発者は以下のような多段パイプラインを自前で...",
+      "clean_desc": "文字起こしの結果を元動画に重ねるなら、音声の欠落はWAVに書き出す前に無音で埋めておく。FFmpegで途中の1秒を抜いた音声を作って変換したら、後半の音がきっちり1秒前に詰まった。WAVを作った後で同じ補正をかけても、その1秒は戻らなかった。 手元では最初、変換後の長さだけ...",
       "summary_bullets": [
-        "はじめに：動画ローカライズとAI動画の「音」パイプラインが複雑すぎる問題 従来のテキスト読"
+        "文字起こしの結果を元動画に重ねるなら、音声の欠落はWAVに書き出す前に無音で埋めておく",
+        "FFmpegで途中の1秒を抜いた音声を作って変換したら、後半の音がきっちり1秒前に詰まった",
+        "WAVを作った後で同じ補正をかけても、その1秒は戻らなかった"
       ]
     },
     {
-      "id": "62486d38e80d",
-      "title": "事業拡大の新時代 AI活用し3人で年換算売上8000万ドルの企業が登場 - 株式会社エクサウィザーズ",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ObFZiRTQzZjdBRmw3NFY3X3BydDJQQ0U0LXdtMzJ3NW9zaVJPWjlPVXBUY0t5V21BV2hwazFpYTZOYy13QUlZSFZzekl3M20xMGZUeG9aWGlHeURxTjNvVDdXZFZxQQ?oc=5",
+      "id": "f0b825646d07",
+      "title": "孤独を癒やし人をつなぐ 話しかけてくれるAIロボット - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBSkRwN1NLS3N4d1g5UmlzejUxNVFKZVBjU2xjUkg3NHRDYVA0eGgxOF8wODgxZDlVVm5ycmtKVGlidWIzbkJGc0FGcmQybHJWWDhUdGhCNU0?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-06T10:24:55+09:00",
+      "published_at": "2026-12-07T11:01:40+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "事業拡大の新時代 AI活用し3人で年換算売上8000万ドルの企業が登場 株式会社エクサウィザーズ",
+      "clean_desc": "孤独を癒やし人をつなぐ 話しかけてくれるAIロボット 朝日新聞",
       "summary_bullets": [
-        "事業拡大の新時代 AI活用し3人で年換算売上8000万ドルの企業が登場 株式会社エクサウィ"
+        "孤独を癒やし人をつなぐ 話しかけてくれるAIロボット 朝日新聞"
       ]
     },
     {
-      "id": "9bb5f896cdf7",
-      "title": "AI成功への近道：開発者チームの迅速かつ測定可能な成果 - IBM",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRVQtOXE0MFluVVFCOWxHSkJoYlZVVTVJQVl6NnMtTFpXTEViY05ETjdpTHR6RHQ2S0pIZ3JibU1jazZuaUZUc2Q5a3BfcWV5QzFyZTVKSDVRX3RGeGctMVVwZUhvX1BVVWVvOVRfaXZZeHVXdDg5TkNrWU9jUFRwcw?oc=5",
+      "id": "336df34dc958",
+      "title": "著者の一言 : 業務に組み込むためのローカルLLM入門 ──環境構築・RAG・ファインチューニング | 技術評論社 - gihyo.jp",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MbV9vMmswUm84SEZ0OU42V2pIaTQtd1VYcGtOTjlXWFJqSGNiNGhmMVZVZXdsZ0VKMnFJbjFxNDVreFQyT0laVkwwZHZEdTQwNlZyWUZ0dy1YaVdzT2FWTUhrNFFQY08yWTFJYQ?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-06T10:13:35+09:00",
+      "published_at": "2026-12-07T11:00:05+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "AI成功への近道：開発者チームの迅速かつ測定可能な成果 IBM",
+      "clean_desc": "著者の一言 : 業務に組み込むためのローカルLLM入門 ──環境構築・RAG・ファインチューニング | 技術評論社 gihyo.jp",
       "summary_bullets": [
-        "AI成功への近道：開発者チームの迅速かつ測定可能な成果 IBM"
+        "著者の一言 : 業務に組み込むためのローカルLLM入門 ──環境構築・RAG・ファインチュ"
       ]
     },
     {
-      "id": "1f03036a8866",
-      "title": "生成AIパイロットの枠を超えて規模を拡大するためのステップ - IBM",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZXhFLXo2cUcxXzZ5ak41cGlzYml2VXlCYUVlcFRPR2U0dDNiQ3hMempXOVJ4My1xdkplX1BoWkxmTTR0UGtTMmNvLVd1bEVudmJKWDVRU3VPZDcwRTFQNGFHRXdHb1VsU3h2M2MxR003NkE0LWI1VVN1RmpMVllTbkk3SDhIYXE0ZFg1RGoxSUFMaEtGRm5WZ3hxenk?oc=5",
+      "id": "dac024eea9b5",
+      "title": "中国への流出懸念で米国「AI暗号研究」にブレーキ…グーグルやオープンAIなど一時中断（中央日報日本語版） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UQ25UV2JISmE5dnp1OFpMNnZZWG42MFRMNFQzaVdYdl9QWnpvSC1ZSmhLRklPYmc3ZGVtN1lESFh6anRmQ0dBZ05IMEJvdGNtSFhLQzdScjMwWEVnbnVuT2JKUWdFU01aREJkR3p6SC1oUjJMM1k2UjhiN3hROGM?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-06T10:13:28+09:00",
+      "published_at": "2026-12-07T10:58:56+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "生成AIパイロットの枠を超えて規模を拡大するためのステップ IBM",
+      "clean_desc": "中国への流出懸念で米国「AI暗号研究」にブレーキ…グーグルやオープンAIなど一時中断（中央日報日本語版） Yahoo!ニュース",
       "summary_bullets": [
-        "生成AIパイロットの枠を超えて規模を拡大するためのステップ IBM"
+        "中国への流出懸念で米国「AI暗号研究」にブレーキ…グーグルやオープンAIなど一時中断（中央"
       ]
     },
     {
-      "id": "06e1016ce4ee",
-      "title": "米AI、ネットの脆弱性発見 大手2社が声明、将来的に影響も - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UeVYzVWRBbVVYRmpzN3AxZFZpZ3pEMmZCSzN2VDZBWVh6MHZnTW9qNzBHVlFDSVUwb0U3VjNTWlMycDQxek1NS2MybkhJSHlJ?oc=5",
+      "id": "1e760c6d284d",
+      "title": "AIデータセンターの「2/3」が幻に？ 空前の建設ラッシュ、その先に待つ「残酷な結末」 - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PaEQ1ZzJkaVZoYk0xN3QtczhKMjh2bVlnNnJ4ckRvNW00OGtLeFVVR2REQXZ2Qm1QUGtXRG9SeG5JNHdDckF3NnZaN1NGLW8?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-06T10:03:24+09:00",
+      "published_at": "2026-12-07T10:49:14+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "米AI、ネットの脆弱性発見 大手2社が声明、将来的に影響も Yahoo!ニュース",
+      "clean_desc": "AIデータセンターの「2/3」が幻に？ 空前の建設ラッシュ、その先に待つ「残酷な結末」 ビジネス+IT",
       "summary_bullets": [
-        "米AI、ネットの脆弱性発見 大手2社が声明、将来的に影響も Yahoo!ニュース"
+        "AIデータセンターの「2/3」が幻に",
+        "空前の建設ラッシュ、その先に待つ「残酷な結末」 ビジネス+IT"
       ]
     },
     {
-      "id": "53610430eab2",
-      "title": "“AI超え”の水晶玉〈コラム一草一味〉（福祉新聞WEB） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uR3kwY3EzWUltOTRrUkptSGlnNG9QZXFjMWNpNkV6TWJGRzlNTkpad2dfU3pnZzJCbmpGc3I0djF0UjFZT3FDYkxpWEd3bkVzZjhuU3lraUpUN0hXM2NOdGVmNDhuSHB0dHZ6MmlvVElDOTd0a3BvaGJYTUJpMm8?oc=5",
+      "id": "4dfc2f23576e",
+      "title": "米NSA、AI活用の暗号研究に広範な規制を検討か（あたらしい経済） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RbWt2ZzlNUk10RjAxdGxlMDdLMk9MTUttZk0zeEJzakhnQ2x2R0R3SXR6bC1CQkYzNzI5bkV5NVBnRVB1LTdpcjItTnprYzhRbGlPSVNneEVjaldLV0piQUlwMmh6YUI0c3ZaWTBVWTVaTC1qbWdRWjF5QWc4UGM?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-06T10:00:06+09:00",
+      "published_at": "2026-12-07T10:42:54+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "“AI超え”の水晶玉〈コラム一草一味〉（福祉新聞WEB） Yahoo!ニュース",
+      "clean_desc": "米NSA、AI活用の暗号研究に広範な規制を検討か（あたらしい経済） Yahoo!ニュース",
       "summary_bullets": [
-        "“AI超え”の水晶玉〈コラム一草一味〉（福祉新聞WEB） Yahoo!ニュース"
+        "米NSA、AI活用の暗号研究に広範な規制を検討か（あたらしい経済） Yahoo!ニュース"
       ]
     },
     {
-      "id": "439c35cb88b3",
-      "title": "YouTube、AI生成曲をサブスクの収益分配から除外 - CNET Japan",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4Tk9MTVEwRXdlZ05WV2pFZnk4dk04dEVFSHJ2M2ZGYUtNcDlYc19Ea2R1WGVGWGZ0RjNkM29JY2VZa3h4QzRwS1ZfQXh2d3dYN1E?oc=5",
+      "id": "7d3988c78f67",
+      "title": "中国AI、米国との技術格差が2027年に再拡大へ－米半導体輸出規制が重し、BI分析 - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUVhvMGdodGpyeUdzalp5MVBnZlpfU2dUQ2UxV1Zwbm5tTEhxZTZrNEJtX1EyS0J3VmF2ZVBFcUdtUVE3NVRJdHJlMnhBZ2JMelhKanhRS2xXU09hV21CSDRxSy1DMU5OX2tmM3c0d1dkQlBJMEhlWXd1ZDVHdHpLZlUtZ2NncWlhX0dGcWJn?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-06T09:50:00+09:00",
+      "published_at": "2026-12-07T10:39:00+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "YouTube、AI生成曲をサブスクの収益分配から除外 CNET Japan",
+      "clean_desc": "中国AI、米国との技術格差が2027年に再拡大へ－米半導体輸出規制が重し、BI分析 Bloomberg",
       "summary_bullets": [
-        "YouTube、AI生成曲をサブスクの収益分配から除外 CNET Japan"
+        "中国AI、米国との技術格差が2027年に再拡大へ－米半導体輸出規制が重し、BI分析 Blo"
       ]
     },
     {
-      "id": "e51657d28a55",
-      "title": "オープンAIとアンソロピック 「インターネット上の暗号技術に脆弱性」共同発表 - TBS NEWS DIG",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15ckdvcC1Xci1kcUlUV051VGlVZG5CcGIxZmJmLUZsR2tVQzhSVnoyU0JhSm5MVHJsd29wUVZ4azlkLUM4TGc2UzhidDZlYVY5TGltZjJVaw?oc=5",
+      "id": "ef333bb48ad6",
+      "title": "日立パワーソリューションズ: Gemini で現場主導の AI エージェント開発を自走化し、業務の安全と品質向上、効率化を追求 - Google Cloud",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWldoak0wZkhNUko0blpEamNtRkNOOEZLV25EV3NNTmJ6TEhzcy1vWjJkbWhFU0syWldWdk1idzJ4T1dUbGx0T215Y0tFME5mUXBxVkpJQm82QWsxNnhBRTBpdlBac0ZGZ24tTGdBMkRCcUtsQllXeTN0NmVURDZmQ0ttRlRCcWR0aXJZbGx2OW91WnVXejRzX19jUVJXV3JpZlpjZlhGMUQ3S2J3SzA3cHVoN0lwMUE?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-06T09:17:20+09:00",
+      "published_at": "2026-12-07T10:38:20+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "オープンAIとアンソロピック 「インターネット上の暗号技術に脆弱性」共同発表 TBS NEWS DIG",
+      "clean_desc": "日立パワーソリューションズ: Gemini で現場主導の AI エージェント開発を自走化し、業務の安全と品質向上、効率化を追求 Google Cloud",
       "summary_bullets": [
-        "オープンAIとアンソロピック 「インターネット上の暗号技術に脆弱性」共同発表 TBS NE"
+        "日立パワーソリューションズ: Gemini で現場主導の AI エージェント開発を自走化し"
       ]
     },
     {
-      "id": "be16cb9a3ecb",
-      "title": "建設や医療にAI重点導入 政府案 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92Q01IbGdyS3l6MTFtSW10YXliX0s3amxhblFDY3R0akpoQnJlaXdGT3VlblFqV0Q2TTdQOVQ3UTY3ZGFlSmJYa0NiXzcyRWpQ?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-06T09:17:04+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "建設や医療にAI重点導入 政府案 Yahoo!ニュース",
-      "summary_bullets": [
-        "建設や医療にAI重点導入 政府案 Yahoo!ニュース"
-      ]
-    },
-    {
-      "id": "eff4c1760bf3",
-      "title": "ITシステムの暗号技術に脆弱性 米AI大手2社が共同声明、「次世代」への早期移行推奨（産経新聞） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vVjU3aXZZV2djcHVPUFlEdXZFMkJiZzlDbThqbTRUa1RDZ0V3Rkk1bFFCSC1XTG1kbnZPbEJ0UVhlRmZuNU1CS19Wd0hMSTRFXzFyM0NvQ3BDa3VKUVBDZGpQZjRJdDhiQ3V0UERlV2VuTzM4eDNub1AzVWxpb28?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-06T09:01:51+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "ITシステムの暗号技術に脆弱性 米AI大手2社が共同声明、「次世代」への早期移行推奨（産経新聞） Yahoo!ニュース",
-      "summary_bullets": [
-        "ITシステムの暗号技術に脆弱性 米AI大手2社が共同声明、「次世代」への早期移行推奨（産経"
-      ]
-    },
-    {
-      "id": "5eb8bc4ab953",
-      "title": "AIを大企業の支配から私たちの手に ニューヨーク・タイムズコラム [AIの時代] - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hR1FQeWpzcENpWDVEbEZDckJmdnNRa19KQjIwLVV6ZWdGNXNDZVRqdzVLV2RkcmlrSUZzWkJESWpCME9fNnVjVWdjLWNVSTZuX3NTTGs0SUwwX0l0RkNQMmZINGV4Ymc?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-06T09:00:00+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "AIを大企業の支配から私たちの手に ニューヨーク・タイムズコラム [AIの時代] 朝日新聞",
-      "summary_bullets": [
-        "AIを大企業の支配から私たちの手に ニューヨーク・タイムズコラム [AIの時代] 朝日新聞"
-      ]
-    },
-    {
-      "id": "987b327d19fe",
-      "title": "アリババ、約3倍大きい自社AIに匹敵とうたう小型AIを公開 100万トークン対応で商用可（ビジネス＋IT） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53Vlh0YlZwM1JKOVNWczVmdXdYNnNUM2dhamZBNmFiMXBqclVBZkhzWnVXZF9JV3pOaEpWSVdsVmR0OUM3SjNMTDBJSTVpRVJBdTE3QVhpLUpRZGEwbGRSUXAwMDV5V1A0SWJKNjgwbUNPVFRDeTFQVzEtTkUyX0E?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-06T08:55:06+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "アリババ、約3倍大きい自社AIに匹敵とうたう小型AIを公開 100万トークン対応で商用可（ビジネス＋IT） Yahoo!ニュース",
-      "summary_bullets": [
-        "アリババ、約3倍大きい自社AIに匹敵とうたう小型AIを公開 100万トークン対応で商用可（"
-      ]
-    },
-    {
-      "id": "d6ffce45f0f2",
-      "title": "“光”で計算する新世代チップ、AIのエネルギー問題に挑む - WIRED.jp",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSUpLdk5xRGdIRFlqcEhrS1BOX3NOQ3N6dDRmM2xxbVBDeGVNakpobUhlbFdTNEtSSVZPeGNONWI2ckNCY1ZEbVA4bVlZSV93eTVtVDJwRjlZcHFCbFYyQ2pYSHA4S0ZKM0R6ZGZyeEk5dE8xWFI4aUJPb0tMWHlXMFlUWG00UGx6?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-06T08:00:00+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "“光”で計算する新世代チップ、AIのエネルギー問題に挑む WIRED.jp",
-      "summary_bullets": [
-        "“光”で計算する新世代チップ、AIのエネルギー問題に挑む WIRED.jp"
-      ]
-    },
-    {
-      "id": "8069950f5692",
-      "title": "アンソロピックとOpenAI、AI試験で暗号の弱点発見 自社の耐量子移行は27年前半に（ビジネス＋IT） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wMjQ1TFBDUW9PSjlJd0RvNDlkZG9Yb3Q0QVo1WlRRNFlIaktPSHZtWlZJZUtvQ01vUngwQkswVXZTTzE3YkZ5Qmhfd2UtcFBjX0M1NVFVYTBHd1hNU0xUZW9KczRJOWJqZlVHWHJmVWw3OTNlWjZ1a0pueFpFMGM?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-06T07:55:06+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "アンソロピックとOpenAI、AI試験で暗号の弱点発見 自社の耐量子移行は27年前半に（ビジネス＋IT） Yahoo!ニュース",
-      "summary_bullets": [
-        "アンソロピックとOpenAI、AI試験で暗号の弱点発見 自社の耐量子移行は27年前半に（ビ"
-      ]
-    },
-    {
-      "id": "25c803cf78fc",
-      "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
-      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+      "id": "19e3783a0a71",
+      "title": "GPU時代の最先端計算に、なぜFortran？開発者が語る20万行のコード資産をAI時代につなぐ挑戦 - レバテックLAB",
+      "url": "https://levtech.jp/media/detail_976/",
       "source": "はてブ (IT/AI)",
-      "published_at": "2026-12-06T07:47:47+09:00",
+      "published_at": "2026-12-07T10:35:28+09:00",
       "category": "ツール・活用",
-      "clean_desc": "米Anthropicと米OpenAIは12月5日（現地時間）、両社の研究者が未公開のAIモデルをテストする中で、インターネットを守る暗号技術の一部に弱点を見つけていたと共同声明で明らかにした。 米国家安全保障局（NSA）が12月2日に耐量子暗号（PQC）への即時移行を勧告した際に言及したのは、この発見という。両社は「一般市民...",
+      "clean_desc": "西澤誠也 理化学研究所 計算科学研究センター 複合系気候科学研究チーム／次世代計算基盤アプリケーション開発ユニット 上級研究員。京都大学大学院理学研究科博士課程修了。大気物理・気象シミュレーションを専門とし、気象・気候モデリング基盤「SCALE」の開発やGPU対応に携わる。生成AIを活用した科学技術計算ソフト...",
       "summary_bullets": [
-        "米Anthropicと米OpenAIは12月5日（現地時間）、両社の研究者が未公開のAIモ",
-        "米国家安全保障局（NSA）が12月2日に耐量子暗号（PQC）への即時移行を勧告した際に言及",
-        "両社は「一般市民..."
+        "西澤誠也 理化学研究所 計算科学研究センター 複合系気候科学研究チーム／次世代計算基盤アプ",
+        "京都大学大学院理学研究科博士課程修了",
+        "大気物理・気象シミュレーションを専門とし、気象・気候モデリング基盤「SCALE」の開発やG"
       ]
     },
     {
-      "id": "8a230495f6d0",
-      "title": "AI相場は終わったのか､2000年IT相場と酷似する危険な兆候 - 四季報オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1UNHlnLTlKVHd6ZnQ3N1NqMUJkTDNWcGRGN3FoUnNsY2JaWlhyNGcxT2J3cmpkZ2pTbjFjWmRNQVV6TTBOVmxCUEJkS2taSE0xeV9SRlJYTQ?oc=5",
+      "id": "b88e6c2a3fb4",
+      "title": "アンソロピックとオープンAI、暗号技術の脆弱性について共同声明を公開（あたらしい経済） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50cnJqWDRrbGJkVDVYSjJUWFRXTlpNdzNsaGtPNDdtYWpLNEtibGxxaUI5NEhFUk5tc2VIdzRPVnMxeFR2RXNxMGxXTGNWbFlEQTBOc1FXSGpPM2RRQ2hLSmMtT1dheHFWQVJYYXZYMTNlWTIxNU9xUlo2NzNjMEE?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-06T07:30:00+09:00",
+      "published_at": "2026-12-07T10:19:38+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "AI相場は終わったのか､2000年IT相場と酷似する危険な兆候 四季報オンライン",
+      "clean_desc": "アンソロピックとオープンAI、暗号技術の脆弱性について共同声明を公開（あたらしい経済） Yahoo!ニュース",
       "summary_bullets": [
-        "AI相場は終わったのか､2000年IT相場と酷似する危険な兆候 四季報オンライン"
+        "アンソロピックとオープンAI、暗号技術の脆弱性について共同声明を公開（あたらしい経済） Y"
       ]
     },
     {
-      "id": "a66e13229f0f",
-      "title": "AI黒字リストラ 人員半減も 大手人事部長の本音、それでも「AIで人を減らさない」企業が7割の理由 #エキスパートトピ - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeWhvUndRMldyWjA0U2c3djNJUGstTU1Gc19xemx0U2E0dk1TWTVPaGdjeDd6MDBuRFRCUEoxS3Z5WGwtLUxLUWVUejJ6eVl2VW9sUExfNUhESEt0MUdwZGpEUUVabG9GOW1lU0FFY1p0OTFfR2owQW52LXJVSnhSRVJqYlg1ZHBz?oc=5",
+      "id": "f22710a04d68",
+      "title": "【逆風・AI相場への接し方】高収益なのに忘れ去られたテーマに注目 - 株探",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hVmxPcWt5eEZkTVdTdFE0S05JdS1kTHNfOVVJSGRpM2M3UEpzbVhtc3ZnQjRfanFGR09EaEFXWG5CUUZOZmFWbGNWcmFSWnRtWHJTMm5KcEdpVUx5TXh4bQ?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-06T07:22:08+09:00",
+      "published_at": "2026-12-07T10:15:01+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "AI黒字リストラ 人員半減も 大手人事部長の本音、それでも「AIで人を減らさない」企業が7割の理由 #エキスパートトピ Yahoo!ニュース",
+      "clean_desc": "【逆風・AI相場への接し方】高収益なのに忘れ去られたテーマに注目 株探",
       "summary_bullets": [
-        "AI黒字リストラ 人員半減も 大手人事部長の本音、それでも「AIで人を減らさない」企業が7"
+        "【逆風・AI相場への接し方】高収益なのに忘れ去られたテーマに注目 株探"
       ]
     },
     {
-      "id": "7478062c5a2f",
-      "title": "関西大学 社会人向けオンラインリカレント講座を開講 DX・生成AIから企業リスクまで実践的な学びを提供 - 大学ジャーナルオンライン",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1XUENUNldjUk5JMVRqa2Q4WVpRM2xjSmpZQkNhQmRHN2FjaVBQd214ZDc4dGc5U1g4Mi1NZUJnZlNvekhaaGFB?oc=5",
+      "id": "9855d5240b1d",
+      "title": "2026年度 【デジタルラボイノベーション】防災備蓄マネジメントにＡＩ・ロボットを導入！ 実証実験を実施します - 福山市ホームページ",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtdGJza1JhUWpCZU80OEt4eU9ieHhCLTdiaF9IN09PMFNVd1JISU5XQ2t4OWxtVlNaQ1hRM3V5R1RwTlk1QVp1aEhkeXhsVWRKNll3emdGLUhrU1NjTWxnbGFoNkNzWnVFOHdXWjU0Q0hMaE5H?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-06T07:05:33+09:00",
+      "published_at": "2026-12-07T10:11:53+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "関西大学 社会人向けオンラインリカレント講座を開講 DX・生成AIから企業リスクまで実践的な学びを提供 大学ジャーナルオンライン",
+      "clean_desc": "2026年度 【デジタルラボイノベーション】防災備蓄マネジメントにＡＩ・ロボットを導入！ 実証実験を実施します 福山市ホームページ",
       "summary_bullets": [
-        "関西大学 社会人向けオンラインリカレント講座を開講 DX・生成AIから企業リスクまで実践的"
+        "2026年度 【デジタルラボイノベーション】防災備蓄マネジメントにＡＩ・ロボットを導入",
+        "実証実験を実施します 福山市ホームページ"
       ]
     },
     {
-      "id": "ae5f9de2c31c",
-      "title": "5大AIに「既出と被るな」とMCP活用案を継ぎ足しリレーさせた結果。llms.txt挙動と各AIの性格が浮き彫りに",
-      "url": "https://zenn.dev/meshu/articles/a75aeb3da0f655",
-      "source": "Zenn (AI)",
-      "published_at": "2026-12-06T06:17:17+09:00",
-      "category": "モデル・技術",
-      "clean_desc": "前回の記事で、Laravel 12 製のオープンソース B2B 受発注プラットフォーム 「MESHu（メッシュ）」 を公式 MCP（Model Context Protocol）サーバー化し、15年前の Celeron PC 上の AI 社員「alisa」から実接続するまでをまとめました。 公開した夜、布団の中でふとこんな実験を思いつきました。 「開発側で考えた10案をスタート地点にして、『既出と一切被らない新しい MCP 活用アイデアを3つ出して』と 5大AI（Perplexity → Bin",
-      "summary_bullets": [
-        "前回の記事で、Laravel 12 製のオープンソース B2B 受発注プラットフォーム 「",
-        "公開した夜、布団の中でふとこんな実験を思いつきました",
-        "「開発側で考えた10案をスタート地点にして、『既出と一切被らない新しい MCP 活用アイデ"
-      ]
-    },
-    {
-      "id": "7bb2054b8d41",
-      "title": "最近のわたくし的AI事情：Geminiを使うようになってきた",
-      "url": "https://zenn.dev/yamadatt/articles/20261206-my-ai-usage-2026-12",
-      "source": "Zenn (AI)",
-      "published_at": "2026-12-06T06:00:05+09:00",
-      "category": "モデル・技術",
-      "clean_desc": "ひまプロ談話室 - Qiita Advent Calendar 2026に参加している記事です。 10月10日の記事で、年末あたりにまた定点観測として振り返りたい、と書きました。それから2か月弱、OpenAI、Anthropic、Googleの3社とも新しいモデルを出しています。 前回からの変化を中心に、12月6日時点の使い方と課金状況を記録します。また、前回「これからやる」と書いたことの答え合わせも兼ねています。 この記事では前回と同じく、プライベートで課金しているAIサービスについて書きます",
-      "summary_bullets": [
-        "ひまプロ談話室 - Qiita Advent Calendar 2026に参加している記事",
-        "10月10日の記事で、年末あたりにまた定点観測として振り返りたい、と書きました",
-        "それから2か月弱、OpenAI、Anthropic、Googleの3社とも新しいモデルを出"
-      ]
-    },
-    {
-      "id": "7a76cda0f839",
-      "title": "AIで進化する「ロボット軍隊」 人はドローン戦争を制御できるか [高市政権の安保見直し][安全保障関連3文書] - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RM2dIcEVYNzhPM1VSZXJmWlF6Rmp1Z3VwM2U2eDJwT1dld0RkYUZjNW1FMnFySUg2ZUdxYTNyaHRKa0JlNzZXQnQ5X2hSTEZlT3NZZWJUc0tFZTZRWnJTM0w3YUtRTk0?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-06T06:00:00+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "AIで進化する「ロボット軍隊」 人はドローン戦争を制御できるか [高市政権の安保見直し][安全保障関連3文書] 朝日新聞",
-      "summary_bullets": [
-        "AIで進化する「ロボット軍隊」 人はドローン戦争を制御できるか [高市政権の安保見直し]["
-      ]
-    },
-    {
-      "id": "848890affb03",
-      "title": "【チャンピオンズC】AI予想 ムルソー実績舞台で“下克上” - スポニチ競馬Web",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtU19LX1VWcTdNVzdLa1BqaWRIVmZIYW9IYWZmREE0UjJpQzhkWS1TcU1zT0JjU1pGSFJ3Sk9iRExlbGJFc2pRVkhGR0QwTEdRQXlUTDZDRk9feHdTbHFxcWJaelphLWVIUkE?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-06T05:30:00+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "【チャンピオンズC】AI予想 ムルソー実績舞台で“下克上” スポニチ競馬Web",
-      "summary_bullets": [
-        "【チャンピオンズC】AI予想 ムルソー実績舞台で“下克上” スポニチ競馬Web"
-      ]
-    },
-    {
-      "id": "1783a6e976f6",
-      "title": "AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し",
-      "url": "https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/",
+      "id": "2cfeac67c568",
+      "title": "480回計測して分かった、Claude Codeのトークン節約 - Findy Tech Blog",
+      "url": "https://tech.findy.co.jp/entry/2026/12/07/070000",
       "source": "はてブ (IT/AI)",
-      "published_at": "2026-12-06T05:29:06+09:00",
+      "published_at": "2026-12-07T10:09:48+09:00",
       "category": "ツール・活用",
-      "clean_desc": "AnthropicとOpenAIが2026年12月5日に共同声明を発表し、未公開のAIモデルのテストを通じて、インターネットの安全性を支える暗号技術の一部に弱点を発見したことを明らかにしました。両社は自社システムの耐量子暗号(ポスト量子暗号、PQC)への移行完了時期を2027年前半に前倒しするとともに、AIモデルによる暗号技術への...",
+      "clean_desc": "こんにちは。ファインディ株式会社でアプリケーションエンジニアをしている西村です。 ファインディのエンジニアはClaude CodeのUltraまたはMaxプランを利用しています。メンバーによっては週間リミットをあっという間に使い切ってしまうことが増えているため、Claude Codeのトークン量を削減する手段を探していました。...",
       "summary_bullets": [
-        "AnthropicとOpenAIが2026年12月5日に共同声明を発表し、未公開のAIモデ",
-        "両社は自社システムの耐量子暗号(ポスト量子暗号、PQC)への移行完了時期を2027年前半に"
+        "こんにちは",
+        "ファインディ株式会社でアプリケーションエンジニアをしている西村です",
+        "ファインディのエンジニアはClaude CodeのUltraまたはMaxプランを利用してい"
       ]
     },
     {
-      "id": "faa1e0518673",
-      "title": "AI画像のC2PA来歴をPythonで確認する：iTXtと署名順序の落とし穴",
-      "url": "https://zenn.dev/gospel/articles/c2pa-png-itxt-provenance-verify",
-      "source": "Zenn (AI)",
-      "published_at": "2026-12-06T05:07:34+09:00",
-      "category": "モデル・技術",
-      "clean_desc": "生成AIの画像を納品されて「これは本当にそのモデルが生成したのか」を確かめたい。ところが確認の実務は、ビューアで開いて終わりではありません。どの層に何が書かれていて、誰が署名し、どの順序で書き込まれたのかを読めないと、確認したつもりで何も確認できていません。 PNG の中には最低 2 種類の来歴が同居します。発行者が署名した C2PA マニフェストと、生成要求・判定を自分で残すテキストチャンクです。この記事では、その両方を標準ライブラリだけで読む方法と、書き込む順序を間違えると署名が無効になる具",
+      "id": "4073287410be",
+      "title": "2026年商品・サービス選びにおけるAI利用実態調査 - MMD研究所",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50YXh1X1ByaWROdi1pREJDRnZlSHZkM2dzMkxqSFFjQ0lhcGRWRW9zbFM0QmxCNkxReVhveXplZXdYMDVLbklTTTBGZzBSdlBZbmJBclNlR3RyVlZkN3c?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T10:01:08+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "2026年商品・サービス選びにおけるAI利用実態調査 MMD研究所",
       "summary_bullets": [
-        "生成AIの画像を納品されて「これは本当にそのモデルが生成したのか」を確かめたい",
-        "ところが確認の実務は、ビューアで開いて終わりではありません",
-        "どの層に何が書かれていて、誰が署名し、どの順序で書き込まれたのかを読めないと、確認したつも"
+        "2026年商品・サービス選びにおけるAI利用実態調査 MMD研究所"
       ]
     },
     {
-      "id": "3907c6545c7a",
-      "title": "大手8社が「暗号を今すぐ替えて」と声明。AIおもちゃ規制も",
-      "url": "https://zenn.dev/sugawara_ai/articles/ai-news-20261204",
-      "source": "Zenn (AI)",
-      "published_at": "2026-12-06T04:35:34+09:00",
-      "category": "モデル・技術",
-      "clean_desc": "2026年12月4日（金）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 今日は、錠前の話から始めます。Amazon、Google、OpenAIなど大手8社が、そろって「暗号を早く新しいものに替えよう」と声明を出したんです。ほかにも、子ども向けAIおもちゃの販売ルール、LinkedInで増えるAIの文章、Claudeが会社の建物の中で動く話、Claude Codeの更新。僕が毎朝自分の仕組みで集めて読んでるニュースから、経営者にも、AIを学んでる個人にも効く5本を",
+      "id": "d34f9614c2c4",
+      "title": "デジタル庁、AI前提の規制見直しやAIエージェントの論点を整理した専門調査会資料を公開 - CodeZine",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTRUs0YlpWT2VkczFkY3ZFaFJqWXNFV1JCVXRRR3hZWHl0SzdkdDhHemttcVR1UnFsZ1hjeDVUTWtpMFNzLUh5U2VMcDEwUQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T10:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "デジタル庁、AI前提の規制見直しやAIエージェントの論点を整理した専門調査会資料を公開 CodeZine",
       "summary_bullets": [
-        "2026年12月4日（金）のAIニュース完全解説版",
-        "図解を見れば本文を読まなくても分かる形にしています",
-        "今日は、錠前の話から始めます"
+        "デジタル庁、AI前提の規制見直しやAIエージェントの論点を整理した専門調査会資料を公開 C"
       ]
     },
     {
-      "id": "c4f269c9a108",
-      "title": "スマートグラス Even Realities G2 を半年使った。使い道はターミナルの機能で見つかった",
-      "url": "https://zenn.dev/kaminariume/articles/even-realities-g2-half-year-review",
-      "source": "Zenn (AI)",
-      "published_at": "2026-12-06T03:40:11+09:00",
-      "category": "モデル・技術",
-      "clean_desc": "この記事は、筆者が実際に行った作業と判断をもとに、AI（Claude）が文章を書いています。筆者は題材と方針を指示し、内容が事実と合っているかを確認したうえで公開を判断しています。文章には直接手を入れず、修正はAIへの依頼で行っています。 スマートグラスの Even Realities G2（以下、G2）を、2026年6月から使っています。この記事は、G2 がどんな機器で、半年使ってどうだったかの紹介です。 筆者は、G2 から AI エージェント（Claude Code）に話しかけて使っています",
+      "id": "df3011a986aa",
+      "title": "藤原ヒロシがAIを語る「分身？ 要らないですね。一番面白いところを取られたくない」 - WWDJAPAN",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3SVdXTVZGRDMwTVBJVVZqeWxrMHdSc1UtUklxbXpjel9zbEladXFPVm95eUp2dzNaZkxZSkM1emNUaVhMQWFiSkNPSVdzbUVXVE9Z?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T09:57:55+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "藤原ヒロシがAIを語る「分身？ 要らないですね。一番面白いところを取られたくない」 WWDJAPAN",
       "summary_bullets": [
-        "この記事は、筆者が実際に行った作業と判断をもとに、AI（Claude）が文章を書いています",
-        "筆者は題材と方針を指示し、内容が事実と合っているかを確認したうえで公開を判断しています",
-        "文章には直接手を入れず、修正はAIへの依頼で行っています"
+        "藤原ヒロシがAIを語る「分身",
+        "要らないですね",
+        "一番面白いところを取られたくない」 WWDJAPAN"
       ]
     },
     {
-      "id": "1a7ec29480fd",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "id": "488237315bc8",
+      "title": "歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zeGhYZi1Zc1FPejUtRjhlNUQ0S1RIeTlEWm5mSjJXaGg4OGN4ODN6cXdRRkM2OFI3czQzdmxtblNkV05RcE9CQnNUYnEwTUNkQ0dTZG5DeWRNM3pRa1pOd3pIVmdoQkxuZWFLXw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T09:47:19+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」 ITmedia",
+      "summary_bullets": [
+        "歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」 ITme"
+      ]
+    },
+    {
+      "id": "4d06bd0a6ffb",
+      "title": "「JAPAN SCIENTIST AI JAM SESSION 2026」を開催しました - 理化学研究所",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfeTdfSi03ME94anNWSERGc21mYUw1MUlrRmNrQXVZSkpTZlB0ZGM2ZnhHZHpteXduRGREcEhleHZ2bTZCQzRDZWJEZUhhUnppVTFQd19Gd0Y5UFh0TF9fM0lyd29WUQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T09:38:32+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "「JAPAN SCIENTIST AI JAM SESSION 2026」を開催しました 理化学研究所",
+      "summary_bullets": [
+        "「JAPAN SCIENTIST AI JAM SESSION 2026」を開催しました "
+      ]
+    },
+    {
+      "id": "860f96f0f166",
+      "title": "「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える",
+      "url": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
       "source": "はてブ (IT/AI)",
-      "published_at": "2026-12-06T02:58:29+09:00",
+      "published_at": "2026-12-07T09:23:35+09:00",
       "category": "ツール・活用",
-      "clean_desc": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These",
+      "clean_desc": "はじめに 生成AIによって、ソフトウェア開発は大きく変わり始めています。 コード生成だけでなく、設計、テスト、レビュー、障害解析など、SDLC（Software Development Life Cycle）の多くの工程でAIが利用されるようになりました。 開発効率や品質が向上するのはもちろん重要です。 しかし、本当に大きな変化はそこでは...",
       "summary_bullets": [
-        "In recent months, while testing unreleased mo"
+        "はじめに 生成AIによって、ソフトウェア開発は大きく変わり始めています",
+        "コード生成だけでなく、設計、テスト、レビュー、障害解析など、SDLC（Software D",
+        "開発効率や品質が向上するのはもちろん重要です"
+      ]
+    },
+    {
+      "id": "cd5f8aecbee7",
+      "title": "自衛隊指揮ＡＩ導入やめよ/山添氏 国際ルール策定リードを/参院外防委 | しんぶん赤旗 - 日本共産党",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DMldvYzFsaURvY2g0bHBOZFVQQzRDV25YMDMzMGhrQVJfSXZkYUk4dncydlNDa1VrS3BIbThUYk9lS25Nd3VGOWpFY1NDN2U4UVZHeF9GUGFNZ3h4QVl4QS11c08ybVdKc0VpVDFVaHNmaldX?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T09:06:19+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "自衛隊指揮ＡＩ導入やめよ/山添氏 国際ルール策定リードを/参院外防委 | しんぶん赤旗 日本共産党",
+      "summary_bullets": [
+        "自衛隊指揮ＡＩ導入やめよ/山添氏 国際ルール策定リードを/参院外防委 | しんぶん赤旗 日"
+      ]
+    },
+    {
+      "id": "8c546158b640",
+      "title": "台湾、ＡＩサーバーの対中不正輸出を調査 米と協力 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Nbm5nWm4wSWsyM05TMk9Tb2NnQ2l6dDk3UUxQblZFUkRwYXJULXFKN1JzN2FuUmhTOHkxRzB0ZXB4VzdkblUxWXFld3ZkR201cm0tdjJSRTd0SnN6N3J4Y2pva1lWdXEtVjZuNTYwRzhRXzU3SmxRQS1hZFYyczA?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T09:05:44+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "台湾、ＡＩサーバーの対中不正輸出を調査 米と協力 Reuters",
+      "summary_bullets": [
+        "台湾、ＡＩサーバーの対中不正輸出を調査 米と協力 Reuters"
+      ]
+    },
+    {
+      "id": "fc2efdc1ea77",
+      "title": "オープンＡＩとアンソロピック、暗号技術の攻撃防止へ対応加速 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUjR3c0t1MHFmSlZudjk5NGlPU01FQlRfbXJnaWdDZTBEb19GNkxyQ05mNzR1b2dTVEhpbWlNRDk4SXZMRWF3YlVQMWFFcG1iV0FyRWZpcm1ic2V6TDJGR19rSEtxenkzMUZHc2o2cTlmM18yQ1c4SXJhYW5LQWNXQl8yV1VtZEVBZjdvSG9GQzhhQQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T08:02:25+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "オープンＡＩとアンソロピック、暗号技術の攻撃防止へ対応加速 Reuters",
+      "summary_bullets": [
+        "オープンＡＩとアンソロピック、暗号技術の攻撃防止へ対応加速 Reuters"
+      ]
+    },
+    {
+      "id": "640274df11a1",
+      "title": "戦争や軍事作戦でAIを使って標的を殺すかどうか判断する「AIキルチェーン」はどのようなものになるのか？",
+      "url": "https://gigazine.net/news/20261207-anatomy-of-ai-kill-chain/",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-07T07:03:03+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "AIを軍事兵器や戦争の作戦立案に統合する動きが進められており、すでにウクライナ・パレスチナ・イランなどへの軍事攻撃にAIが利用されています。AIや安全保障の研究者、ジャーナリストらが、戦争や軍事侵攻の際にAIを用いて人々を殺害する「AIキルチェーン」がどうなっているのかを示したウェブサイト「Anatomy Of An A...",
+      "summary_bullets": [
+        "AIを軍事兵器や戦争の作戦立案に統合する動きが進められており、すでにウクライナ・パレスチナ",
+        "AIや安全保障の研究者、ジャーナリストらが、戦争や軍事侵攻の際にAIを用いて人々を殺害する"
+      ]
+    },
+    {
+      "id": "7a8821aa39c6",
+      "title": "ダイソー、26万件超の顧客情報漏えい　別注申込データ約6年分　システムの管理者権限を不正取得される",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003752/",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-07T05:19:40+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "「DAISO」を運営する大創産業（東広島市）は12月4日、店舗で商品の取り寄せ（別注）を受け付ける「店舗別注システム」が不正アクセスを受け、顧客の個人情報約26万6000件が外部に漏えいしたと発表した。現在、すべての店舗で別注の受付を停止している。 漏えいしたのは、2021年2月18日～26年11月30日にDAISO店舗で商品の...",
+      "summary_bullets": [
+        "「DAISO」を運営する大創産業（東広島市）は12月4日、店舗で商品の取り寄せ（別注）を受",
+        "現在、すべての店舗で別注の受付を停止している",
+        "漏えいしたのは、2021年2月18日～26年11月30日にDAISO店舗で商品の..."
+      ]
+    },
+    {
+      "id": "126cfa9b1dc1",
+      "title": "なぜ、「AIのせいでIT求人が減って新人エンジニアが育たない」という嘘が世間で口にされるのか？",
+      "url": "https://zenn.dev/pdfractal/articles/27f76cba57ec42",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-07T01:43:56+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "2025年以降、生成AIの実用化が急速に進み、IT業界における新人の採用が減少しています。これに伴い、「新人に担当させる仕事がAIに奪われると、将来の優秀なエンジニアが育たなくなる」という主張が頻繁に聞かれるようになりました。しかし、この主張は、人間がどのように能力を獲得するのかという基本的な理解や、過去の技術革新において実際に起きたことと整合しません。新人の採用が減少することと、優秀な人材が育たなくなることの間には、当然に成立する因果関係など存在しないからです。 この主張が広く受け入れられる背",
+      "summary_bullets": [
+        "2025年以降、生成AIの実用化が急速に進み、IT業界における新人の採用が減少しています",
+        "これに伴い、「新人に担当させる仕事がAIに奪われると、将来の優秀なエンジニアが育たなくなる",
+        "しかし、この主張は、人間がどのように能力を獲得するのかという基本的な理解や、過去の技術革新"
       ]
     }
   ]

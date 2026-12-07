@@ -1,0 +1,392 @@
+{
+  "updated_at": "2026-12-07 11:41 JST",
+  "date": "2026年12月07日",
+  "headline_summary": "忙しい朝の30秒チェック！主要メディアやエンジニアコミュニティから最新のAI動向・技術アップデートを厳選してお届けします。",
+  "total_count": 30,
+  "categories": [
+    "すべて",
+    "ビジネス・動向",
+    "モデル・技術",
+    "ツール・活用"
+  ],
+  "articles": [
+    {
+      "id": "564a3301c746",
+      "title": "「2026アジアデジタルアート大賞展FUKUOKA」にて、当社AIクリエイターの田中 地平が静止画部門で優秀賞、AI Lab 研究員の田中 康二郎がインタラクティブアート部門で入賞 - 株式会社サイバーエージェント",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XczE3TURQUmNrQ3RmQTgwQmdqeXMwR3hrU3psM20ycnpQTDgwZnVzSjB0REFZVWdieXdHOE9fTEw3bFNCTmFKUkpUdjlSUzV1dFNCamY4WEtpM3VuTVE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T11:40:02+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "「2026アジアデジタルアート大賞展FUKUOKA」にて、当社AIクリエイターの田中 地平が静止画部門で優秀賞、AI Lab 研究員の田中 康二郎がインタラクティブアート部門で入賞 株式会社サイバーエージェント",
+      "summary_bullets": [
+        "「2026アジアデジタルアート大賞展FUKUOKA」にて、当社AIクリエイターの田中 地平"
+      ]
+    },
+    {
+      "id": "8f4275ce1a29",
+      "title": "コードを書く人からレビューする人へ――655社のデータが示すAIエージェント導入の現実",
+      "url": "https://qiita.com/mobileay/items/577bae87c9b2d04859ec",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-07T11:33:33+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "コードを書く人からレビューする人へ――655社のデータが示すAIエージェント導入の現実 元記事：The Coders Became Reviewers - Leslie Li（2026年11月19日公開。Fiona Chen・James Stratton「Artifici...",
+      "summary_bullets": [
+        "コードを書く人からレビューする人へ――655社のデータが示すAIエージェント導入の現実 元",
+        "Fiona Chen・James Stratton「Artifici..."
+      ]
+    },
+    {
+      "id": "167d2aab9f19",
+      "title": "Shopifyアプリを12週間で作り直した舞台裏――AIエージェント時代のモバイル開発組織",
+      "url": "https://qiita.com/mobileay/items/9cff69424ca8e50628de",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-07T11:33:20+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "Shopifyアプリを12週間で作り直した舞台裏――AIエージェント時代のモバイル開発組織 元記事：How we rebuilt the Shopify app in 12 weeks - Shopify Engineering（2026年11月10日公開） 要約 Sh...",
+      "summary_bullets": [
+        "Shopifyアプリを12週間で作り直した舞台裏――AIエージェント時代のモバイル開発組織"
+      ]
+    },
+    {
+      "id": "57ccee35517c",
+      "title": "AIコーディングでPRは2倍になった――でもレビューがボトルネックになった話",
+      "url": "https://qiita.com/mobileay/items/5a62fe55b5512a46eb33",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-07T11:32:57+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "AIコーディングでPRは2倍になった――でもレビューがボトルネックになった話 元記事：AI Writes Faster Than Humans Can Review: A Longitudinal Study of an Enterprise \"2×\" Mandate -...",
+      "summary_bullets": [
+        "AIコーディングでPRは2倍になった――でもレビューがボトルネックになった話 元記事：AI"
+      ]
+    },
+    {
+      "id": "ad80937f0167",
+      "title": "JAPAN AI、CONOCと共同開発した建設業向けAIエージェント「ミツモリAI」「ブザイAI」を提供開始 - Newscast.jp",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hcEJoUzRYb181UEtxWEZNZjBlOXViTXpueUcwbUVBbDBiVzZwekdiR2dSR00tUENFbENHXzNGWHMzXzIwRmZRRFloNWw2M0E?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T11:30:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "JAPAN AI、CONOCと共同開発した建設業向けAIエージェント「ミツモリAI」「ブザイAI」を提供開始 Newscast.jp",
+      "summary_bullets": [
+        "JAPAN AI、CONOCと共同開発した建設業向けAIエージェント「ミツモリAI」「ブザ"
+      ]
+    },
+    {
+      "id": "ea46daf61cae",
+      "title": "FFmpegで音声の欠落を無音補完し、文字起こしの時刻を保つ",
+      "url": "https://qiita.com/hironakamura_ai/items/19c98c7b07f409bdeff0",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-07T11:29:03+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "文字起こしの結果を元動画に重ねるなら、音声の欠落はWAVに書き出す前に無音で埋めておく。FFmpegで途中の1秒を抜いた音声を作って変換したら、後半の音がきっちり1秒前に詰まった。WAVを作った後で同じ補正をかけても、その1秒は戻らなかった。 手元では最初、変換後の長さだけ...",
+      "summary_bullets": [
+        "文字起こしの結果を元動画に重ねるなら、音声の欠落はWAVに書き出す前に無音で埋めておく",
+        "FFmpegで途中の1秒を抜いた音声を作って変換したら、後半の音がきっちり1秒前に詰まった",
+        "WAVを作った後で同じ補正をかけても、その1秒は戻らなかった"
+      ]
+    },
+    {
+      "id": "f0b825646d07",
+      "title": "孤独を癒やし人をつなぐ 話しかけてくれるAIロボット - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBSkRwN1NLS3N4d1g5UmlzejUxNVFKZVBjU2xjUkg3NHRDYVA0eGgxOF8wODgxZDlVVm5ycmtKVGlidWIzbkJGc0FGcmQybHJWWDhUdGhCNU0?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T11:01:40+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "孤独を癒やし人をつなぐ 話しかけてくれるAIロボット 朝日新聞",
+      "summary_bullets": [
+        "孤独を癒やし人をつなぐ 話しかけてくれるAIロボット 朝日新聞"
+      ]
+    },
+    {
+      "id": "336df34dc958",
+      "title": "著者の一言 : 業務に組み込むためのローカルLLM入門 ──環境構築・RAG・ファインチューニング | 技術評論社 - gihyo.jp",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MbV9vMmswUm84SEZ0OU42V2pIaTQtd1VYcGtOTjlXWFJqSGNiNGhmMVZVZXdsZ0VKMnFJbjFxNDVreFQyT0laVkwwZHZEdTQwNlZyWUZ0dy1YaVdzT2FWTUhrNFFQY08yWTFJYQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T11:00:05+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "著者の一言 : 業務に組み込むためのローカルLLM入門 ──環境構築・RAG・ファインチューニング | 技術評論社 gihyo.jp",
+      "summary_bullets": [
+        "著者の一言 : 業務に組み込むためのローカルLLM入門 ──環境構築・RAG・ファインチュ"
+      ]
+    },
+    {
+      "id": "dac024eea9b5",
+      "title": "中国への流出懸念で米国「AI暗号研究」にブレーキ…グーグルやオープンAIなど一時中断（中央日報日本語版） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UQ25UV2JISmE5dnp1OFpMNnZZWG42MFRMNFQzaVdYdl9QWnpvSC1ZSmhLRklPYmc3ZGVtN1lESFh6anRmQ0dBZ05IMEJvdGNtSFhLQzdScjMwWEVnbnVuT2JKUWdFU01aREJkR3p6SC1oUjJMM1k2UjhiN3hROGM?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T10:58:56+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "中国への流出懸念で米国「AI暗号研究」にブレーキ…グーグルやオープンAIなど一時中断（中央日報日本語版） Yahoo!ニュース",
+      "summary_bullets": [
+        "中国への流出懸念で米国「AI暗号研究」にブレーキ…グーグルやオープンAIなど一時中断（中央"
+      ]
+    },
+    {
+      "id": "1e760c6d284d",
+      "title": "AIデータセンターの「2/3」が幻に？ 空前の建設ラッシュ、その先に待つ「残酷な結末」 - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PaEQ1ZzJkaVZoYk0xN3QtczhKMjh2bVlnNnJ4ckRvNW00OGtLeFVVR2REQXZ2Qm1QUGtXRG9SeG5JNHdDckF3NnZaN1NGLW8?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T10:49:14+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIデータセンターの「2/3」が幻に？ 空前の建設ラッシュ、その先に待つ「残酷な結末」 ビジネス+IT",
+      "summary_bullets": [
+        "AIデータセンターの「2/3」が幻に",
+        "空前の建設ラッシュ、その先に待つ「残酷な結末」 ビジネス+IT"
+      ]
+    },
+    {
+      "id": "4dfc2f23576e",
+      "title": "米NSA、AI活用の暗号研究に広範な規制を検討か（あたらしい経済） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RbWt2ZzlNUk10RjAxdGxlMDdLMk9MTUttZk0zeEJzakhnQ2x2R0R3SXR6bC1CQkYzNzI5bkV5NVBnRVB1LTdpcjItTnprYzhRbGlPSVNneEVjaldLV0piQUlwMmh6YUI0c3ZaWTBVWTVaTC1qbWdRWjF5QWc4UGM?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T10:42:54+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "米NSA、AI活用の暗号研究に広範な規制を検討か（あたらしい経済） Yahoo!ニュース",
+      "summary_bullets": [
+        "米NSA、AI活用の暗号研究に広範な規制を検討か（あたらしい経済） Yahoo!ニュース"
+      ]
+    },
+    {
+      "id": "7d3988c78f67",
+      "title": "中国AI、米国との技術格差が2027年に再拡大へ－米半導体輸出規制が重し、BI分析 - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUVhvMGdodGpyeUdzalp5MVBnZlpfU2dUQ2UxV1Zwbm5tTEhxZTZrNEJtX1EyS0J3VmF2ZVBFcUdtUVE3NVRJdHJlMnhBZ2JMelhKanhRS2xXU09hV21CSDRxSy1DMU5OX2tmM3c0d1dkQlBJMEhlWXd1ZDVHdHpLZlUtZ2NncWlhX0dGcWJn?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T10:39:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "中国AI、米国との技術格差が2027年に再拡大へ－米半導体輸出規制が重し、BI分析 Bloomberg",
+      "summary_bullets": [
+        "中国AI、米国との技術格差が2027年に再拡大へ－米半導体輸出規制が重し、BI分析 Blo"
+      ]
+    },
+    {
+      "id": "ef333bb48ad6",
+      "title": "日立パワーソリューションズ: Gemini で現場主導の AI エージェント開発を自走化し、業務の安全と品質向上、効率化を追求 - Google Cloud",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWldoak0wZkhNUko0blpEamNtRkNOOEZLV25EV3NNTmJ6TEhzcy1vWjJkbWhFU0syWldWdk1idzJ4T1dUbGx0T215Y0tFME5mUXBxVkpJQm82QWsxNnhBRTBpdlBac0ZGZ24tTGdBMkRCcUtsQllXeTN0NmVURDZmQ0ttRlRCcWR0aXJZbGx2OW91WnVXejRzX19jUVJXV3JpZlpjZlhGMUQ3S2J3SzA3cHVoN0lwMUE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T10:38:20+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "日立パワーソリューションズ: Gemini で現場主導の AI エージェント開発を自走化し、業務の安全と品質向上、効率化を追求 Google Cloud",
+      "summary_bullets": [
+        "日立パワーソリューションズ: Gemini で現場主導の AI エージェント開発を自走化し"
+      ]
+    },
+    {
+      "id": "19e3783a0a71",
+      "title": "GPU時代の最先端計算に、なぜFortran？開発者が語る20万行のコード資産をAI時代につなぐ挑戦 - レバテックLAB",
+      "url": "https://levtech.jp/media/detail_976/",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-07T10:35:28+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "西澤誠也 理化学研究所 計算科学研究センター 複合系気候科学研究チーム／次世代計算基盤アプリケーション開発ユニット 上級研究員。京都大学大学院理学研究科博士課程修了。大気物理・気象シミュレーションを専門とし、気象・気候モデリング基盤「SCALE」の開発やGPU対応に携わる。生成AIを活用した科学技術計算ソフト...",
+      "summary_bullets": [
+        "西澤誠也 理化学研究所 計算科学研究センター 複合系気候科学研究チーム／次世代計算基盤アプ",
+        "京都大学大学院理学研究科博士課程修了",
+        "大気物理・気象シミュレーションを専門とし、気象・気候モデリング基盤「SCALE」の開発やG"
+      ]
+    },
+    {
+      "id": "b88e6c2a3fb4",
+      "title": "アンソロピックとオープンAI、暗号技術の脆弱性について共同声明を公開（あたらしい経済） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50cnJqWDRrbGJkVDVYSjJUWFRXTlpNdzNsaGtPNDdtYWpLNEtibGxxaUI5NEhFUk5tc2VIdzRPVnMxeFR2RXNxMGxXTGNWbFlEQTBOc1FXSGpPM2RRQ2hLSmMtT1dheHFWQVJYYXZYMTNlWTIxNU9xUlo2NzNjMEE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T10:19:38+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "アンソロピックとオープンAI、暗号技術の脆弱性について共同声明を公開（あたらしい経済） Yahoo!ニュース",
+      "summary_bullets": [
+        "アンソロピックとオープンAI、暗号技術の脆弱性について共同声明を公開（あたらしい経済） Y"
+      ]
+    },
+    {
+      "id": "f22710a04d68",
+      "title": "【逆風・AI相場への接し方】高収益なのに忘れ去られたテーマに注目 - 株探",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hVmxPcWt5eEZkTVdTdFE0S05JdS1kTHNfOVVJSGRpM2M3UEpzbVhtc3ZnQjRfanFGR09EaEFXWG5CUUZOZmFWbGNWcmFSWnRtWHJTMm5KcEdpVUx5TXh4bQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T10:15:01+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "【逆風・AI相場への接し方】高収益なのに忘れ去られたテーマに注目 株探",
+      "summary_bullets": [
+        "【逆風・AI相場への接し方】高収益なのに忘れ去られたテーマに注目 株探"
+      ]
+    },
+    {
+      "id": "9855d5240b1d",
+      "title": "2026年度 【デジタルラボイノベーション】防災備蓄マネジメントにＡＩ・ロボットを導入！ 実証実験を実施します - 福山市ホームページ",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtdGJza1JhUWpCZU80OEt4eU9ieHhCLTdiaF9IN09PMFNVd1JISU5XQ2t4OWxtVlNaQ1hRM3V5R1RwTlk1QVp1aEhkeXhsVWRKNll3emdGLUhrU1NjTWxnbGFoNkNzWnVFOHdXWjU0Q0hMaE5H?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T10:11:53+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "2026年度 【デジタルラボイノベーション】防災備蓄マネジメントにＡＩ・ロボットを導入！ 実証実験を実施します 福山市ホームページ",
+      "summary_bullets": [
+        "2026年度 【デジタルラボイノベーション】防災備蓄マネジメントにＡＩ・ロボットを導入",
+        "実証実験を実施します 福山市ホームページ"
+      ]
+    },
+    {
+      "id": "2cfeac67c568",
+      "title": "480回計測して分かった、Claude Codeのトークン節約 - Findy Tech Blog",
+      "url": "https://tech.findy.co.jp/entry/2026/12/07/070000",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-07T10:09:48+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "こんにちは。ファインディ株式会社でアプリケーションエンジニアをしている西村です。 ファインディのエンジニアはClaude CodeのUltraまたはMaxプランを利用しています。メンバーによっては週間リミットをあっという間に使い切ってしまうことが増えているため、Claude Codeのトークン量を削減する手段を探していました。...",
+      "summary_bullets": [
+        "こんにちは",
+        "ファインディ株式会社でアプリケーションエンジニアをしている西村です",
+        "ファインディのエンジニアはClaude CodeのUltraまたはMaxプランを利用してい"
+      ]
+    },
+    {
+      "id": "4073287410be",
+      "title": "2026年商品・サービス選びにおけるAI利用実態調査 - MMD研究所",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50YXh1X1ByaWROdi1pREJDRnZlSHZkM2dzMkxqSFFjQ0lhcGRWRW9zbFM0QmxCNkxReVhveXplZXdYMDVLbklTTTBGZzBSdlBZbmJBclNlR3RyVlZkN3c?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T10:01:08+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "2026年商品・サービス選びにおけるAI利用実態調査 MMD研究所",
+      "summary_bullets": [
+        "2026年商品・サービス選びにおけるAI利用実態調査 MMD研究所"
+      ]
+    },
+    {
+      "id": "d34f9614c2c4",
+      "title": "デジタル庁、AI前提の規制見直しやAIエージェントの論点を整理した専門調査会資料を公開 - CodeZine",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTRUs0YlpWT2VkczFkY3ZFaFJqWXNFV1JCVXRRR3hZWHl0SzdkdDhHemttcVR1UnFsZ1hjeDVUTWtpMFNzLUh5U2VMcDEwUQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T10:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "デジタル庁、AI前提の規制見直しやAIエージェントの論点を整理した専門調査会資料を公開 CodeZine",
+      "summary_bullets": [
+        "デジタル庁、AI前提の規制見直しやAIエージェントの論点を整理した専門調査会資料を公開 C"
+      ]
+    },
+    {
+      "id": "df3011a986aa",
+      "title": "藤原ヒロシがAIを語る「分身？ 要らないですね。一番面白いところを取られたくない」 - WWDJAPAN",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3SVdXTVZGRDMwTVBJVVZqeWxrMHdSc1UtUklxbXpjel9zbEladXFPVm95eUp2dzNaZkxZSkM1emNUaVhMQWFiSkNPSVdzbUVXVE9Z?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T09:57:55+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "藤原ヒロシがAIを語る「分身？ 要らないですね。一番面白いところを取られたくない」 WWDJAPAN",
+      "summary_bullets": [
+        "藤原ヒロシがAIを語る「分身",
+        "要らないですね",
+        "一番面白いところを取られたくない」 WWDJAPAN"
+      ]
+    },
+    {
+      "id": "488237315bc8",
+      "title": "歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zeGhYZi1Zc1FPejUtRjhlNUQ0S1RIeTlEWm5mSjJXaGg4OGN4ODN6cXdRRkM2OFI3czQzdmxtblNkV05RcE9CQnNUYnEwTUNkQ0dTZG5DeWRNM3pRa1pOd3pIVmdoQkxuZWFLXw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T09:47:19+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」 ITmedia",
+      "summary_bullets": [
+        "歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」 ITme"
+      ]
+    },
+    {
+      "id": "4d06bd0a6ffb",
+      "title": "「JAPAN SCIENTIST AI JAM SESSION 2026」を開催しました - 理化学研究所",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfeTdfSi03ME94anNWSERGc21mYUw1MUlrRmNrQXVZSkpTZlB0ZGM2ZnhHZHpteXduRGREcEhleHZ2bTZCQzRDZWJEZUhhUnppVTFQd19Gd0Y5UFh0TF9fM0lyd29WUQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T09:38:32+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "「JAPAN SCIENTIST AI JAM SESSION 2026」を開催しました 理化学研究所",
+      "summary_bullets": [
+        "「JAPAN SCIENTIST AI JAM SESSION 2026」を開催しました "
+      ]
+    },
+    {
+      "id": "860f96f0f166",
+      "title": "「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える",
+      "url": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-07T09:23:35+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "はじめに 生成AIによって、ソフトウェア開発は大きく変わり始めています。 コード生成だけでなく、設計、テスト、レビュー、障害解析など、SDLC（Software Development Life Cycle）の多くの工程でAIが利用されるようになりました。 開発効率や品質が向上するのはもちろん重要です。 しかし、本当に大きな変化はそこでは...",
+      "summary_bullets": [
+        "はじめに 生成AIによって、ソフトウェア開発は大きく変わり始めています",
+        "コード生成だけでなく、設計、テスト、レビュー、障害解析など、SDLC（Software D",
+        "開発効率や品質が向上するのはもちろん重要です"
+      ]
+    },
+    {
+      "id": "cd5f8aecbee7",
+      "title": "自衛隊指揮ＡＩ導入やめよ/山添氏 国際ルール策定リードを/参院外防委 | しんぶん赤旗 - 日本共産党",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DMldvYzFsaURvY2g0bHBOZFVQQzRDV25YMDMzMGhrQVJfSXZkYUk4dncydlNDa1VrS3BIbThUYk9lS25Nd3VGOWpFY1NDN2U4UVZHeF9GUGFNZ3h4QVl4QS11c08ybVdKc0VpVDFVaHNmaldX?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T09:06:19+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "自衛隊指揮ＡＩ導入やめよ/山添氏 国際ルール策定リードを/参院外防委 | しんぶん赤旗 日本共産党",
+      "summary_bullets": [
+        "自衛隊指揮ＡＩ導入やめよ/山添氏 国際ルール策定リードを/参院外防委 | しんぶん赤旗 日"
+      ]
+    },
+    {
+      "id": "8c546158b640",
+      "title": "台湾、ＡＩサーバーの対中不正輸出を調査 米と協力 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Nbm5nWm4wSWsyM05TMk9Tb2NnQ2l6dDk3UUxQblZFUkRwYXJULXFKN1JzN2FuUmhTOHkxRzB0ZXB4VzdkblUxWXFld3ZkR201cm0tdjJSRTd0SnN6N3J4Y2pva1lWdXEtVjZuNTYwRzhRXzU3SmxRQS1hZFYyczA?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T09:05:44+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "台湾、ＡＩサーバーの対中不正輸出を調査 米と協力 Reuters",
+      "summary_bullets": [
+        "台湾、ＡＩサーバーの対中不正輸出を調査 米と協力 Reuters"
+      ]
+    },
+    {
+      "id": "fc2efdc1ea77",
+      "title": "オープンＡＩとアンソロピック、暗号技術の攻撃防止へ対応加速 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUjR3c0t1MHFmSlZudjk5NGlPU01FQlRfbXJnaWdDZTBEb19GNkxyQ05mNzR1b2dTVEhpbWlNRDk4SXZMRWF3YlVQMWFFcG1iV0FyRWZpcm1ic2V6TDJGR19rSEtxenkzMUZHc2o2cTlmM18yQ1c4SXJhYW5LQWNXQl8yV1VtZEVBZjdvSG9GQzhhQQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-07T08:02:25+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "オープンＡＩとアンソロピック、暗号技術の攻撃防止へ対応加速 Reuters",
+      "summary_bullets": [
+        "オープンＡＩとアンソロピック、暗号技術の攻撃防止へ対応加速 Reuters"
+      ]
+    },
+    {
+      "id": "640274df11a1",
+      "title": "戦争や軍事作戦でAIを使って標的を殺すかどうか判断する「AIキルチェーン」はどのようなものになるのか？",
+      "url": "https://gigazine.net/news/20261207-anatomy-of-ai-kill-chain/",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-07T07:03:03+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "AIを軍事兵器や戦争の作戦立案に統合する動きが進められており、すでにウクライナ・パレスチナ・イランなどへの軍事攻撃にAIが利用されています。AIや安全保障の研究者、ジャーナリストらが、戦争や軍事侵攻の際にAIを用いて人々を殺害する「AIキルチェーン」がどうなっているのかを示したウェブサイト「Anatomy Of An A...",
+      "summary_bullets": [
+        "AIを軍事兵器や戦争の作戦立案に統合する動きが進められており、すでにウクライナ・パレスチナ",
+        "AIや安全保障の研究者、ジャーナリストらが、戦争や軍事侵攻の際にAIを用いて人々を殺害する"
+      ]
+    },
+    {
+      "id": "7a8821aa39c6",
+      "title": "ダイソー、26万件超の顧客情報漏えい　別注申込データ約6年分　システムの管理者権限を不正取得される",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003752/",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-07T05:19:40+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "「DAISO」を運営する大創産業（東広島市）は12月4日、店舗で商品の取り寄せ（別注）を受け付ける「店舗別注システム」が不正アクセスを受け、顧客の個人情報約26万6000件が外部に漏えいしたと発表した。現在、すべての店舗で別注の受付を停止している。 漏えいしたのは、2021年2月18日～26年11月30日にDAISO店舗で商品の...",
+      "summary_bullets": [
+        "「DAISO」を運営する大創産業（東広島市）は12月4日、店舗で商品の取り寄せ（別注）を受",
+        "現在、すべての店舗で別注の受付を停止している",
+        "漏えいしたのは、2021年2月18日～26年11月30日にDAISO店舗で商品の..."
+      ]
+    },
+    {
+      "id": "126cfa9b1dc1",
+      "title": "なぜ、「AIのせいでIT求人が減って新人エンジニアが育たない」という嘘が世間で口にされるのか？",
+      "url": "https://zenn.dev/pdfractal/articles/27f76cba57ec42",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-07T01:43:56+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "2025年以降、生成AIの実用化が急速に進み、IT業界における新人の採用が減少しています。これに伴い、「新人に担当させる仕事がAIに奪われると、将来の優秀なエンジニアが育たなくなる」という主張が頻繁に聞かれるようになりました。しかし、この主張は、人間がどのように能力を獲得するのかという基本的な理解や、過去の技術革新において実際に起きたことと整合しません。新人の採用が減少することと、優秀な人材が育たなくなることの間には、当然に成立する因果関係など存在しないからです。 この主張が広く受け入れられる背",
+      "summary_bullets": [
+        "2025年以降、生成AIの実用化が急速に進み、IT業界における新人の採用が減少しています",
+        "これに伴い、「新人に担当させる仕事がAIに奪われると、将来の優秀なエンジニアが育たなくなる",
+        "しかし、この主張は、人間がどのように能力を獲得するのかという基本的な理解や、過去の技術革新"
+      ]
+    }
+  ]
+}
