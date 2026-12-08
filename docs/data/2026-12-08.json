@@ -1,0 +1,396 @@
+{
+  "updated_at": "2026-12-08 16:10 JST",
+  "date": "2026年12月08日",
+  "headline_summary": "忙しい朝の30秒チェック！主要メディアやエンジニアコミュニティから最新のAI動向・技術アップデートを厳選してお届けします。",
+  "total_count": 30,
+  "categories": [
+    "すべて",
+    "ビジネス・動向",
+    "モデル・技術",
+    "ツール・活用"
+  ],
+  "articles": [
+    {
+      "id": "dfff8237e29b",
+      "title": "「意識高いから」じゃない。AIにコードを書かせるなら、テスト・Lint・依存更新をガチガチに固めるのが「一番ラクをする」最短ルートだった",
+      "url": "https://qiita.com/scottlz0310/items/e206ea11799eb2e3e07f",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-08T16:05:36+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "はじめに：GitHubは「どれをDLすればいいか分からない、ただ面倒な置き場」だった 正直に告白すると、自分がプログラム開発を始める前、私にとってのGitHubは「便利なフリーソフトを配布している、ちょっと面倒なツール置き場」くらいの認識でした。 Releaseページを開...",
+      "summary_bullets": [
+        "はじめに：GitHubは「どれをDLすればいいか分からない、ただ面倒な置き場」だった 正直",
+        "Releaseページを開..."
+      ]
+    },
+    {
+      "id": "dda4d1c1bac6",
+      "title": "ライティングプロンプトとは？GPT Image 2.0 映画風AI画像の作例5選と Claude Opus 5.5 活用術",
+      "url": "https://qiita.com/fww1989/items/e6a863bfc2875d3aaecc",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-08T15:46:29+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "AI画像生成で「構図は悪くないのに、なぜか安っぽく見える」と感じたことはありませんか？ その原因の多くは、被写体ではなく ライティング（光と影の設計） にあります。 この記事では、検索でも質問が多い 「ライティングプロンプトとは何か」 をわかりやすく整理し、GPT Imag...",
+      "summary_bullets": [
+        "AI画像生成で「構図は悪くないのに、なぜか安っぽく見える」と感じたことはありませんか",
+        "その原因の多くは、被写体ではなく ライティング（光と影の設計） にあります",
+        "この記事では、検索でも質問が多い 「ライティングプロンプトとは何か」 をわかりやすく整理し"
+      ]
+    },
+    {
+      "id": "a966b87f5869",
+      "title": "Snowflake、AIエージェントの業務活用に必要な最新製品や機能を展開 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wam5HazR5QnRCV28yLTRaX3p0aUJJVWU2Ni1uZmVlekw1ZjZlTEsxVjhqUHB3RlFxNUhoVnc1c1ZvQkhmLTF1LWhNdmtRVGNJWV9pLTZLUUhxT1d5YzQwV0JDMDVnNGpscjEzTTNCcGxIYkhSdHQxZm9leWgtaWs?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-08T15:36:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "Snowflake、AIエージェントの業務活用に必要な最新製品や機能を展開 Yahoo!ニュース",
+      "summary_bullets": [
+        "Snowflake、AIエージェントの業務活用に必要な最新製品や機能を展開 Yahoo!ニ"
+      ]
+    },
+    {
+      "id": "ea8cc34572b0",
+      "title": "急増するスタートアップM&A、その背景に何があるのか？AI時代の市場変化をコンサルタントに聞く｜M&Aコラム - 日本M&Aセンター",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55ZlgzM3BpbUJ5TS0yRlktdTd4RGRhc2NKajRweklMc3hrU1lGcDBJUTE3UEJvQVVLY1V6c3BwekVzSXJlSlc2bnBuWHhRYXEycVUxaGNGWHZBbkxsQThZ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-08T15:32:51+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "急増するスタートアップM&A、その背景に何があるのか？AI時代の市場変化をコンサルタントに聞く｜M&Aコラム 日本M&Aセンター",
+      "summary_bullets": [
+        "急増するスタートアップM&A、その背景に何があるのか",
+        "AI時代の市場変化をコンサルタントに聞く｜M&Aコラム 日本M&Aセンター"
+      ]
+    },
+    {
+      "id": "9236ffafedd5",
+      "title": "Notion MCPのnotion-query-multiple-data-sourcesが非推奨に。SQLモードへの移行手順",
+      "url": "https://qiita.com/picnic/items/ddf4d99bebf81f4ea51a",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-08T15:15:46+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "はじめに 2026年12月4日付で、Notion MCP のツール notion-query-multiple-data-sources が 非推奨（deprecated） になり、ツール一覧にも表示されなくなりました。 複数のデータソースをまとめてクエリするときは、今後...",
+      "summary_bullets": [
+        "はじめに 2026年12月4日付で、Notion MCP のツール notion-quer",
+        "複数のデータソースをまとめてクエリするときは、今後..."
+      ]
+    },
+    {
+      "id": "07cdf3c33f5f",
+      "title": "Claude Code / Cursor で DeepSeek を使うと「reasoning_content」400 エラーが無限ループする原因と対処法",
+      "url": "https://qiita.com/alvinxiao2/items/ba6ee2f21c387e28c62c",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-08T15:14:05+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "Claude Code、Cursor、Cline、Roo-Code、あるいは n8n などの AI コーディングエージェントのバックエンドとして、コスト削減のために DeepSeek の思考モデル（deepseek-reasoner / V3 / V4）を接続する開発者が急...",
+      "summary_bullets": [
+        "Claude Code、Cursor、Cline、Roo-Code、あるいは n8n など"
+      ]
+    },
+    {
+      "id": "959adb986998",
+      "title": "【AIを日常的に活用する企業で働く1,006人に調査】コストの事前予測は8割弱が「難しい」と回答負担1位は「AIツールの導入・初期設定にかかる費用」 - Digital PR Platform",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1FY0RvWm5tbXRoYU54c3lIZ0JjVFhoVDlmQjc2NGR6d2V6MzlYSExMQm5tblc1dzhfaDI1a3dlVzNlb00?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-08T15:04:37+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "【AIを日常的に活用する企業で働く1,006人に調査】コストの事前予測は8割弱が「難しい」と回答負担1位は「AIツールの導入・初期設定にかかる費用」 Digital PR Platform",
+      "summary_bullets": [
+        "【AIを日常的に活用する企業で働く1,006人に調査】コストの事前予測は8割弱が「難しい」"
+      ]
+    },
+    {
+      "id": "fad50f5caa32",
+      "title": "ビーウィズ、「経理AIエージェント」サービスサイトを公開 ～AI-OCRの目視確認やRPAの保守負荷を解消。「AI×BPO」のハイブリッド運用で、ガバナンス維持と月次決算の早期化を支援～ - ビーウィズ株式会社",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EYjJSTFpmN3kxOFlqY09lYWdzeWFnc2xMcXNrbjloVDUyVEk3OHNDU1EtNE9waHpDcGRhbGNobWotNjZyS0cxUzZiMVJwcE5oTmlvdDhKOV9ZaWJZQXB3RmpDRldidw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-08T14:31:05+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "ビーウィズ、「経理AIエージェント」サービスサイトを公開 ～AI-OCRの目視確認やRPAの保守負荷を解消。「AI×BPO」のハイブリッド運用で、ガバナンス維持と月次決算の早期化を支援～ ビーウィズ株式会社",
+      "summary_bullets": [
+        "ビーウィズ、「経理AIエージェント」サービスサイトを公開 ～AI-OCRの目視確認やRPA",
+        "「AI×BPO」のハイブリッド運用で、ガバナンス維持と月次決算の早期化を支援～ ビーウィズ"
+      ]
+    },
+    {
+      "id": "e1fac8e94c67",
+      "title": "Search ConsoleのAIクリック数、ChatGPTのdotほか 広報がおさえておきたい生成AIニュース（11月30日〜12月6日） - 共同通信PRワイヤー",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55SXNESERUanVvbnZieUlzZjQtNGpKUHh0OGc3Tl9aRXhyWm5PMmlMODNsY3hNVDdHSGNaQnhMRGtOdldyd0ZJbGlXTEtERXE4SFg2a0xWRQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-08T14:02:10+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "Search ConsoleのAIクリック数、ChatGPTのdotほか 広報がおさえておきたい生成AIニュース（11月30日〜12月6日） 共同通信PRワイヤー",
+      "summary_bullets": [
+        "Search ConsoleのAIクリック数、ChatGPTのdotほか 広報がおさえてお"
+      ]
+    },
+    {
+      "id": "fd2bfdeb2ba7",
+      "title": "金沢大学職員を講師に迎え、生成AIの業務活用に関する講演会・研修を開催しました - 国立大学法人名古屋工業大学",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBabEkyS05XaXlJVGZ6UHV1eXJ3dWt0UWZMdjBBWlN0TEZOTlhEbjBOcEdrUUF4dTR5Zm1Rc2NXM2xmaF9YbWZSenA3NHFVXzFUbjhZNHpoWl8ta3dpOGc1Qg?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-08T14:01:49+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "金沢大学職員を講師に迎え、生成AIの業務活用に関する講演会・研修を開催しました 国立大学法人名古屋工業大学",
+      "summary_bullets": [
+        "金沢大学職員を講師に迎え、生成AIの業務活用に関する講演会・研修を開催しました 国立大学法"
+      ]
+    },
+    {
+      "id": "faf8ff402159",
+      "title": "AIが攻撃を完遂する時代に、 企業はどう向き合うか - Fujitsu Global",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWk5aU1ZPVlFGRHoyZDJCX1lnVUM5TWVtMi1fUVlrUEc3eDdpSUd2Q0VfMExoa2t1S01OX0E2UER2TG44OUk3U2p4eUVGYWpvbW1CWUliRjVOeDhrR3JIS1dNdHdjekd2U0djODV5RWhla2wya2ZmdmMtWVF2V1Ewb3ZYXzQxTkdaNzVUU0lQVzVnQXc?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-08T13:56:43+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIが攻撃を完遂する時代に、 企業はどう向き合うか Fujitsu Global",
+      "summary_bullets": [
+        "AIが攻撃を完遂する時代に、 企業はどう向き合うか Fujitsu Global"
+      ]
+    },
+    {
+      "id": "98d86424e112",
+      "title": "はてなとKADOKAWAが共同開発する次世代小説エディタ「RIKU」、誰でも無料で始められるオープンβテストを開始 - プレスリリース - 株式会社はてな",
+      "url": "https://hatena.co.jp/press/release/entry/2026/12/08/120000",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-08T13:52:17+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "株式会社はてな（代表取締役社長：栗栖義臣／本社所在地：京都市中京区）は、株式会社KADOKAWA（本社所在地：東京都千代田区、以下「KADOKAWA」）と共同開発する、AIを活用した次世代小説エディタ「RIKU」について、本日2026年12月8日よりオープンβテストを開始したことをお知らせします。 「RIKU」は、2026年8月よりク...",
+      "summary_bullets": [
+        "株式会社はてな（代表取締役社長：栗栖義臣／本社所在地：京都市中京区）は、株式会社KADOK",
+        "「RIKU」は、2026年8月よりク..."
+      ]
+    },
+    {
+      "id": "297654976faa",
+      "title": "MyScript、東京に専任チームを設置 手書きAIの導入を日本語で支援 - EnterpriseZine",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TRUFOcUR6RXZVM3hROGZycFBmRkdDWFhtOEhKb2tIekQwTzVlOUs2Tndnc3NUYUJkdEg2ZGZCWGdNcDFfSml1aFBuOUhVR29GbDBXZjlR?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-08T13:25:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "MyScript、東京に専任チームを設置 手書きAIの導入を日本語で支援 EnterpriseZine",
+      "summary_bullets": [
+        "MyScript、東京に専任チームを設置 手書きAIの導入を日本語で支援 Enterpri"
+      ]
+    },
+    {
+      "id": "ee192c9a2444",
+      "title": "ABC予想もAIで証明か　リーマン予想を解いた米数学者がXに投稿：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVD80R46VD8DIFI001M.html",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-08T13:14:55+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "数学の難問「リーマン予想」を人工知能（AI）を使って証明したと発表した米数学者レベント・アルポゲ氏（34）が8日（日本時間）、今度は「ABC予想」など数論の難問を一挙に証明したと主張した。成果は10…",
+      "summary_bullets": [
+        "数学の難問「リーマン予想」を人工知能（AI）を使って証明したと発表した米数学者レベント・ア",
+        "成果は10…"
+      ]
+    },
+    {
+      "id": "4ea483d60d19",
+      "title": "2026年 AIと暮らしの大総決算！ AIで生まれた時間、何に使う？1位は「趣味・娯楽」／「AIにだけ相談」経験者は74.5％に！〜「ゴミの分別」から「恋人とのケンカ相談」まで...！?暮らしの身近なAI活用から、2027年の期待までを発表 - Ｌｏｏｏｐ",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wNFF2X0RzamYxckpSMHVGRG5ER0YxcVRYWUdwVzZ4ODNtOFV1RldmeWZnRG5VR0tmQzVwbGF0RVl0SFRHaTcxSGNGRGpBbDg?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-08T13:10:03+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "2026年 AIと暮らしの大総決算！ AIで生まれた時間、何に使う？1位は「趣味・娯楽」／「AIにだけ相談」経験者は74.5％に！〜「ゴミの分別」から「恋人とのケンカ相談」まで...！?暮らしの身近なAI活用から、2027年の期待までを発表 Ｌｏｏｏｐ",
+      "summary_bullets": [
+        "2026年 AIと暮らしの大総決算",
+        "AIで生まれた時間、何に使う",
+        "1位は「趣味・娯楽」／「AIにだけ相談」経験者は74.5％に"
+      ]
+    },
+    {
+      "id": "786d3ac9bc9b",
+      "title": "(株)ユビキタスＡＩ【3858】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LNUpnN0duS1V0QldLYnBYLUU0VjBNclVfUjBYeFc0VjhQalpBb3RHdnR1WkZmUE9DTkJUMS1jV2sxQldQeVJQanRFRXFkMlE5WWc?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-08T13:01:04+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "(株)ユビキタスＡＩ【3858】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+      "summary_bullets": [
+        "(株)ユビキタスＡＩ【3858】：株価・株式情報（夜間PTS含む） Yahoo!ファイナン"
+      ]
+    },
+    {
+      "id": "df3011a986aa",
+      "title": "藤原ヒロシがAIを語る「分身？ 要らないですね。一番面白いところを取られたくない」 - WWDJAPAN",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3SVdXTVZGRDMwTVBJVVZqeWxrMHdSc1UtUklxbXpjel9zbEladXFPVm95eUp2dzNaZkxZSkM1emNUaVhMQWFiSkNPSVdzbUVXVE9Z?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-08T12:51:43+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "藤原ヒロシがAIを語る「分身？ 要らないですね。一番面白いところを取られたくない」 WWDJAPAN",
+      "summary_bullets": [
+        "藤原ヒロシがAIを語る「分身",
+        "要らないですね",
+        "一番面白いところを取られたくない」 WWDJAPAN"
+      ]
+    },
+    {
+      "id": "9f3987af6e18",
+      "title": "オープンモデルが拓く機密情報AI活用｜ローカルLLMの可能性｜AIエージェント博 2026｜12/15-16 - AIsmiley",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53WkdkWDl0YXQ3TEJ5NmJxLWdBNlAxUVg5X0k2bzNRMTZTa0phaVFnV0NhU1hMSnBobGVCdUpkMlRQanFBbmV4R0xNczVEcmc3Q0ZxMG9nYkw0NWF3WVlFenA0dw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-08T12:33:55+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "オープンモデルが拓く機密情報AI活用｜ローカルLLMの可能性｜AIエージェント博 2026｜12/15-16 AIsmiley",
+      "summary_bullets": [
+        "オープンモデルが拓く機密情報AI活用｜ローカルLLMの可能性｜AIエージェント博 2026"
+      ]
+    },
+    {
+      "id": "00c6fc024c12",
+      "title": "「AIの成果物に責任を持つ」。それって具体的に何をすること？ - MonotaRO Tech Blog",
+      "url": "https://tech-blog.monotaro.com/entry/2026/12/08/090000",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-08T12:21:30+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "こんにちは。MonotaROでWeb広告運用を効率化・自動化するためのシステム開発を担当している、広告システムチームの早川です。 「AIの成果物に対しては、人が責任を持ちましょう」 普段からAIを使っている方であれば、一度は聞いたことがある言葉ではないでしょうか。私も日々の開発業務でAIを活用しており、この考え方に...",
+      "summary_bullets": [
+        "こんにちは",
+        "MonotaROでWeb広告運用を効率化・自動化するためのシステム開発を担当している、広告",
+        "「AIの成果物に対しては、人が責任を持ちましょう」 普段からAIを使っている方であれば、一"
+      ]
+    },
+    {
+      "id": "e04b622ba50a",
+      "title": "⌘Cを2回押すだけ。Claude Codeで作ったMac翻訳アプリ - Nature Engineering Blog",
+      "url": "https://engineering.nature.global/entry/claude-code-mac-translator",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-08T12:20:25+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "ソフトウェアエンジニアの@ArnaudDerosinです。今回は、Claude Codeで作って毎日使っている個人ツール、Macの翻訳アプリについて紹介します。 どのアプリでもテキストを選び、⌘を押したままCを2回（⌘C C）押すだけ。Emebalが原文、Appleの訳、Claudeの訳を並べて表示 Emebalは、Macのメニューバーで動く小さな翻訳アプリ...",
+      "summary_bullets": [
+        "ソフトウェアエンジニアの@ArnaudDerosinです",
+        "今回は、Claude Codeで作って毎日使っている個人ツール、Macの翻訳アプリについて",
+        "どのアプリでもテキストを選び、⌘を押したままCを2回（⌘C C）押すだけ"
+      ]
+    },
+    {
+      "id": "11c8ae7d95f0",
+      "title": "【連載】デザイン組織のワークフローをAIで組み替える（前編） ～デザイナーの工数が足りない現場で、Claude Designを業務に組み込むまで～ - 株式会社エクサウィザーズ",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sU3BZcVRqdV9lSjFpVU9Ca0lOUktuUzhyOF9fV0dQRHVGX1hZaFVhbVBGWXZ0czJiWGVtNzFSYlpVSFRCUlM2RFpTTUJIcmxvS0RHbWlENXJDQng4MWIxS1BXOWN6X2s?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-08T12:03:36+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "【連載】デザイン組織のワークフローをAIで組み替える（前編） ～デザイナーの工数が足りない現場で、Claude Designを業務に組み込むまで～ 株式会社エクサウィザーズ",
+      "summary_bullets": [
+        "【連載】デザイン組織のワークフローをAIで組み替える（前編） ～デザイナーの工数が足りない"
+      ]
+    },
+    {
+      "id": "44cc48e89450",
+      "title": "【連載】デザイン組織のワークフローをAIで組み替える（後編） ～デザイナーの工数が足りない現場で、Claude Designを業務に組み込むまで～ - 株式会社エクサウィザーズ",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxRnZuTFJES1JCT1k0dU5mRFJZX25tRHZpdlEzSk1rZGpWRVh4NHc2ak9HOFVhQm5mQW9yNUlzR3BZejVnbGpmbkRnNVExeGNueWJNSUZKU3FyMFNxR1FBY2VQcVlfckU?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-08T12:01:30+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "【連載】デザイン組織のワークフローをAIで組み替える（後編） ～デザイナーの工数が足りない現場で、Claude Designを業務に組み込むまで～ 株式会社エクサウィザーズ",
+      "summary_bullets": [
+        "【連載】デザイン組織のワークフローをAIで組み替える（後編） ～デザイナーの工数が足りない"
+      ]
+    },
+    {
+      "id": "5aa580c8078d",
+      "title": "ABC予想もAIで証明か リーマン予想を解いた米数学者がXに投稿 [AIの時代] - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iTnhaWVNBM1VKdWNiZ1BPcUlsTzAtWTdsb0NGZTJ5c09QWEQtaGItVlg1blVxeTg4Z3ZkN3h0bTZacDM1emVETWptakE0b2p1ZmFWSVh2TEVuelhFbEFudVNPdFRaVXM?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-08T11:37:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "ABC予想もAIで証明か リーマン予想を解いた米数学者がXに投稿 [AIの時代] 朝日新聞",
+      "summary_bullets": [
+        "ABC予想もAIで証明か リーマン予想を解いた米数学者がXに投稿 [AIの時代] 朝日新聞"
+      ]
+    },
+    {
+      "id": "8db4322a61f6",
+      "title": "確認の電話のかけ直しを、Amazon Connect と Lex のボイスボットに任せるまで - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/follow-up-calls-voicebot",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-08T11:35:25+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "※この記事は、2026 Speee Advent Calendar8日目の記事です。 昨日の記事はこちら はじめに こんにちは、Speee の連結子会社 Re:Fact でテックリードをしている黒須です。 去年のアドベントカレンダーでは、通話の内容を AI で自動入力する仕組み について書きました。今年は、お客様への確認の電話を AI でかける仕組み...",
+      "summary_bullets": [
+        "※この記事は、2026 Speee Advent Calendar8日目の記事です",
+        "昨日の記事はこちら はじめに こんにちは、Speee の連結子会社 Re:Fact でテッ",
+        "去年のアドベントカレンダーでは、通話の内容を AI で自動入力する仕組み について書きまし"
+      ]
+    },
+    {
+      "id": "ce46da8ce3e8",
+      "title": "AI生成の数学論文700本超、オープンAIが公開 賞選考に影響も [AIの時代] - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ITjZEemRYNy03OWJIYzhnd3I2REFKaHVpWDNCZWxJOG1jUlJsSWtHT0c4TmZfSTNzMFRRU0JfYVJpRVdxejN6a0dlQ3JBS3Rta1pzUkcwQlMzNi02ckY5d3FZeWhsT1k?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-08T11:30:28+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AI生成の数学論文700本超、オープンAIが公開 賞選考に影響も [AIの時代] 朝日新聞",
+      "summary_bullets": [
+        "AI生成の数学論文700本超、オープンAIが公開 賞選考に影響も [AIの時代] 朝日新聞"
+      ]
+    },
+    {
+      "id": "a63b84bcb7bb",
+      "title": "「数学は死んだのか」 AIが難問を解く時代、数学者は何を問うのか - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SUktnUkhVVEVVN1Q0ejFVNGJLbnM5MmItcHlSM2ZJbEJoY24wUkg5bnljWmdLMjlrUmxoQ3prYzVQSnlmeXRDVUpMbEtjUk10VVRlQ25VUzVDNWFjMzV3bnMwMTJ1SDQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-08T11:30:11+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "「数学は死んだのか」 AIが難問を解く時代、数学者は何を問うのか 朝日新聞",
+      "summary_bullets": [
+        "「数学は死んだのか」 AIが難問を解く時代、数学者は何を問うのか 朝日新聞"
+      ]
+    },
+    {
+      "id": "51e72cb3971a",
+      "title": "PFN、翻訳特化型大規模言語モデル PLaMo 3 Translateを 低価格・高品質なAI翻訳APIとして提供開始 - 株式会社Preferred Networks",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsSWVVRUdDV0FZSWkzZnFkb1pMZkJEc2ZaODBzOXBLampEQkhEWTcyZzd6Z1oydG1VUGRfcXotci1RTGxWdGxUUTB1bXl2QXhpZHJqcXB3?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-08T11:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "PFN、翻訳特化型大規模言語モデル PLaMo 3 Translateを 低価格・高品質なAI翻訳APIとして提供開始 株式会社Preferred Networks",
+      "summary_bullets": [
+        "PFN、翻訳特化型大規模言語モデル PLaMo 3 Translateを 低価格・高品質な"
+      ]
+    },
+    {
+      "id": "c89b37544d4e",
+      "title": "米国が電力インフラの許認可を抜本改革、AI革命は民間企業だけでは起こせない - 株式会社エクサウィザーズ",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUTktkVGE0eWVoWGphODNaQWU0OVdKUzNNbDN2UE5peW1tOHJ6Y2ZSSnQxNmk4alFBNllGbklmZ2thYk5PdndrZjAyckhPV0lNSUpyVU1OSENKMEdPSDlnSUd5Q1A1UDYx?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-08T10:42:19+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "米国が電力インフラの許認可を抜本改革、AI革命は民間企業だけでは起こせない 株式会社エクサウィザーズ",
+      "summary_bullets": [
+        "米国が電力インフラの許認可を抜本改革、AI革命は民間企業だけでは起こせない 株式会社エクサ"
+      ]
+    },
+    {
+      "id": "ad4d41b43ebc",
+      "title": "JTC の エンジニアリングマネージャーは AI 時代を生き抜くことができるのか - NTT docomo Business Engineers' Blog",
+      "url": "https://engineers.ntt.com/entry/202612-adventcalender-day8/entry",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-08T09:46:35+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "この記事は、NTT docomo Business Advent Calendar 2026 8日目の記事です。 エンジニアリングマネージャー不要論が言われる昨今、JTCのエンジニアリングマネージャーはAI時代を生き抜くことができるのか？ …まぁ、できないと私は思ってるのですけれど、できないなりに、一人のJTCのエンジニアリングマネージャーがこの時...",
+      "summary_bullets": [
+        "この記事は、NTT docomo Business Advent Calendar 202",
+        "エンジニアリングマネージャー不要論が言われる昨今、JTCのエンジニアリングマネージャーはA",
+        "…まぁ、できないと私は思ってるのですけれど、できないなりに、一人のJTCのエンジニアリング"
+      ]
+    },
+    {
+      "id": "66d3fc1ec298",
+      "title": "作業を外注するのをやめて、AI に「作りたい状態」を渡そう - Tabelog Tech Blog",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261208",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-08T09:43:47+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "この記事は 食べログ Advent Calendar 2026 の8日目の記事です🎅🎄 「全然イメージできてないじゃん。ちゃんと AI 使えてる？」 上司にそう言われ、参考にと渡されたのは、上司がプライベートで作って使っている「SV モード」という仕組みでした。 こんにちは、食べログカンパニー飲食店プロダクト開発部予約業務基盤チ...",
+      "summary_bullets": [
+        "この記事は 食べログ Advent Calendar 2026 の8日目の記事です🎅🎄 「",
+        "ちゃんと AI 使えてる",
+        "」 上司にそう言われ、参考にと渡されたのは、上司がプライベートで作って使っている「SV モ"
+      ]
+    }
+  ]
+}
