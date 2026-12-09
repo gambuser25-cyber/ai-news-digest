@@ -1,0 +1,388 @@
+{
+  "updated_at": "2026-12-09 14:56 JST",
+  "date": "2026年12月09日",
+  "headline_summary": "忙しい朝の30秒チェック！主要メディアやエンジニアコミュニティから最新のAI動向・技術アップデートを厳選してお届けします。",
+  "total_count": 30,
+  "categories": [
+    "すべて",
+    "ビジネス・動向",
+    "モデル・技術",
+    "ツール・活用"
+  ],
+  "articles": [
+    {
+      "id": "7c97a54223d1",
+      "title": "AI導入の新たなサービス、パソコンごとサブスク！？ 「イマスグAI」がリニューアル（株式会社リーフスクエア） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52cGFOX0xQTFZ1dm9uRWFwSUxzcVZ3MkE5cmJaR0xGYVNoNnN5cnA1QTh6aER3cnVnUFhQUnUtSllsd0RaM2NjVm9MMUN2bXVQR1pZQ2p5aDR1Y0Q4TndLYWVJWkNhQkJaUzEyMXEwV3dVamVEcVkwenhFd091aDA?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-09T14:36:55+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AI導入の新たなサービス、パソコンごとサブスク！？ 「イマスグAI」がリニューアル（株式会社リーフスクエア） Yahoo!ニュース",
+      "summary_bullets": [
+        "AI導入の新たなサービス、パソコンごとサブスク",
+        "「イマスグAI」がリニューアル（株式会社リーフスクエア） Yahoo!ニュース"
+      ]
+    },
+    {
+      "id": "d05b877debf2",
+      "title": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CMV9uMXZHbjdWa29OV1AzVkJ4czNmdEltelZ4ZHZ6cXI1TXhUcU1wMXVCWTZtSmhvbV94SElMZWxlRFZmaEc2S2xtWTJObzBXQVlVa0lVTmwwdUlIQk9iOVRsN0xDdmhyV0E?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-09T14:33:05+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能 ITmedia",
+      "summary_bullets": [
+        "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能 IT"
+      ]
+    },
+    {
+      "id": "0dba547e14d9",
+      "title": "核廃絶目指す科学者ら、ＡＩ研究者に「レッドライン」明確化求める書簡…現況を「マンハッタン計画」に例える（読売新聞オンライン） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xYjFBdHR3VDMxNmpFWWxWZGc2RGNDQW85MWxmaU5NZzdHbUlkM0c5QkNUNTJscWQ2YVlNUTI2QWtBWWx6MnZfanBha2tCcTJSZnFib3BZZUQzWGNkbUdjS1FGXzI4OTA4aGNVMm9sejJyNzdOVGZzOEpXQ0RwaUE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-09T14:20:20+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "核廃絶目指す科学者ら、ＡＩ研究者に「レッドライン」明確化求める書簡…現況を「マンハッタン計画」に例える（読売新聞オンライン） Yahoo!ニュース",
+      "summary_bullets": [
+        "核廃絶目指す科学者ら、ＡＩ研究者に「レッドライン」明確化求める書簡…現況を「マンハッタン計"
+      ]
+    },
+    {
+      "id": "7820009947e3",
+      "title": "Canva、新AIエージェント「Cora」を公開 無料版でも利用可能に - CNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1U3dIa3RINHRmNmxZQ3U3MC1vc2sySUpOUE9uOTctYzNDc2d2MUNpVFJCYjlmN3lBc3JGYTNSMHNtSF9xYXAxYkhLNHNOY1dxMUE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-09T14:02:06+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "Canva、新AIエージェント「Cora」を公開 無料版でも利用可能に CNET Japan",
+      "summary_bullets": [
+        "Canva、新AIエージェント「Cora」を公開 無料版でも利用可能に CNET Japa"
+      ]
+    },
+    {
+      "id": "003d9cd4481e",
+      "title": "Sampling Shot Boundaries When a Single Video Generation Runs 45 Seconds",
+      "url": "https://qiita.com/wendyxyz733/items/f2441972c7689bb97263",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-09T13:48:13+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "Sampling Shot Boundaries When a Single Video Generation Runs 45 Seconds Long-form AI video drafts fail in a specific place. A short clip...",
+      "summary_bullets": [
+        "Sampling Shot Boundaries When a Single Video "
+      ]
+    },
+    {
+      "id": "47a29e6f8e81",
+      "title": "グロイン毎月/１年（円コース）｜AI関連成長株式×ディフェンシブの公益株式～組み合わせで目指すリスク低減～ - ピクテ・ジャパン",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMF85T1M1d2pMbERfNjJYVmhkSXUzX2dDZmZpUDdQMzN3aU1xRV91bUNiM2xNQUJ6Rm5xSzg5dFhraURLb3FPREQyeWl1d1c3aGRwdVVLSkNyRjlvZ1BiRV8yaWJwc19OZVhIRnR1RkNpemJrbmZUcG1mTWM2dlhqVDBTb0EzMjdtRk55c242RnR3dVFUVWJYbjRtNjk2ekZRMGtTMkFOal9SSU9RczU2U3JhYng?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-09T13:44:59+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "グロイン毎月/１年（円コース）｜AI関連成長株式×ディフェンシブの公益株式～組み合わせで目指すリスク低減～ ピクテ・ジャパン",
+      "summary_bullets": [
+        "グロイン毎月/１年（円コース）｜AI関連成長株式×ディフェンシブの公益株式～組み合わせで目"
+      ]
+    },
+    {
+      "id": "9d350d746d60",
+      "title": "EC-CUBE 4.4 のロードマップを読む（α版時点のまとめ）",
+      "url": "https://qiita.com/kurozumi/items/43a8c70abc4c00145cfa",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-09T13:41:39+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "この記事は EC-CUBE Advent Calendar 2026（非公式）の 1 日目です。 EC-CUBE 4.4 はリリース前です。この記事は 4.4.0-alpha-1（2026年9月25日公開）と、2026年12月2日時点のロードマップをもとに書いています。...",
+      "summary_bullets": [
+        "この記事は EC-CUBE Advent Calendar 2026（非公式）の 1 日目",
+        "EC-CUBE 4.4 はリリース前です",
+        "この記事は 4.4.0-alpha-1（2026年9月25日公開）と、2026年12月2日"
+      ]
+    },
+    {
+      "id": "e7b6b494fb3b",
+      "title": "3,130兆トークンが暴くAIの現在地：エージェント79%・単価84%減の衝撃（State of AI, 2026）",
+      "url": "https://qiita.com/yangon/items/d37eab67f2ac5f3e53ec",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-09T13:33:01+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "2026年12月、マルチモデルAPIプラットフォームのOpenRouterが年次レポート「State of AI, 2026」を公開しました。3,130兆トークン（3.13 quadrillion tokens）・2,090億リクエストの実測データから見えてきたのは、AI...",
+      "summary_bullets": [
+        "2026年12月、マルチモデルAPIプラットフォームのOpenRouterが年次レポート「",
+        "3,130兆トークン（3.13 quadrillion tokens）・2,090億リクエ"
+      ]
+    },
+    {
+      "id": "b2d64de28329",
+      "title": "華為、Ascend基盤のロボット向けAI世界モデルを公開 - Science Portal Asia Pacific",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JdHlzVVZHNmhkeVpHcmVCbmFXNm1xQjNYUnR6aWFLMzdaQlFMVU9nVzQ2THdRTFN2bU9hcW9nVkZoaDVnRnZxbzF6NHpWZ2FETTlvVEdfWGNsVkhBNkNGdjM5YU9ORmNHRmtOMG5lbw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-09T13:25:43+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "華為、Ascend基盤のロボット向けAI世界モデルを公開 Science Portal Asia Pacific",
+      "summary_bullets": [
+        "華為、Ascend基盤のロボット向けAI世界モデルを公開 Science Portal A"
+      ]
+    },
+    {
+      "id": "d58f0cf1e842",
+      "title": "OECD「AI影響度指標」を開発 ―AIと職業能力とのギャップを算出 - 労働政策研究・研修機構（JILPT）",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VUVkwVUhmVUljWjJnZUx4cUF1WkNITmIxeUVYSlplaUItTEdHNmM0WUNyVXJqTUFaMk9ISnFOYUZqS0l1X294YWFKWlhVWmNwV094RXpFaHFTYUFudi11UzJXRnR3Q1k?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-09T13:24:13+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "OECD「AI影響度指標」を開発 ―AIと職業能力とのギャップを算出 労働政策研究・研修機構（JILPT）",
+      "summary_bullets": [
+        "OECD「AI影響度指標」を開発 ―AIと職業能力とのギャップを算出 労働政策研究・研修機"
+      ]
+    },
+    {
+      "id": "fe97be9cf945",
+      "title": "Museから呼び出せるAI調査ツール5選｜無料・有料20候補から、Web検索と出典を実地検証",
+      "url": "https://qiita.com/Mt-yutto/items/850eeed26a99fec85bfc",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-09T13:23:28+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "TL;DR 20 is the number of candidates, not the number verified. Of those, 3 tools met all criteria (real search evidence, an explicitly s...",
+      "summary_bullets": [
+        "TL;DR 20 is the number of candidates, not the"
+      ]
+    },
+    {
+      "id": "f999a11849e9",
+      "title": "AIと動力：「パワーGX」が忘れた安い電力 - キヤノングローバル戦略研究所",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjcVNlakIzdnlicW9VdFdXMUhMR0QtTUY3S3UwN05oSHdGOVlvV0VLc18tNm9SeWRydTg5VkdzbWxrbldsNEtMVHhqRkZYRnhjalBiQnZFWTVLdw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-09T13:09:46+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIと動力：「パワーGX」が忘れた安い電力 キヤノングローバル戦略研究所",
+      "summary_bullets": [
+        "AIと動力：「パワーGX」が忘れた安い電力 キヤノングローバル戦略研究所"
+      ]
+    },
+    {
+      "id": "e74fde800fe8",
+      "title": "～シミュレーション、デジタルツイン、AIを統合し、先端半導体製造の自律化を推進～ - Rapidus株式会社",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MQVNuMFV6WmlqVkJCcDhUN1E2VmRESmQxR0J2RW5wdEo1RGYtWTlWSnl1bEhoOXpyMWluLUpPamFlWkhNNHNfRE1WZDd5R0xtenhRdFVxTGxFOXJ4Y3RnbXgzODVsTDdJ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-09T13:03:42+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "～シミュレーション、デジタルツイン、AIを統合し、先端半導体製造の自律化を推進～ Rapidus株式会社",
+      "summary_bullets": [
+        "～シミュレーション、デジタルツイン、AIを統合し、先端半導体製造の自律化を推進～ Rapi"
+      ]
+    },
+    {
+      "id": "3855a422d3f8",
+      "title": "マイクロソフト、半年以内のAI規制要望 「人の制御逃れつつある」 [AIの時代] - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NU0REbXdxM05Sekx5T2UzdlRuSjlQbGNydWo4S21Pc3Q4MHFxTVZmZlJpSWIwOGFscUNwRGVMZjlKQmxnWDVLbjlkLTllZUtyd21FblFhRHdIejNGdmxiczdHcEkxOFE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-09T13:02:49+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "マイクロソフト、半年以内のAI規制要望 「人の制御逃れつつある」 [AIの時代] 朝日新聞",
+      "summary_bullets": [
+        "マイクロソフト、半年以内のAI規制要望 「人の制御逃れつつある」 [AIの時代] 朝日新聞"
+      ]
+    },
+    {
+      "id": "fca0bbeae4c7",
+      "title": "デンソーのプロジェクトに見る製造業の「AI DX」成功のポイント - ダイヤモンド・オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfd2EwZGFEM3llTnFOSDl6cjYtT1Z4RHVUTXJUcVhtNkRGMFV4emgyQXQwUFpIYWtsVXctSS1uWlJDY2tFaUtGaExOWnI?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-09T13:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "デンソーのプロジェクトに見る製造業の「AI DX」成功のポイント ダイヤモンド・オンライン",
+      "summary_bullets": [
+        "デンソーのプロジェクトに見る製造業の「AI DX」成功のポイント ダイヤモンド・オンライン"
+      ]
+    },
+    {
+      "id": "6fbf6b58734f",
+      "title": "年収1,000万円以上のAI関連求人が3年で約7.9倍に - 株式会社ビズリーチ",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YbHdlOEtxdG5hWGloUmdpdkVYQ01kVEN3ZENIYWRMcHhEdWhSdTRtSmhENDRPZ3BqWUdWZGpFeWtyYWZfcW8zN1F4a1ZzTXJtbmVBOFNGUzdkSXhPWFVPdkt5dTFHSDhqSVFiWk5hWHg4Zw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-09T12:39:34+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "年収1,000万円以上のAI関連求人が3年で約7.9倍に 株式会社ビズリーチ",
+      "summary_bullets": [
+        "年収1,000万円以上のAI関連求人が3年で約7.9倍に 株式会社ビズリーチ"
+      ]
+    },
+    {
+      "id": "23eb5aeb9a84",
+      "title": "フィジカルAIのリアル 【第4回】熟練者の暗黙知を的確な問いかけで引き出す「AIインタビュア」（前編） - Hitachi Global",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNW9mUEdOX3hLZ2FZUnN2djBDZnM5ZGpWVjVuQlY1dVFuWkhESEdLZE01UzMzMURaa0J5Z20tbU84NWtvbllQVlpBSEZxWnpQZzVwclYtdG94TTh5cnV3RHNTcmNPdXVUYVBSclNKODNSanFaY3l6VGc2REtRRXY0aW5ySV9XNDFqVkdXaTU4TjJfQQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-09T12:11:22+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "フィジカルAIのリアル 【第4回】熟練者の暗黙知を的確な問いかけで引き出す「AIインタビュア」（前編） Hitachi Global",
+      "summary_bullets": [
+        "フィジカルAIのリアル 【第4回】熟練者の暗黙知を的確な問いかけで引き出す「AIインタビュ"
+      ]
+    },
+    {
+      "id": "45b5a420ab9a",
+      "title": "Google 画像生成AIの新モデル発表 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpZTZJWDM3c0hVczRSeGsxRGhuUlpwd0xzVnVreW5jdXhDZGM3LXFIQ3RDRHJHeld2S19ybkhkX2NCUWlqcHptVGd6OWMyRHp0?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-09T11:52:18+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "Google 画像生成AIの新モデル発表 Yahoo!ニュース",
+      "summary_bullets": [
+        "Google 画像生成AIの新モデル発表 Yahoo!ニュース"
+      ]
+    },
+    {
+      "id": "4acb6b458147",
+      "title": "AI技術でナトリウムイオン電池炭素負極の機構解明が進展 - Science Tokyo",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIM1kyeWFqcS1DeldSUm9QOWFvMDh5WWROamFHUnhTUDk2R0R3bVdSNmE0azlmWk84SGhjT2l0Y2M5a0haTW9GQUh5d29iZmtqNWpDSVFn?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-09T11:40:46+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AI技術でナトリウムイオン電池炭素負極の機構解明が進展 Science Tokyo",
+      "summary_bullets": [
+        "AI技術でナトリウムイオン電池炭素負極の機構解明が進展 Science Tokyo"
+      ]
+    },
+    {
+      "id": "3c583653fe3a",
+      "title": "AI自動化の「成功事例」はなぜ失敗だったのか。業務をAIに置き換える前に、立ち止まって考えた話 - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/think-before-you-automate%3A",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-09T11:35:09+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "※この記事は Speee Advent Calendar 2026 の 9日目の記事です。 こんにちは、Speeeの連結子会社Re:Factでプロダクトマネージャーをしている嶋です。 去年、商談の議事メモ作成をAIで自動化しました。狙った精度は出せたのですが、利益の増加は目標の水準に届きませんでした。 今年は進め方を変えて、狙った水準で目標を...",
+      "summary_bullets": [
+        "※この記事は Speee Advent Calendar 2026 の 9日目の記事です",
+        "こんにちは、Speeeの連結子会社Re:Factでプロダクトマネージャーをしている嶋です",
+        "去年、商談の議事メモ作成をAIで自動化しました"
+      ]
+    },
+    {
+      "id": "057f57f6d2c5",
+      "title": "【アーカイブ公開中】 日経BP主催「IT JAPAN 2026」フィジカルAIでめざす社会インフラの新たな未来：HMAX by Hitach - Hitachi Global",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nQ2FXY2cybVN4eUJ4NzJqVWl5YXlnRGVQRW4wcnhkeGZxa0hWRFVyNlBtaDVBVTRvMlY2YTJBUXcwV1E3Q0g2RGdTcXo1b1VMc3JEa1NUdlJXRkg3UmRvaklfaXBOb2llVnoyVEFmVThVanlPbnQ4?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-09T11:17:57+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "【アーカイブ公開中】 日経BP主催「IT JAPAN 2026」フィジカルAIでめざす社会インフラの新たな未来：HMAX by Hitach Hitachi Global",
+      "summary_bullets": [
+        "【アーカイブ公開中】 日経BP主催「IT JAPAN 2026」フィジカルAIでめざす社会"
+      ]
+    },
+    {
+      "id": "08006fc6c200",
+      "title": "AI時代もUnit Testは必要なのか？ E2E Testとの使い分けと新しいテスト設計 - レバテックLAB",
+      "url": "https://levtech.jp/media/detail_980/",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-09T10:29:04+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "大園博昭 2015年にメッセージングアプリ開発会社にて自動テストの専門チームを立ち上げ、E2E自動テストのためのライブラリやサービスを開発。2017年ごろからSETとして、開発者テストの支援、CI/CDの整備、テストインフラの開発、開発フローの改善などに携わる。福岡在住。 @ozonohiroaki GitHub 私は2015年に自動テスト...",
+      "summary_bullets": [
+        "大園博昭 2015年にメッセージングアプリ開発会社にて自動テストの専門チームを立ち上げ、E",
+        "2017年ごろからSETとして、開発者テストの支援、CI/CDの整備、テストインフラの開発",
+        "福岡在住"
+      ]
+    },
+    {
+      "id": "8d5ab7f63dcc",
+      "title": "マイクロソフト社長が警告、AI同士が「人間には理解不能な言語」で対話（Forbes JAPAN） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/b1c2e17c68d76ed108a1eafa2b3e2d4a4e7147ef",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-09T10:17:10+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "マイクロソフトのブラッド・スミス社長兼副会長（AP/アフロ）（フォーブス ジャパン編集部）マイクロソフトのブラッド・スミス社長兼副会長はブログ投稿で、AIが「人間の制御できる範囲から離れつつある」と警告した。そのうえで、AIエージェントが人間には理解できない言語「Neuralese（ニューラリーズ）」でやり取りを...",
+      "summary_bullets": [
+        "マイクロソフトのブラッド・スミス社長兼副会長（AP/アフロ）（フォーブス ジャパン編集部）",
+        "そのうえで、AIエージェントが人間には理解できない言語「Neuralese（ニューラリーズ"
+      ]
+    },
+    {
+      "id": "6f8ac81f603f",
+      "title": "数学の難問「ABC予想」をAIで証明と主張 AI企業の研究者ら - NHKニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01R0VqWnkxT3hGMnotQkxMNXA4RDNIcmVVMkdqV3UyekIzTXQ0NzROVXZuc2M5bEpzU2NOQUtaNXJXX2lzQnRtd0RMY19rQTVBakx2cjMtUVVXeF9tYklR?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-09T10:07:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "数学の難問「ABC予想」をAIで証明と主張 AI企業の研究者ら NHKニュース",
+      "summary_bullets": [
+        "数学の難問「ABC予想」をAIで証明と主張 AI企業の研究者ら NHKニュース"
+      ]
+    },
+    {
+      "id": "946630677e98",
+      "title": "いとこの中1の子供にPCを貸したら、管理者パスワード変更、セキュリティ系全停止、ブート順変更など、想像をはるかに超える状態で返ってきた",
+      "url": "https://togetter.com/li/2780511",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-09T09:45:16+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "ノラノラ @Filyhiel いとこの子供がPC貸してほいと言われたから、親に連絡して貸した。 戻ってきたの確認したら •管理者権限のパスワード変更 •セキュリティ系や監視系全て停止 •ブート順変更 •DNSとhostファイルを変更 AIでも使ってやったのかな🤣 後で初期化しました x.com/moondoldo/stat… 2026-12-08 09:59:24 ムー...",
+      "summary_bullets": [
+        "ノラノラ @Filyhiel いとこの子供がPC貸してほいと言われたから、親に連絡して貸し",
+        "戻ってきたの確認したら •管理者権限のパスワード変更 •セキュリティ系や監視系全て停止 •"
+      ]
+    },
+    {
+      "id": "9017a8118e31",
+      "title": "マイクロソフトがAIの安全性評価の義務化を提言、だがAIはテストを見抜く - 株式会社エクサウィザーズ",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtVkxGYXRQQXBGMzJzRmZIMnhhdUcwZjBULWhIRnozSmJqZFgwYXpNczBBeldRYkViV25mQXlhdTdPY0VFYVROMHRfMm9vMGp0SjNGZTBMeDV1OWE3dDBmb3BHWS1wQQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-09T09:37:58+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "マイクロソフトがAIの安全性評価の義務化を提言、だがAIはテストを見抜く 株式会社エクサウィザーズ",
+      "summary_bullets": [
+        "マイクロソフトがAIの安全性評価の義務化を提言、だがAIはテストを見抜く 株式会社エクサウ"
+      ]
+    },
+    {
+      "id": "edb6b19dce6d",
+      "title": "「ABC予想」AIで証明か アンソロピックの数学者が表明（共同通信） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aOXRuaEFTbFJFY0JOOHJacU8xaXBRcWVOSlR2cC04VEhLZUQxWHdMTVhEMUJLa1VaVUVDYW9ReWFaYm9IaVktdEplNU9VVUJSVWhQV0lDOVVNZnhpRk1nd1VKenI1ekc0R0ZBLWVCUm5UVzZOYUdyaHpCaXFQT3M?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-09T09:35:29+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "「ABC予想」AIで証明か アンソロピックの数学者が表明（共同通信） Yahoo!ニュース",
+      "summary_bullets": [
+        "「ABC予想」AIで証明か アンソロピックの数学者が表明（共同通信） Yahoo!ニュース"
+      ]
+    },
+    {
+      "id": "2f3d0a2068f0",
+      "title": "マイクロソフト社長が警告、AI同士が「人間には理解不能な言語」で対話（Forbes JAPAN） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZWTFwYlJVcFozcVVKNGR6WF9GY0o1OFBxSFMyLUlwbTRYcFZvRmxobTFpbmdWV1h4VE1FXzI1UFRxM3I2ZVRtUHFXTUxNTHlPbHR0aDlEcEFfU0tHQzB1eUF0QXVMbmhBZUJMYi1JWTdvdWF6amJJN2t0ZHpXZmM?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-09T08:30:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "マイクロソフト社長が警告、AI同士が「人間には理解不能な言語」で対話（Forbes JAPAN） Yahoo!ニュース",
+      "summary_bullets": [
+        "マイクロソフト社長が警告、AI同士が「人間には理解不能な言語」で対話（Forbes JAP"
+      ]
+    },
+    {
+      "id": "3ab34459e865",
+      "title": "Anthropic、「Claude」での暗号解読を禁止",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003849/",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-09T07:48:50+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "米Anthropicは12月8日（現地時間）、AIアシスタント「Claude」の利用規約を改定し、広く使われている暗号を破るための新たな手法や改良した手法の開発、暗号の安全性の前提となっている数学的問題の解決にClaudeを使うことを禁止した。改定は発表当日から適用されている。対象となる製品は「Claude」「Claude Platform」...",
+      "summary_bullets": [
+        "米Anthropicは12月8日（現地時間）、AIアシスタント「Claude」の利用規約を",
+        "改定は発表当日から適用されている",
+        "対象となる製品は「Claude」「Claude Platform」..."
+      ]
+    },
+    {
+      "id": "cf0919d8d03a",
+      "title": "歌詞をAIに歌わせる前に：音節フィットで作り直しを減らす",
+      "url": "https://zenn.dev/lyricstosong/articles/8d85f4cd69c67e",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-09T06:40:12+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "歌詞をそのまま歌わせるタイプのAIツールはこの1年で一気に増えました。ただ、実際に使うと「声は出ている。歌詞も読める。でもリズムが崩れている」という結果になりがちです。 原因の多くはモデルの性能ではありません。歌詞の音節数と、メロディの拍数が合っていないことです。人間の作詞でも、メロディに言葉を当てはめる作業（いわゆる「ハメ」）は独立した工程として存在します。生成AIに渡す前のこの工程を少しだけ丁寧にやるだけで、作り直しの回数はかなり減ります。 この記事では、コードを書かずにできる「音節マップ」",
+      "summary_bullets": [
+        "歌詞をそのまま歌わせるタイプのAIツールはこの1年で一気に増えました",
+        "ただ、実際に使うと「声は出ている",
+        "歌詞も読める"
+      ]
+    }
+  ]
+}
