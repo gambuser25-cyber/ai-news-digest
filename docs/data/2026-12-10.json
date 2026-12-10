@@ -1,0 +1,395 @@
+{
+  "updated_at": "2026-12-10 18:49 JST",
+  "date": "2026年12月10日",
+  "headline_summary": "忙しい朝の30秒チェック！主要メディアやエンジニアコミュニティから最新のAI動向・技術アップデートを厳選してお届けします。",
+  "total_count": 30,
+  "categories": [
+    "すべて",
+    "ビジネス・動向",
+    "モデル・技術",
+    "ツール・活用"
+  ],
+  "articles": [
+    {
+      "id": "3ef324ff0c17",
+      "title": "AI生成ストーリーを再現可能にレビューする手順",
+      "url": "https://qiita.com/carolluoyiyi/items/fe765c8c59ef189a734b",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-10T18:45:00+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "AI生成ストーリーを再現可能にレビューする手順 Carol（SEO編集者） · Carolのプロフィール · 2026年12月8日 タグ: AI, AI Story Kit, ライティング AIで物語を作るとき、同じ話題を入力しても、読者、長さ、雰囲気、修正指示が曖昧なら...",
+      "summary_bullets": [
+        "AI生成ストーリーを再現可能にレビューする手順 Carol（SEO編集者） · Carol"
+      ]
+    },
+    {
+      "id": "8f5adadd95aa",
+      "title": "ＡＩリスク管理へ米中が予備的協議、ルビオ国務長官「協力できる分野もある」…協議継続の考え（読売新聞オンライン） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4taWVyT0dTcHVscFdrWHd0cjlYejVvVGY1ZGV5dHppN0h6Wm54TS1Ma3k4ZDE2RnFSWFdESjFjeEhQR0VSNms4U1R3ZEQ0YzB1NXhkRnd5VVFKdHFSRHlDdTFJR0N2Nl8zdHJEeXU3YTdBOHVlY2UyNTNGeHVHN1E?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-10T18:35:28+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "ＡＩリスク管理へ米中が予備的協議、ルビオ国務長官「協力できる分野もある」…協議継続の考え（読売新聞オンライン） Yahoo!ニュース",
+      "summary_bullets": [
+        "ＡＩリスク管理へ米中が予備的協議、ルビオ国務長官「協力できる分野もある」…協議継続の考え（"
+      ]
+    },
+    {
+      "id": "d2468cd5ee17",
+      "title": "museを使ってみた",
+      "url": "https://qiita.com/dorabee/items/255a09b279def545b137",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-10T18:14:02+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "はじめに 知り合いにmuseをすすめられたことと、買い物や電話を代わりにしてくれるパーソナルAIエージェントが話題になっていたことから、試しに使ってみることにしました。 museとは museはMeta社が開発し、2026年にサービスを開始したAIです。ChatG...",
+      "summary_bullets": [
+        "はじめに 知り合いにmuseをすすめられたことと、買い物や電話を代わりにしてくれるパーソナ",
+        "museとは museはMeta社が開発し、2026年にサービスを開始したAIです",
+        "ChatG..."
+      ]
+    },
+    {
+      "id": "2ae0cd613472",
+      "title": "Claude Code の MCP が「Failed to connect」になるとき、切り分ける順番（claude mcp get から curl・MCP_TIMEOUT まで）",
+      "url": "https://qiita.com/oaoage/items/994f720e3db272f88c3b",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-10T18:11:01+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "Claude Code で MCP サーバーを足したあと、claude mcp list に「✘ Failed to connect」と出て、どこから見ればよいか迷ったことはありませんか。 この記事は、公式の「MCP サーバーに接続する」のトラブルシューティングを読んで、見...",
+      "summary_bullets": [
+        "Claude Code で MCP サーバーを足したあと、claude mcp list ",
+        "この記事は、公式の「MCP サーバーに接続する」のトラブルシューティングを読んで、見..."
+      ]
+    },
+    {
+      "id": "c039feec6b5e",
+      "title": "個々の技術が正しくても、なぜシステム全体の保証は難しいのか？-数理体系の創出に伴う構造的障壁をLean 4で形式化する-",
+      "url": "https://qiita.com/AI_Assurance/items/d8dbcde49a5675fcda18",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-10T18:11:00+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "AIアシュアランスを支える数学と技術｜第7回／全7回 著者：株式会社AIアシュアランス 個々の技術を検証できても、組み合わせた全体に解があるとは限りません。接続の矛盾が見つかれば、どこまで変更できるか、その費用を払えるか、変更に必要な経路が開かれているかも問題になります。私...",
+      "summary_bullets": [
+        "AIアシュアランスを支える数学と技術｜第7回／全7回 著者：株式会社AIアシュアランス 個",
+        "接続の矛盾が見つかれば、どこまで変更できるか、その費用を払えるか、変更に必要な経路が開かれ",
+        "私..."
+      ]
+    },
+    {
+      "id": "0079f9a9d920",
+      "title": "生成AIを導入した企業に忍び寄る「AIっぽさ」の罠 - IT Leaders",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11VnVxeHV6WVdHZDFhZm9iY0pwcE9lTU5qWHM5NFNoaWZ3QXlYVDBsVjBSMC1kcmEtOVZXX0dkOHZvdUxaNkcwOU8zRTVvMW1ZLWFV?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-10T18:04:42+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "生成AIを導入した企業に忍び寄る「AIっぽさ」の罠 IT Leaders",
+      "summary_bullets": [
+        "生成AIを導入した企業に忍び寄る「AIっぽさ」の罠 IT Leaders"
+      ]
+    },
+    {
+      "id": "0de2382bbc3d",
+      "title": "音楽生成AI「Suno」、YouTubeによる完全AI生成曲サブスク分配対象外の措置を支持 - 音楽業界総合情報サイト",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UeWg3aXBicVN6OGFrN1NUMnpEZ3dWdTZqa25mU2J6Q09aQTd1Q1hXRDNyUXFqbFg5ekdQMWd0YUpvaDhVMWtMTlgwaTc0S2xXTFRzSQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-10T18:00:49+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "音楽生成AI「Suno」、YouTubeによる完全AI生成曲サブスク分配対象外の措置を支持 音楽業界総合情報サイト",
+      "summary_bullets": [
+        "音楽生成AI「Suno」、YouTubeによる完全AI生成曲サブスク分配対象外の措置を支持"
+      ]
+    },
+    {
+      "id": "fb3018b4bb23",
+      "title": "韓国、HBM世界シェア79%でもAIは他人のもの…韓国半導体好況の逆説 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxVThmcFplbThHSEZxMHBQNm9Ybk16LXpUbzJuc2RGc014RjBqR2x6cHEtdFNkNmE2WFVDQzItS3BXX1ZhcHBBdElvb0hpUzVVNkVJTl9kNWF2TzJkblg0dWxRZFl3OHBpd1NlVWxfLXY5bGU4?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-10T17:35:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "韓国、HBM世界シェア79%でもAIは他人のもの…韓国半導体好況の逆説 BigGo ファイナンス",
+      "summary_bullets": [
+        "韓国、HBM世界シェア79%でもAIは他人のもの…韓国半導体好況の逆説 BigGo ファイ"
+      ]
+    },
+    {
+      "id": "11e20a74adbc",
+      "title": "音楽プロデューサー 亀田誠治氏 特別講義を開催 ストリーミングや生成AI時代の「音楽の届け方」を語る - 立命館大学",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oMW8xUzNMVVYzWVRsTGZOTGxfZ050dnptQ0o1WlVfZjdhb3M5dXZJbnhRamNzOG1yWnZObkY3bUVTUVRJNEtlaXpUcWlPNFBxUVFwckpaekJWakE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-10T17:34:35+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "音楽プロデューサー 亀田誠治氏 特別講義を開催 ストリーミングや生成AI時代の「音楽の届け方」を語る 立命館大学",
+      "summary_bullets": [
+        "音楽プロデューサー 亀田誠治氏 特別講義を開催 ストリーミングや生成AI時代の「音楽の届け"
+      ]
+    },
+    {
+      "id": "df3011a986aa",
+      "title": "藤原ヒロシがAIを語る「分身？ 要らないですね。一番面白いところを取られたくない」 - WWDJAPAN",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3SVdXTVZGRDMwTVBJVVZqeWxrMHdSc1UtUklxbXpjel9zbEladXFPVm95eUp2dzNaZkxZSkM1emNUaVhMQWFiSkNPSVdzbUVXVE9Z?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-10T17:29:39+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "藤原ヒロシがAIを語る「分身？ 要らないですね。一番面白いところを取られたくない」 WWDJAPAN",
+      "summary_bullets": [
+        "藤原ヒロシがAIを語る「分身",
+        "要らないですね",
+        "一番面白いところを取られたくない」 WWDJAPAN"
+      ]
+    },
+    {
+      "id": "46f539226865",
+      "title": "【開催報告】AWS FSI GenAI Builders Guild － 金融の未来を、生成AIで共に創る － - Amazon Web Services (AWS)",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPVWVvUjFnZnZITWZZc3VTekM4aEFqZjRROW1aWklGTzE4VzJrRXhhSEJYSXl6Sk9ZQzVwTTVkREtFdFZqVW55aUNHNGh6N3h5UmJ0Zl9wbFVJQUVWMjVJRmpINUhOSWlFS2paWXZwYzJhUUlUQXNlTGN5eDQybU9TNmRGWUNjOWpQOFgxVktmRjBmWXRyb29yaUZsRTRsTE5RRGdELTdPNzA2cE9XMXZ0eFNmSldVTXM5Rk5RWndiRWtRV0ZVRnViSm1USlRtRlc1b3BaYVRfYmNPeVZMbFE5RHZ2UlJQaFBRYVZ5cFFDUkRPRmpFTTI3cEJhYWpiOVd0T0EyLVl2VzVFblFRVHF4aDdEejRnU0lmMGVMN0cxc1pEWlRRUXpSQ0RmdXVLNTR1TWZkUXNIM21Ebl9VTGNMeDIwRlZsd3c0ZzRNb1hnOXIwQQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-10T17:03:56+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "【開催報告】AWS FSI GenAI Builders Guild － 金融の未来を、生成AIで共に創る － Amazon Web Services (AWS)",
+      "summary_bullets": [
+        "【開催報告】AWS FSI GenAI Builders Guild － 金融の未来を、生"
+      ]
+    },
+    {
+      "id": "d68a323f1b5b",
+      "title": "レガシーシステム刷新にAIエージェントを活用！ 開発工程の大幅な効率化を実現 - 共同通信PRワイヤー",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5dm0wZGRqSjdqUzl6UzNLY3V3ODMwWGpRSWwxQld5WDZlbFA4UlR1SkVqVlBYeUJjNDlVWEd6a2Zrb1VqaU5jSXNITmYwem5VVlBoYXBJM1NfUGM?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-10T16:45:42+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "レガシーシステム刷新にAIエージェントを活用！ 開発工程の大幅な効率化を実現 共同通信PRワイヤー",
+      "summary_bullets": [
+        "レガシーシステム刷新にAIエージェントを活用",
+        "開発工程の大幅な効率化を実現 共同通信PRワイヤー"
+      ]
+    },
+    {
+      "id": "367c0452f2ab",
+      "title": "Breakingviews - COMMENTARY: コラム：ＡＩの安全確保、原子力並みの政府介入必要か - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNalVYdExnZ1BDUkdFYWN5TTJnS1JsOXVqbVZSeFpGVldMSkpFQ3lhQ2k2SlVnMVpSMjZod1kyM0JDa1Mya0l1azQtRTQ3WEtzYkRKbXR2dGVMOGpKVWxkWDJZcU9mQ2IwbWtXMzBrX2tEYmJuYnplNmhjY1JHOVBBMXNZc09RRllyMDZ5OUdDRXQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-10T16:35:35+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "Breakingviews - COMMENTARY: コラム：ＡＩの安全確保、原子力並みの政府介入必要か Reuters",
+      "summary_bullets": [
+        "Breakingviews - COMMENTARY: コラム：ＡＩの安全確保、原子力並み"
+      ]
+    },
+    {
+      "id": "f533a406ff57",
+      "title": "【今夜放送】NHKドラマ10『有罪、とAIは告げた』あらすじ・キャスト 芳根京子が裁判官姿（オリコン） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nNUU3ZlQ1bHByMWVFN0xrZmIxY2JsaHM4di1MS0ItRFR5RGlMQzNWdFVuMlV1NVhQRmkyZExoQ056U1JFUE1Lajl2cEVsR0I0dV9vdE1fbzRTdFlBQTlQNloyb3dDVVAzdzdCTTM1bGlCVFlhY3Rnd1hDR0dDME0?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-10T16:33:37+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "【今夜放送】NHKドラマ10『有罪、とAIは告げた』あらすじ・キャスト 芳根京子が裁判官姿（オリコン） Yahoo!ニュース",
+      "summary_bullets": [
+        "【今夜放送】NHKドラマ10『有罪、とAIは告げた』あらすじ・キャスト 芳根京子が裁判官姿"
+      ]
+    },
+    {
+      "id": "ad584dc7ef84",
+      "title": "富士通、フィジカルAI基盤「Kozuchi Physical OS」を開発--人と複数のロボットが協働 - ZDNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10a3hxUW14Slk3emxRODIyenIzcTFpd0FNcHZKOUFkUXB6Q1laVzFXRDhvMVFic2JqLW5rZm5YVWZjQ2gzV3MxUWdGTy1ITTZxVUJJ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-10T16:15:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "富士通、フィジカルAI基盤「Kozuchi Physical OS」を開発--人と複数のロボットが協働 ZDNET Japan",
+      "summary_bullets": [
+        "富士通、フィジカルAI基盤「Kozuchi Physical OS」を開発--人と複数のロ"
+      ]
+    },
+    {
+      "id": "1b68fabd2d31",
+      "title": "AI時代に求められる力＞経営層・学生調査AIに代替されにくい力が身につく職種1位はBtoBセールス。経営層の約8割が幹部候補に経験させたい〜若手に求める水準、経営層の過半数は「変わらない」と回答する一方、学生の約6割は「高くなった」と回答。うち約9割がキャリアに不 - Sansan株式会社",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsQVQ5X3JIUTgwWTd3RVNicjhwOGZNVVJtYVNCVEhzNWJRUGdLSDljUzE4WVBxUjU4aUNzS1gxYmVMOFhNTC1HTmExVzlmUFJzbWJxV1RtNWFVdw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-10T16:09:36+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AI時代に求められる力＞経営層・学生調査AIに代替されにくい力が身につく職種1位はBtoBセールス。経営層の約8割が幹部候補に経験させたい〜若手に求める水準、経営層の過半数は「変わらない」と回答する一方、学生の約6割は「高くなった」と回答。うち約9割がキャリアに不 Sansan株式会社",
+      "summary_bullets": [
+        "AI時代に求められる力＞経営層・学生調査AIに代替されにくい力が身につく職種1位はBtoB",
+        "経営層の約8割が幹部候補に経験させたい〜若手に求める水準、経営層の過半数は「変わらない」と",
+        "うち約9割がキャリアに不 Sansan株式会社"
+      ]
+    },
+    {
+      "id": "9111eaedf3c4",
+      "title": "日本のものづくりの強みにAI生かし 企業価値も日本の価値も上げる｜日本経済新聞 電子版特集（PR） - ps.nikkei.com",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1qaG5SM3N6S1hjVWgza2F4Mk1ZN25qanJDYTlqaXJ2ejZhTEpEZDNhYWhkU0lQWjVhcmVGbkp6MEFNWVZhNW8w?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-10T15:00:54+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "日本のものづくりの強みにAI生かし 企業価値も日本の価値も上げる｜日本経済新聞 電子版特集（PR） ps.nikkei.com",
+      "summary_bullets": [
+        "日本のものづくりの強みにAI生かし 企業価値も日本の価値も上げる｜日本経済新聞 電子版特集"
+      ]
+    },
+    {
+      "id": "f5176f6de601",
+      "title": "SPARK第3弾「Agentic AI Adoption Practice」 を提供開始 - 株式会社NTTデータ経営研究所",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85eFdicGJTMkNBZzFUdzVEdkZxSDNUbXlOWVhJcGl1WENOcDgzMkI1YmFmcjJGMG11NW9IaGlLRGxKRGZVYkh3R3ZyZDh0UjhmLTc1SWE4VUNXLUxUaHRndExn?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-10T14:59:31+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "SPARK第3弾「Agentic AI Adoption Practice」 を提供開始 株式会社NTTデータ経営研究所",
+      "summary_bullets": [
+        "SPARK第3弾「Agentic AI Adoption Practice」 を提供開始 "
+      ]
+    },
+    {
+      "id": "d0733c300cae",
+      "title": "電子機器の安全性を誰もがAIでチェックできる時代へ OpenAIがバイナリ・スキャン事業に参入 - 株式会社エクサウィザーズ",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yaGRkQUpxNUUxNlFOWEtXT0Fyd1E1Sm9YUEN2R0I3NjQ5U1dvdFplMHlnVEZ0VV9CbGZSNXFmUG12OGt3MGExRTZPbGdBTnAzelJNOVFwakI4U1Rfd1hjam1vZmhTaDFz?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-10T14:36:48+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "電子機器の安全性を誰もがAIでチェックできる時代へ OpenAIがバイナリ・スキャン事業に参入 株式会社エクサウィザーズ",
+      "summary_bullets": [
+        "電子機器の安全性を誰もがAIでチェックできる時代へ OpenAIがバイナリ・スキャン事業に"
+      ]
+    },
+    {
+      "id": "ce439029f4f4",
+      "title": "AIでアメフトのポジションごとの疲労を可視化する新指標「t-RPE」を開発 | テクノロジー・材料 - TSUKUBA JOURNAL - 筑波大学",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRZDlGQllVQV9fVExXVFd1RDlLNEZBVVd6dmw0SUFUTzBiVDcwcGhWU2M2Y055WkJpejdXRFhMcENfZVg4SWZwSXNHMFFGd2ltMEtJaTJCRV83cl9NNnEta0JmOXdmZG1PMkpSWkZEbnFFT1lHbXZKaVV3bFVMNWs?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-10T14:15:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIでアメフトのポジションごとの疲労を可視化する新指標「t-RPE」を開発 | テクノロジー・材料 - TSUKUBA JOURNAL 筑波大学",
+      "summary_bullets": [
+        "AIでアメフトのポジションごとの疲労を可視化する新指標「t-RPE」を開発 | テクノロジ"
+      ]
+    },
+    {
+      "id": "bd28944087a8",
+      "title": "富士通、AI基盤の売り上げを35年度に1.5兆円へ 独自LLM技術のPHOTON投入 - 日経クロステック",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00QmJCOW84QmNScVF6X0kzeXBDdHBRNm1iWkttQ2ZEZmxIVTlocmxTWlBTcFJsbV93bC1LXzYtT1BXbVMxVTJMYl9nc0x4NVZfcDh0RFJwTHRxZEF1NWdZR3BrQjl6ZGM?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-10T14:09:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "富士通、AI基盤の売り上げを35年度に1.5兆円へ 独自LLM技術のPHOTON投入 日経クロステック",
+      "summary_bullets": [
+        "富士通、AI基盤の売り上げを35年度に1.5兆円へ 独自LLM技術のPHOTON投入 日経"
+      ]
+    },
+    {
+      "id": "db29dd7c6cbd",
+      "title": "モノづくりの国は、AI時代のオープンソースとどう向き合うか：日本からの報告 - Linux Foundation",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT1VGMnVWQWNjclVOa0N3Q3ZHNmhkSlNmZWFJWWtMN28xUlRLNEEzSTEyZVZtZlplVklZUWhHNnlnb0dQcXdseXBuRVpuSDFBdTlBNGpuUWltRlFaSk5UVW16WENLWk9xNTJCLVhjZURMWUpoaDEzdmItUkhMSS1hRzhUSTFVWFBJa29pUWZuSjhydVNsbVVSdE8tUXI0ei16NWtTZVpDZjlObnhPbTdjamV3M1o4LWM4ZmZGWWR2R1MzRlZPRHMtQmtmU2MzWVJwcUxvUVVXNkNDWTdJ0gHcAUFVX3lxTE1PVUYydVZBY2NyVU5rQ3dDdkc2aGRKU2ZlYUlZa0w3bzFSVEs0QTNJMTJlVm1mWmVWSVlRaEc2eWdvR1Bxd2x5cG5FWm5IMUF1OUE0am5RaW1GUVpKTlRVbXpYQ0taT3E1MkItWGNlRExZSmhoMTN2Yi1SSExJLWFHOFRJMVVYUElrb2lRZm5KOHJ1U2xtVVJ0Ty1RcjR6LXo1a1NlWkNmOU5ueE9tN2NqZXczWjgtYzhmZkZZZHZHUzNGVk9Ecy1Ca2ZTYzNZUnBxTG9RVVc2Q0NZN0k?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-10T12:55:12+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "モノづくりの国は、AI時代のオープンソースとどう向き合うか：日本からの報告 Linux Foundation",
+      "summary_bullets": [
+        "モノづくりの国は、AI時代のオープンソースとどう向き合うか：日本からの報告 Linux F"
+      ]
+    },
+    {
+      "id": "79fd339a9b5a",
+      "title": "Synology、AI学習などに向けてペタバイト規模の新ストレージ「GS3400」を発売へ - EnterpriseZine",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rVXp0eU9GQ3N3eEZMZ2FFajhlUkNaclFjMF9naElDZUUzcG5QNU5wQmNCOEQzU0RfZDRjQ0NCQ2J5YnBMMjJ0N0ZxQmF6dmtJVG9KS2diNEpKdw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-10T12:50:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "Synology、AI学習などに向けてペタバイト規模の新ストレージ「GS3400」を発売へ EnterpriseZine",
+      "summary_bullets": [
+        "Synology、AI学習などに向けてペタバイト規模の新ストレージ「GS3400」を発売へ"
+      ]
+    },
+    {
+      "id": "57420b599a5b",
+      "title": "【中編】Metaに、あなたの人生を預けていいのか。「嫌なら使わない」では、守れない — Data is CITY",
+      "url": "https://teleport.jp/dataiscity/feature-meta-muse-2/",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-10T12:03:20+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "Facebookは、嫌ならやめればよかった。MetaのAI「Muse」は違う。使わない人も周りの人を通じて巻き込まれ、使う人にもMuseが何をするかは分からず、被害は店や取引先や見知らぬ人にまで及ぶ。それでも規約は、Museがしたことの責任を使う人に負わせ、日本の規約ではMetaの責任を原則250ドルまでとする。英国の規約に、こ...",
+      "summary_bullets": [
+        "Facebookは、嫌ならやめればよかった",
+        "MetaのAI「Muse」は違う",
+        "使わない人も周りの人を通じて巻き込まれ、使う人にもMuseが何をするかは分からず、被害は店"
+      ]
+    },
+    {
+      "id": "a0fea4cb3378",
+      "title": "AIで作ったモックによって、みんなで「ユーザーにとってより良いものは何か」を試行錯誤できるようになった話 - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/ai-mock-better-product",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-10T11:35:12+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "この記事は 2026 Speee Advent Calendar 10日目の記事です 昨日の記事はこちら 初めまして、Speee新卒4年目の坂下と申します。Housiiという1事業のプロダクト企画をしながら、直近は少しエンジニアリングの領域に重心を寄せて部署横断の生産性改善のミッションを遂行している者です。 Speeeは「解き尽くす。未来を引きよ...",
+      "summary_bullets": [
+        "この記事は 2026 Speee Advent Calendar 10日目の記事です 昨日",
+        "Housiiという1事業のプロダクト企画をしながら、直近は少しエンジニアリングの領域に重心",
+        "Speeeは「解き尽くす"
+      ]
+    },
+    {
+      "id": "99210101cb81",
+      "title": "駆け出しエンジニアがAI承認マシーンにならないために",
+      "url": "https://zenn.dev/counterworks/articles/5859b9b190a47f",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-10T11:12:28+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "はじめに こんにちは。株式会社カウンターワークスでインターンをしています、たかきです。 この記事では、ソフトウェアエンジニアとしての土台がないうちは、成長の機会を自分から作る必要がある、という考えについて書きます。 これは、経験の浅いわたしが、AIに頼るのを我慢して自力をつけたら、よりAIを使いこなせる...",
+      "summary_bullets": [
+        "はじめに こんにちは",
+        "株式会社カウンターワークスでインターンをしています、たかきです",
+        "この記事では、ソフトウェアエンジニアとしての土台がないうちは、成長の機会を自分から作る必要"
+      ]
+    },
+    {
+      "id": "1940fdd71dbc",
+      "title": "識別AIと生成AIの連携で広がるデータサイエンス - Meiji.net",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9URnFYSFF1UGo3dTFENmNnd2o1WllJY3pvWWxvRExGVlVUaUVEbV9rTUxFNjEwai1pOWlTRlFNeUNRTXJFMUt1UWVFUkpoY0J1TFB3UngweHRPdXl6QnVvVGs1WlEwZw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-10T11:03:09+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "識別AIと生成AIの連携で広がるデータサイエンス Meiji.net",
+      "summary_bullets": [
+        "識別AIと生成AIの連携で広がるデータサイエンス Meiji.net"
+      ]
+    },
+    {
+      "id": "916ca72053eb",
+      "title": "写真コンテストの佳作がAIと疑われたことが原因で炎上、主催者側がAIではないと弁明することに→第一印象でAIっぽいと感じてしまうことと、根拠なく叩くことは違うのでは？",
+      "url": "https://togetter.com/li/2780973",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-10T10:52:15+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "写真コンテスト入賞作“AIか”の声出るも「AI不使用」と主催者 | NHKニュース | ＡＩ・ネット・ＩＴ、文化・芸術・エンタメ 【NHK】著名な写真コンテストの入賞作品をめぐり、SNS上で「AIで生成したのではないか」といった声が相次ぐ異例の事態となり、主催者側は「AIではない」と説明しています。 この写真コンテストは、...",
+      "summary_bullets": [
+        "写真コンテスト入賞作“AIか”の声出るも「AI不使用」と主催者 | NHKニュース | Ａ",
+        "この写真コンテストは、..."
+      ]
+    },
+    {
+      "id": "bcf0bfb9571b",
+      "title": "Kodak、AI時代にマイクロフィルム復活　サイバー攻撃対策の需要受け製造再開へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003893/",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-10T10:33:50+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "マイクロフィルムは、文書や図面などを大幅に縮小して写真フィルムに記録するアナログの保存媒体だ。新聞や歴史的資料、土地登記簿などの長期保存に使われてきた。日本でも国立国会図書館などがマイクロフィルムで資料を保存している。 デジタルデータは検索や共有が容易だが、サイバー攻撃による改ざんや消去、ランサム...",
+      "summary_bullets": [
+        "マイクロフィルムは、文書や図面などを大幅に縮小して写真フィルムに記録するアナログの保存媒体",
+        "新聞や歴史的資料、土地登記簿などの長期保存に使われてきた",
+        "日本でも国立国会図書館などがマイクロフィルムで資料を保存している"
+      ]
+    },
+    {
+      "id": "68dd6140a1e6",
+      "title": "Astraで自動車設計を見直すマツダとOpenAIの取り組み",
+      "url": "https://openai.com/ja-JP/index/mazda-openai-automotive-design-astra/",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-10T10:09:33+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "OpenAIのForward Deployed Engineer（FDE）は、マツダの空力開発チームおよび衝突安全チームとともに、それぞれの技術課題を理解し、既存のツール、ワークフロー、設計制約の中でAIをどのように活用できるかを検討しました。 マツダの衝突安全チームとともに、クラッシュカンの設計に取り組みました。クラッシュカンはバ...",
+      "summary_bullets": [
+        "OpenAIのForward Deployed Engineer（FDE）は、マツダの空力",
+        "マツダの衝突安全チームとともに、クラッシュカンの設計に取り組みました",
+        "クラッシュカンはバ..."
+      ]
+    }
+  ]
+}
