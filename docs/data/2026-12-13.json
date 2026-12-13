@@ -1,0 +1,396 @@
+{
+  "updated_at": "2026-12-13 18:11 JST",
+  "date": "2026年12月13日",
+  "headline_summary": "忙しい朝の30秒チェック！主要メディアやエンジニアコミュニティから最新のAI動向・技術アップデートを厳選してお届けします。",
+  "total_count": 30,
+  "categories": [
+    "すべて",
+    "ビジネス・動向",
+    "モデル・技術",
+    "ツール・活用"
+  ],
+  "articles": [
+    {
+      "id": "bab00d5dc019",
+      "title": "AIエージェントは「頭の中」で考え、「言葉」で動く――2つを使い分ける研究",
+      "url": "https://qiita.com/pitaspot/items/b6f5687c80964766e099",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-13T18:07:08+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "📰 海外事例 元記事：Hybrid Reasoning Agents: LLM agents that think in latent space, act through text（arxiv.org） スタンフォード大学などの研究チームが発表した論文です。...",
+      "summary_bullets": [
+        "📰 海外事例 元記事：Hybrid Reasoning Agents: LLM agent",
+        "..."
+      ]
+    },
+    {
+      "id": "17f3a979f1c1",
+      "title": "【特集】AI自動バス「みなくるん」新たな交通サービスが始動 地域交通の救世主となるか《新潟》（TeNYテレビ新潟） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ0dmcDBUSHBuUlczeHVtZXNWbkZPUWxVRXdZM1o1cnNLWVVjQVFUXzBLSHRmaTVLYnljUzhVYmNJd1Y2QzBNdVVjdWIyMUVyNWdaSVlZajRKVEZiQXNRRnRSWGFIZ1FiTWVVTkw2WktZM21HaGQzaGhVNzl6WV9LNU1fV0xBRDlDeEdmQzFn?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-13T18:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "【特集】AI自動バス「みなくるん」新たな交通サービスが始動 地域交通の救世主となるか《新潟》（TeNYテレビ新潟） Yahoo!ニュース",
+      "summary_bullets": [
+        "【特集】AI自動バス「みなくるん」新たな交通サービスが始動 地域交通の救世主となるか《新潟"
+      ]
+    },
+    {
+      "id": "0eebfd3a4fe0",
+      "title": "高市総理G20に出発「急速に進化するAI 国際社会の連携呼びかけ」 - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8zV1dHeklIdkJuNTNFb2lBX2JXX3ZyV3RBcDBaZE5BVTE5VGpfem5sMzUxbFg1UVFxMC00?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-13T17:54:22+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "高市総理G20に出発「急速に進化するAI 国際社会の連携呼びかけ」 Howl.Link",
+      "summary_bullets": [
+        "高市総理G20に出発「急速に進化するAI 国際社会の連携呼びかけ」 Howl.Link"
+      ]
+    },
+    {
+      "id": "6524b578935b",
+      "title": "「AIに保存するな・消せと言っても守られない」問題をどう測るか",
+      "url": "https://qiita.com/dgtl_chika/items/65411146901c51704f5b",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-13T17:41:19+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "結論 AIに「これは保存しないでください」「もう忘れてください」「今は使わないでください」と伝えても、その指示が最後まで守られるとは限りません。 この問題を扱った論文 MemCtrl では、著者らの実験で、制限した情報が平均で39.4%から64.7%の割合で表に出たと報告...",
+      "summary_bullets": [
+        "結論 AIに「これは保存しないでください」「もう忘れてください」「今は使わないでください」",
+        "この問題を扱った論文 MemCtrl では、著者らの実験で、制限した情報が平均で39.4%"
+      ]
+    },
+    {
+      "id": "d86da786ee57",
+      "title": "ビットコイン防衛の暗号技術、AIの脅威は量子機より読めず - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MWC1lY2h0QXUzUzlTUXVfc0tISEd0anlJaEdNdU1lajRSRmxLV2wydnN6d29WZHNFZDl3cVJCdjQ0alFtUTlpNzJZVTZUVzN0N2Q3Vnc1TDF4d0k1Y3g3SGFKbWlLUHMzU3BZWC13b2JhSThC?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-13T17:25:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "ビットコイン防衛の暗号技術、AIの脅威は量子機より読めず BigGo ファイナンス",
+      "summary_bullets": [
+        "ビットコイン防衛の暗号技術、AIの脅威は量子機より読めず BigGo ファイナンス"
+      ]
+    },
+    {
+      "id": "8297295b9b46",
+      "title": "プレスリリース：AIを「導入して終わり」にしない。株式会社Meta AX、FDE型AI導入支援の「現場診断」を先着5社限定で無料提供。2027年1月末まで受付（PR TIMES） - 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkajdxWUpZbGp2aDV5NVVSeWlpdlEzWUFQOGlFeHZENVUxRHd0SDZnVTBHZDlVVUNJRmZDWkdCQTJQdDFPZmdOTmRkbk5wSS1weFdmZnd6cHY3M0k3YWM0bnBNQ2RBS0Jr?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-13T17:22:45+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "プレスリリース：AIを「導入して終わり」にしない。株式会社Meta AX、FDE型AI導入支援の「現場診断」を先着5社限定で無料提供。2027年1月末まで受付（PR TIMES） 毎日新聞",
+      "summary_bullets": [
+        "プレスリリース：AIを「導入して終わり」にしない",
+        "株式会社Meta AX、FDE型AI導入支援の「現場診断」を先着5社限定で無料提供",
+        "2027年1月末まで受付（PR TIMES） 毎日新聞"
+      ]
+    },
+    {
+      "id": "ec2080242379",
+      "title": "Excel の写真台紙から始めた「フォトクイック」を公開します ── フォルダ整理・黒板加工・A4縦印刷までスプレッドシート 1 枚で",
+      "url": "https://qiita.com/shu15511551/items/3ab5eb1f74c12b4e92c1",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-13T17:16:28+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "はじめに 画像を扱う帳票や写真台帳は「スプレッドシートでは難しい」とずっと言われてきました。だから現場でも、みんな Excel を使っています。私自身もそうでした。 そこで、Excel で使っていた写真台紙（A4 縦・1 ページ 3 枚）を Google スプレッドシート...",
+      "summary_bullets": [
+        "はじめに 画像を扱う帳票や写真台帳は「スプレッドシートでは難しい」とずっと言われてきました",
+        "だから現場でも、みんな Excel を使っています",
+        "私自身もそうでした"
+      ]
+    },
+    {
+      "id": "b6d3649b4222",
+      "title": "【認証編】学習記録アプリに Google ログインを入れる前に、認証の流れを自分の言葉で整理",
+      "url": "https://qiita.com/hibiki_hangai/items/7d90e2eec5458fe33bfe",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-13T17:15:38+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "はじめに 個人開発で作っている学習記録アプリに、Google ログインを追加しようとしています。 概念の理解となぜそれが必要かを理解することに重点を置き、実装はAIにさせる形で進めています。 今回設計を進めようとしたところで、「ログイン機能の全体像を自分で説明できない」こ...",
+      "summary_bullets": [
+        "はじめに 個人開発で作っている学習記録アプリに、Google ログインを追加しようとしてい",
+        "概念の理解となぜそれが必要かを理解することに重点を置き、実装はAIにさせる形で進めています",
+        "今回設計を進めようとしたところで、「ログイン機能の全体像を自分で説明できない」こ..."
+      ]
+    },
+    {
+      "id": "95e4f7cb15eb",
+      "title": "AI技術の「成熟を待つ」企業は失敗する 他社の「導入ノウハウ」を学習した企業の売上が1.9倍に（ITmedia ビジネスオンライン） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBUEtLS2hSRUJrUFJUb2VLOFl1WE5LN0pQQVFNbkVjY0k2d0hBaDVQcmpCOWRialVnWmNOWDJsT1MtdU1aQlo0UlhCUUk5WjV3MV9iTU16OEVwZGN6TUttd25LUWdKaFptemFuRWtxeTNGdDNNcklEYUFtdV8ySTQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-13T17:09:20+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AI技術の「成熟を待つ」企業は失敗する 他社の「導入ノウハウ」を学習した企業の売上が1.9倍に（ITmedia ビジネスオンライン） Yahoo!ニュース",
+      "summary_bullets": [
+        "AI技術の「成熟を待つ」企業は失敗する 他社の「導入ノウハウ」を学習した企業の売上が1.9"
+      ]
+    },
+    {
+      "id": "7bde261032c6",
+      "title": "「絶対IHで生成しただろこれ」あまりの綺麗さにAI生成を疑われるほどの卵焼きがこちら",
+      "url": "https://togetter.com/li/2782695",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-13T17:07:18+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "Togetter編集部 X（旧Twitter）に日々流れる情報の中から、編集部がさまざまなポストを選び出し、わかりやすい形でお届けすることを大切にしています。新たな視点や世間の反応を添えることで、読者の皆様にとって安心・安全で価値あるコンテンツとすることを目指しています。詳しくは編集方針をご覧ください。 あわせて...",
+      "summary_bullets": [
+        "Togetter編集部 X（旧Twitter）に日々流れる情報の中から、編集部がさまざまな",
+        "新たな視点や世間の反応を添えることで、読者の皆様にとって安心・安全で価値あるコンテンツとす",
+        "詳しくは編集方針をご覧ください"
+      ]
+    },
+    {
+      "id": "18399649f82a",
+      "title": "サムスン、AI半導体設計のRebellionsに3,000億ウォン出資を検討 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qcU41X2JmaU91TXM5aEJqdm1SczVOU01vbkV2eEhodjJya3dPam9xelc3aFBWRl9qZFcyemt2QzRvcE10SHAwdGJNVDNvRWV3TXUzMElDNXBXcU02NmNPRXFTMXFhYTJSWXcyeTdyaGxzOHVB?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-13T17:05:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "サムスン、AI半導体設計のRebellionsに3,000億ウォン出資を検討 BigGo ファイナンス",
+      "summary_bullets": [
+        "サムスン、AI半導体設計のRebellionsに3,000億ウォン出資を検討 BigGo "
+      ]
+    },
+    {
+      "id": "553b9c64f14d",
+      "title": "「メルカリ、AI前提の新サービス創出の場「mercari0」始動」 - リユース経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43amVFUDRXSEZmYVpwZ1htNVNpR05IWEdNMTM0aVlpZnBiYUV5MHdMZ2pWd0t6R0pLbjVtMFFHbXMwc1lrbFVfcEU3V2ZZR3NW?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-13T17:03:11+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "「メルカリ、AI前提の新サービス創出の場「mercari0」始動」 リユース経済新聞",
+      "summary_bullets": [
+        "「メルカリ、AI前提の新サービス創出の場「mercari0」始動」 リユース経済新聞"
+      ]
+    },
+    {
+      "id": "75ad35840856",
+      "title": "米国GDPが過去最高の33.1兆ドルに到達、AI設備投資ブームが成長とリスクの両面を形成 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YZlRpUVFHVERxb2xBeEVNUDhuSEpUY2RrdkhKcThraXU5VjBKZ3NBM0QzdU9odDlUTTR1UF9ldEp4UEYxeEVDWVI1RFBlXzBXbkEtQUtSaXdseVFYUVdrNHZLYUZQRWhENUZqNzFnanlfekUt?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-13T16:55:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "米国GDPが過去最高の33.1兆ドルに到達、AI設備投資ブームが成長とリスクの両面を形成 BigGo ファイナンス",
+      "summary_bullets": [
+        "米国GDPが過去最高の33.1兆ドルに到達、AI設備投資ブームが成長とリスクの両面を形成 "
+      ]
+    },
+    {
+      "id": "b5b9a9cc237d",
+      "title": "AIの藤堂高虎が伊賀上野城に登場 三重 伊賀 - NHKニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3dmgxeUpqWkZ0cWU0SDgwNjhJTGxNeDBTOWh3OUpHdUR3aXpDQlNHRTYyMF9laTFFTGpkbUF5Q1JYWjR6cUo2WTNFN1I5RktfYnpKdWhVeTlYa2JtTGZB?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-13T16:52:40+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIの藤堂高虎が伊賀上野城に登場 三重 伊賀 NHKニュース",
+      "summary_bullets": [
+        "AIの藤堂高虎が伊賀上野城に登場 三重 伊賀 NHKニュース"
+      ]
+    },
+    {
+      "id": "def18376e10d",
+      "title": "ＡＩの映画製作への活用に米映画祭が〝宣戦布告〟 「創作物の盗用」と上映を拒否へ（東スポWEB） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NTUR2MmhLZWwzYjdCRDhNTm1weDN1YVN6Nnl6M3cxUzNUNnBzb1VlR01vZDRtZFVYd1EtbkMxSjJFRU5rS0NMU3BfNERyaE5IVEM2ckhRX19jVWR0UnY0c004OFVTd21VSUxMRzc2UWVmNWRJX0RRUlNpaEdrblE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-13T16:40:27+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "ＡＩの映画製作への活用に米映画祭が〝宣戦布告〟 「創作物の盗用」と上映を拒否へ（東スポWEB） Yahoo!ニュース",
+      "summary_bullets": [
+        "ＡＩの映画製作への活用に米映画祭が〝宣戦布告〟 「創作物の盗用」と上映を拒否へ（東スポWE"
+      ]
+    },
+    {
+      "id": "c17f069546b2",
+      "title": "米政府、先端AIの「ソフトな国有化」を検討 トップ研究者は安全保障審査で足踏み - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BUXdfdU9NY1ZvV0VGeE1LbjdncHhCYmpYaC1ENi1ONnotVEVIXzN6Wm1weS1XTE1BbzJXelFVYVM0N1Vsd1diQVBNdE5HanZJdVhURTlrV3V1Mk9PVkpELWRrZHk2SnBMU3l1WDNiTFBSN0kw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-13T16:35:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "米政府、先端AIの「ソフトな国有化」を検討 トップ研究者は安全保障審査で足踏み BigGo ファイナンス",
+      "summary_bullets": [
+        "米政府、先端AIの「ソフトな国有化」を検討 トップ研究者は安全保障審査で足踏み BigGo"
+      ]
+    },
+    {
+      "id": "7b4e10ab81e5",
+      "title": "AIが揺るがす暗号体系、セキュリティ機器の刷新ラッシュ…DRAM・NORフラッシュに新需要 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jYWRiZWVvMnc4SEU4YUx0VEgybW41REpUOGpMdWVZN0g4elplZ1FIc0dhZVZFTHdCTkxWMTZnVlNORklNSjdhVUt6Tmc4YmlkY1ptTzlGNTBCZUxJaC1Gb09wZE5Yc3JOUU9PU3VQUFNnRGtY?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-13T16:35:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIが揺るがす暗号体系、セキュリティ機器の刷新ラッシュ…DRAM・NORフラッシュに新需要 BigGo ファイナンス",
+      "summary_bullets": [
+        "AIが揺るがす暗号体系、セキュリティ機器の刷新ラッシュ…DRAM・NORフラッシュに新需要"
+      ]
+    },
+    {
+      "id": "452b34a75593",
+      "title": "元米ホワイトハウスAI担当者がAnthropicの「規制捕獲」を告発、オープンソース生態系に包囲網 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUVjNkdXdXV3pYVzdyX2JDQTdZLTJvczBickM1djFDZ2pyTHVLTktoVkpaRHNsVHlUN1VkTThvVU1aQ3BtX2kxQ1JES0Jha1N4aFpXYUdkaHRkTm4yS0NqTU1NY25VY2oyYk5YMTJ1ODdvN1FG?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-13T16:05:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "元米ホワイトハウスAI担当者がAnthropicの「規制捕獲」を告発、オープンソース生態系に包囲網 BigGo ファイナンス",
+      "summary_bullets": [
+        "元米ホワイトハウスAI担当者がAnthropicの「規制捕獲」を告発、オープンソース生態系"
+      ]
+    },
+    {
+      "id": "401bbd492b93",
+      "title": "AIが賢くなるほど売上が伸びない？ OpenAIの業績不振が示す2027年の難題 - 株式会社エクサウィザーズ",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Wc1VnZXJmVTFvdmM3X2tuakVaNm1oaVRpU2RTcExYN0treFBnUzZhUFRrLXhjSDlnd0RWSDBmazU4M2NiS1QyT2VzWkViaERXdFNpQmZJOG44YUdScnVMX01nU1huUQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-13T15:49:41+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIが賢くなるほど売上が伸びない？ OpenAIの業績不振が示す2027年の難題 株式会社エクサウィザーズ",
+      "summary_bullets": [
+        "AIが賢くなるほど売上が伸びない",
+        "OpenAIの業績不振が示す2027年の難題 株式会社エクサウィザーズ"
+      ]
+    },
+    {
+      "id": "f22d2574eb56",
+      "title": "令和バブルと「好きなことで生きていく」時代の終焉｜Vege",
+      "url": "https://note.com/clever_toucan166/n/nabf0bf954881",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-13T15:29:27+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "実にここ20年近くだ。世界経済は2008年のリーマンショック以降、本格的で長期的な景気後退を経験していない。2020年のコロナショックは空前の金融緩和と財政出動によって数ヶ月でV字回復し、その後はAIバブルにかけてとてつもない流動性が何度も市場に供給された。金利はようやく上がってきたものの、企業業績も雇用も強...",
+      "summary_bullets": [
+        "実にここ20年近くだ",
+        "世界経済は2008年のリーマンショック以降、本格的で長期的な景気後退を経験していない",
+        "2020年のコロナショックは空前の金融緩和と財政出動によって数ヶ月でV字回復し、その後はA"
+      ]
+    },
+    {
+      "id": "2ec17ac04b8a",
+      "title": "東京大学駒場博物館で「AI for All アジアから問い直す社会と芸術」展が開催。アジア・米国のアーティスト12組が人間とAIの関係を探る - 美術手帖",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZZERaeU81bWpjYkFYMk5PTFNhendubFJBOExEZzVCUDNUNXh5WnBZZWJPWGNSYmF3dE14aHVwR1VmYzZ0VWVoZmNGYTZ6b2VQZXBtMXY4UlVfZ0Ruai0wcVpUbTlxUQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-13T14:55:33+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "東京大学駒場博物館で「AI for All アジアから問い直す社会と芸術」展が開催。アジア・米国のアーティスト12組が人間とAIの関係を探る 美術手帖",
+      "summary_bullets": [
+        "東京大学駒場博物館で「AI for All アジアから問い直す社会と芸術」展が開催",
+        "アジア・米国のアーティスト12組が人間とAIの関係を探る 美術手帖"
+      ]
+    },
+    {
+      "id": "b13d2468e718",
+      "title": "韓国SKテレコム、AI推薦技術でNeurIPS・CIKMの論文に相次ぎ採択 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YRWg5MjdkVy1iSWhfMDlZZmJLWjZmUUEycnNvdXh4U2VwMThSS2lJdU96R3hPRElxUjl5U3J2VVpsRUdkcXNxVmJnY3FVQUtteUhDNjhtUlZYeU5PY1F6N010ZHVIOXIwSXgzd0t0ODJHelpG?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-13T14:35:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "韓国SKテレコム、AI推薦技術でNeurIPS・CIKMの論文に相次ぎ採択 BigGo ファイナンス",
+      "summary_bullets": [
+        "韓国SKテレコム、AI推薦技術でNeurIPS・CIKMの論文に相次ぎ採択 BigGo フ"
+      ]
+    },
+    {
+      "id": "306f68adcb3b",
+      "title": "AIが賢くなる速さに、人間のチェックが追いつかなくなり始めた。Claudeの開発会社が、次のAIづくりを遅らせた — Data is CITY - テレポート株式会社",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NMXFVS1A2cnFGWXBLZzVoejBfNDNJUldjOGdHcGkxcXNHWnduNThFM0JRemc2RElvRUFtWi1vV2FxR2ktVHRpa0ZBVUEtZFpTOWprQmFYdUJwR212?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-13T12:34:23+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIが賢くなる速さに、人間のチェックが追いつかなくなり始めた。Claudeの開発会社が、次のAIづくりを遅らせた — Data is CITY テレポート株式会社",
+      "summary_bullets": [
+        "AIが賢くなる速さに、人間のチェックが追いつかなくなり始めた",
+        "Claudeの開発会社が、次のAIづくりを遅らせた — Data is CITY テレポー"
+      ]
+    },
+    {
+      "id": "a8cff2447f9a",
+      "title": "AI使った「サイバー防御」をトランプ氏が指示 弱点の洗い出しなど [AIの時代][トランプ再来] - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhQ2VOaGNUMlJoYlZuNGluUzhvdFZxZEI5bm5iQ3d4c0ZlS3JsZXcta1FvWWxaNVdBQThOejBQenRKRjJaVE9NalRJTFdwcHowNzRYNFJIaVFvTmFiQXdYTTA1YXNrZFE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-13T12:05:42+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AI使った「サイバー防御」をトランプ氏が指示 弱点の洗い出しなど [AIの時代][トランプ再来] 朝日新聞",
+      "summary_bullets": [
+        "AI使った「サイバー防御」をトランプ氏が指示 弱点の洗い出しなど [AIの時代][トランプ"
+      ]
+    },
+    {
+      "id": "c88d40a9aefc",
+      "title": "ペアとAIの境界線を徹底的に、探れ - CoDMON（コドモン）",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DN0xfUGpjOEY4Z01GR1oyZlJIRndndHpJZ2JEcmtzY3B3cDVBNUZmQmp6Z0NkaUp3VzhIbGE0Ql9zU3RkNC1DaFV2Q3VDTlA0dkd4cDVhaS1rWTA?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-13T12:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "ペアとAIの境界線を徹底的に、探れ CoDMON（コドモン）",
+      "summary_bullets": [
+        "ペアとAIの境界線を徹底的に、探れ CoDMON（コドモン）"
+      ]
+    },
+    {
+      "id": "709953b61e2c",
+      "title": "データセンターの存在を感じに行く - 層の狭間で",
+      "url": "https://ymrl-dev.hateblo.jp/entry/2026/12/13/100000",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-13T10:36:45+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "これはウェブサステナビリティAdvent Calendarの13日目の記事です。 adventar.org データセンターを、見に行ってみたいなと思った。 アメリカでは今、データセンターの建設ラッシュらしい。大統領がAI、いやスーパーインテリジェンスの政策に熱心なおかげなのだという。その一方で、データセンターの建設反対運動なども...",
+      "summary_bullets": [
+        "これはウェブサステナビリティAdvent Calendarの13日目の記事です",
+        "adventar.org データセンターを、見に行ってみたいなと思った",
+        "アメリカでは今、データセンターの建設ラッシュらしい"
+      ]
+    },
+    {
+      "id": "74a9fd698aa1",
+      "title": "クレスコ・ジェイキューブ、生成AIを開発プロセスに組み込みSI事業を高度化し、 社内実践で培った知見・技術を、顧客向けAIサービスとして体系化｜特集 IBM i＆AI ベンダー10社の戦略と取り組み① - アイマガジン",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PdWVpRmJQaGVjMWhVejQzWTdCYXI1MGNFUUlzSlhDTU5ieUxtVzg0bEVENndaVHpFXzB1QW5SVDB2aWVMV2QxMjN6MU42TU5ta0pjT2w2SlYzZXFuQUJlR0hwT0s?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-13T10:28:05+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "クレスコ・ジェイキューブ、生成AIを開発プロセスに組み込みSI事業を高度化し、 社内実践で培った知見・技術を、顧客向けAIサービスとして体系化｜特集 IBM i＆AI ベンダー10社の戦略と取り組み① アイマガジン",
+      "summary_bullets": [
+        "クレスコ・ジェイキューブ、生成AIを開発プロセスに組み込みSI事業を高度化し、 社内実践で"
+      ]
+    },
+    {
+      "id": "38796fd8ce70",
+      "title": "SSL/TLSサーバー証明書の一部におけるシリアル番号生成の不備と失効・切り替えのお願い｜セコムトラストシステムズ",
+      "url": "https://www.secomtrust.net/topics/2026/901277bb7b46884c55d60beaa938d94934c55b5a/",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-13T10:12:29+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "SSL/TLSサーバー証明書の一部におけるシリアル番号生成の不備と失効・切り替えのお願い セコムトラストシステムズ株式会社が発行する「セコムパスポート for Web」の一部のSSL/TLSサーバー証明書について、証明書のシリアル番号を生成する処理に不備があることが判明しました。 このため、該当する証明書を2026年12月19...",
+      "summary_bullets": [
+        "SSL/TLSサーバー証明書の一部におけるシリアル番号生成の不備と失効・切り替えのお願い ",
+        "このため、該当する証明書を2026年12月19..."
+      ]
+    },
+    {
+      "id": "db6c3d92c8b0",
+      "title": ".NET 11の新しいBlazor AIコンポーネントとOllamaでチャット画面を作る",
+      "url": "https://zenn.dev/wkznyt/articles/e30295ad331017",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-13T04:37:17+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "昨今、色々なサービスでAIと対話できるような機能が増えてますが、.NET 11のプレリリースとしてMicrosoft.AspNetCore.Components.AIというAI機能をさらに実装しやすくなるBlazorのパッケージが登場したようです！せっかくなので、触ってみようと思います！ Microsoft.AspNetCore.Components.AIは.NET 11のプレリリース時点で試験的なパッケージとのことで、正式版ではAPIや挙動が変わる、またはリリースされない可能性があるそうです。",
+      "summary_bullets": [
+        "昨今、色々なサービスでAIと対話できるような機能が増えてますが、.NET 11のプレリリー",
+        "せっかくなので、触ってみようと思います",
+        "Microsoft.AspNetCore.Components.AIは.NET 11のプレ"
+      ]
+    },
+    {
+      "id": "046180f6b540",
+      "title": "ArchSig: AI駆動開発と形式手法",
+      "url": "https://zenn.dev/iroha1203/articles/6e545459a4aeef",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-13T04:30:40+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "ArchSig アドベントカレンダー 2026 — Day 2 昨日の Day 1 では ArchSig v0.6.0 の全体像とデモを紹介しました。2 日目の今日は、思想と立ち位置の話をします。なぜ AI 駆動開発の時代に、あらためて形式手法と数学的な計算核が必要になるのでしょうか。 建築には構造計算があります。荷重や応力を数学で計算し、建物が倒れないことを確かめます。 では、これまでのソフトウェア開発では、誰が構造計算をしてきたのでしょうか。人間の頭の中です。 読みやすい名前をつけ、層を分け",
+      "summary_bullets": [
+        "ArchSig アドベントカレンダー 2026 — Day 2 昨日の Day 1 では ",
+        "2 日目の今日は、思想と立ち位置の話をします",
+        "なぜ AI 駆動開発の時代に、あらためて形式手法と数学的な計算核が必要になるのでしょうか"
+      ]
+    }
+  ]
+}
