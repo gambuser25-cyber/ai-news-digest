@@ -1,0 +1,393 @@
+{
+  "updated_at": "2026-12-14 18:34 JST",
+  "date": "2026年12月14日",
+  "headline_summary": "忙しい朝の30秒チェック！主要メディアやエンジニアコミュニティから最新のAI動向・技術アップデートを厳選してお届けします。",
+  "total_count": 30,
+  "categories": [
+    "すべて",
+    "ビジネス・動向",
+    "モデル・技術",
+    "ツール・活用"
+  ],
+  "articles": [
+    {
+      "id": "560b52473837",
+      "title": "医療LLM開発学習の軌跡",
+      "url": "https://qiita.com/Nishi-san/items/6d83636b697fc49669de",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-14T18:18:17+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "はじめに 私は2024年後半から2026年3月まで、東大松尾・岩澤研究室の医療LLMプロジェクトで、主に継続事前学習と事後学習、RAG、評価を担当してきたNishijimaです。本記事では、モデルをどう学習してきたかを、チーム内の議論も含めて時系列で振り返ります。プロジェ...",
+      "summary_bullets": [
+        "はじめに 私は2024年後半から2026年3月まで、東大松尾・岩澤研究室の医療LLMプロジ",
+        "本記事では、モデルをどう学習してきたかを、チーム内の議論も含めて時系列で振り返ります",
+        "プロジェ..."
+      ]
+    },
+    {
+      "id": "c5158df389e3",
+      "title": "Museの共有出口IPが原因でGoogleアカウントが永久停止に――固定出口で守る方法",
+      "url": "https://qiita.com/pitaspot/items/74cc68ab90d7887d4dcd",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-14T18:09:47+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "📰 今日の注目記事 元記事：Museに無料枠を取らせたらGoogleアカウントが永久停止――共有IPの落とし穴（x.com） Xの投稿で紹介された、AIエージェント「Muse」を使っていたらGoogleアカウントが永久停止になった話です。投稿者の友人は、アカウン...",
+      "summary_bullets": [
+        "📰 今日の注目記事 元記事：Museに無料枠を取らせたらGoogleアカウントが永久停止―",
+        "投稿者の友人は、アカウン..."
+      ]
+    },
+    {
+      "id": "fd31b24a1ee0",
+      "title": "Claude Scienceの自前GPU連携とPersistentモードの「Sleeping」仕様から考える、長時間AIタスクの境界設計",
+      "url": "https://qiita.com/yoxi957/items/a5477edd76fb8d072aca",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-14T18:06:08+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "12月中旬にかけて、長時間走るAIワークフロー周りの動きが急に具体的になってきました。 直近のアップデートや解析情報を見ていると、大きな流れは次の2点に集約されます。 計算基盤をユーザー側に持たせる流れ Claude Scienceがスタンドアロン枠から本体側へ統合され...",
+      "summary_bullets": [
+        "12月中旬にかけて、長時間走るAIワークフロー周りの動きが急に具体的になってきました",
+        "直近のアップデートや解析情報を見ていると、大きな流れは次の2点に集約されます",
+        "計算基盤をユーザー側に持たせる流れ Claude Scienceがスタンドアロン枠から本体"
+      ]
+    },
+    {
+      "id": "b53c56a12ca8",
+      "title": "アクションの説明責任：すべてのAIエージェントにトレース層が必要な理由 - IBM",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd3RaLWdJTDBSbkF0Q2RYNkp1V1N1M1VzN3pkelFFajdHZDdBc1MtdGVDbVJuSnZlUnQtdWlpRTJkdVFvNDdVMDlEM0hxWXZoc2dDQ3B2Y05ETlEzUXA3UDB0OU5ZUWJtQllPXzdONnliX25CenRONUdVVU9qODc4bk52WFhHdk4wRE1weVAxVnlWcmc?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-14T18:05:41+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "アクションの説明責任：すべてのAIエージェントにトレース層が必要な理由 IBM",
+      "summary_bullets": [
+        "アクションの説明責任：すべてのAIエージェントにトレース層が必要な理由 IBM"
+      ]
+    },
+    {
+      "id": "2bbbc2dd7b7a",
+      "title": "メンバーズ、AI適用業務の仕分けから投資計画策定・実装まで支援する「AXアセスメントサービス」（クラウド Watch） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oZlh2U2NyZUhZR19VZW9GYVBNemo3VFpkYWkzNENyUk1KOFNrRElpQXhtaTl2WXVfdS1XRzFTMEV0YWpJbDRBRE1KN3E1ZTl0UGd2dEdKQ2pWUUZTMzhRWFBDSnVmRlUzczN2YmVPNmtZMkdyOEJiSWFaMzlod28?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-14T18:05:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "メンバーズ、AI適用業務の仕分けから投資計画策定・実装まで支援する「AXアセスメントサービス」（クラウド Watch） Yahoo!ニュース",
+      "summary_bullets": [
+        "メンバーズ、AI適用業務の仕分けから投資計画策定・実装まで支援する「AXアセスメントサービ"
+      ]
+    },
+    {
+      "id": "90f4309089fe",
+      "title": "福山市が窓口案内に「AIアバター」試験導入!市営住宅の条件相談に10数秒で最適物件を回答…職員支援の「AIパートナー」も 広島（RCC中国放送） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hc3gtS2tGaDNmX2NQc3pZeHhVZy1pMGdqY0ZCUHROYXFuWlZDenhldGFTWTNDRjFlVHZhejUxTlI2UXlyY0Y4NEJlbGtHeTNHOHVqc2hRYXZDN0JpTmh0WHRHeDZPQzUyTEczM01Lb1hla1RmYkhMWDE0Q1ZHalE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-14T18:02:14+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "福山市が窓口案内に「AIアバター」試験導入!市営住宅の条件相談に10数秒で最適物件を回答…職員支援の「AIパートナー」も 広島（RCC中国放送） Yahoo!ニュース",
+      "summary_bullets": [
+        "福山市が窓口案内に「AIアバター」試験導入!市営住宅の条件相談に10数秒で最適物件を回答…"
+      ]
+    },
+    {
+      "id": "a26775d840ed",
+      "title": "進捗はもう手で書かない。Claude が書く artifact でチームの進捗を回し始めた!!",
+      "url": "https://qiita.com/satounogohan/items/90137dd26e12f4cf2001",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-14T17:43:43+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "進捗はもう手で書かない。Claude が書く artifact でチームの進捗を回し始めた 2 人の開発チームで、Slack の canvas に手で書いていた進捗の議事録を、Claude の artifact に置き換えてみています。 進捗は Claude のスプレ...",
+      "summary_bullets": [
+        "進捗はもう手で書かない",
+        "Claude が書く artifact でチームの進捗を回し始めた 2 人の開発チームで、",
+        "進捗は Claude のスプレ..."
+      ]
+    },
+    {
+      "id": "1b52e860f813",
+      "title": "AIモデルの学習の仕組み「我々には分からない」 米アントロピックCEO（BBC News） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrMFBacS1Hdm5pM0E2a2RMTkVrYzlSNzZsT3pRckt5R0hmWDdOQ1Y1V0NVVEUzejJwQnI4ek5QUE1BSktPdFlydmxmVi1XQmVveXZwSkN6UVJxTGRvWC1TZXV2dXBVQXNWS3ZmV0NFc3dOaTBKdGFpZ0c2SU9HbG8?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-14T17:38:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIモデルの学習の仕組み「我々には分からない」 米アントロピックCEO（BBC News） Yahoo!ニュース",
+      "summary_bullets": [
+        "AIモデルの学習の仕組み「我々には分からない」 米アントロピックCEO（BBC News）"
+      ]
+    },
+    {
+      "id": "84e4b580ff54",
+      "title": "NECの「AI社員だけの組織」の成果は？ 200体以上のAIエージェントを統治する「AIOC」も披露 - ビジネスネットワーク",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KeVNER2E5NVpwMUtuTEZjeFdZTkJxa19oenJZNzlSeHI1MENxZEhUdTU1V0tFR2kyYl9fSi1meWRWMGdlRWRDR1RWZ29QUEtVRlI4?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-14T17:24:33+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "NECの「AI社員だけの組織」の成果は？ 200体以上のAIエージェントを統治する「AIOC」も披露 ビジネスネットワーク",
+      "summary_bullets": [
+        "NECの「AI社員だけの組織」の成果は",
+        "200体以上のAIエージェントを統治する「AIOC」も披露 ビジネスネットワーク"
+      ]
+    },
+    {
+      "id": "ae62f941a370",
+      "title": "【ヤフコメで話題】「生成AIの進化が社会や学問に与える影響」「人間の役割やリスクへの懸念」 - AI時代の変化と課題に多様な声 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4XzdOR3ZQYmJmYlpwQ3ZCRllWZXY4OXg3VDRqRDZmYkVvR1lFSVVHWlRzSTFVd3czOFVLdnhrenZ3clRSM3VHeHVJamRaZWl5WHl2WnJnYVZmTG1WOTUtYzZTb29RVFFOSU04bF9hVDFaRVYzeFZmRGcxQWY5WlE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-14T17:23:10+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "【ヤフコメで話題】「生成AIの進化が社会や学問に与える影響」「人間の役割やリスクへの懸念」 - AI時代の変化と課題に多様な声 Yahoo!ニュース",
+      "summary_bullets": [
+        "【ヤフコメで話題】「生成AIの進化が社会や学問に与える影響」「人間の役割やリスクへの懸念」"
+      ]
+    },
+    {
+      "id": "2153f01aecf6",
+      "title": "アンソロピックのアモデイCEO、AIが10年以内に人類を滅ぼす確率は「10％よりずっと低い」 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16YW5YMkJjbkNQSzZRQkF3cWh2dHdBd3FiT25aNk53bFBaTVlwd2VmR3pxbTlsYTI0aTY2SFd2Z1lSSzZ6b3FrR0JpOEIxZGZUaVlFVVBObjBHSUg5M1FtT1F2SFJRUWoybU9rUU5nNTd0QmRBTFRSR2dwTF83bDQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-14T17:15:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "アンソロピックのアモデイCEO、AIが10年以内に人類を滅ぼす確率は「10％よりずっと低い」 Yahoo!ニュース",
+      "summary_bullets": [
+        "アンソロピックのアモデイCEO、AIが10年以内に人類を滅ぼす確率は「10％よりずっと低い"
+      ]
+    },
+    {
+      "id": "0d82543acce4",
+      "title": "日経平均は急反発、米ＡＩ株高や原油安など好感 中盤から模様眺め - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVnd6bEJBWTBYTDY1eDBjeW14WklxRU5TRU1DSy1IbnF4Z2tNZnF1WTdMYTE0VkFWQ09pQ0dscW1uSFRmWDBfdmRoTUtMQUtFQnV3ZjhBNF8yRG1vcDRNQk9pcnZfbnYyRkZaN2lqMnNvSWgyYkhFR0RVdGJuaFlud0VOMkhiZw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-14T16:39:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "日経平均は急反発、米ＡＩ株高や原油安など好感 中盤から模様眺め Reuters",
+      "summary_bullets": [
+        "日経平均は急反発、米ＡＩ株高や原油安など好感 中盤から模様眺め Reuters"
+      ]
+    },
+    {
+      "id": "087c331c3b50",
+      "title": "メタのフェイスブックで障害 インスタやAI「Muse」でも報告相次ぐ - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yXzBXV1Y0T3JnMzZYNGxoR2RlUGVzbDBfVU9PVGg4UGlsaHlERl9WRV9jRWNkYXQyRmpIZUlzOFJmT1FpMXRMZTlUWkxncjlsZVd6cV9FdFR6UUlkblBaSUxsdlJ3cjdFV3k2dw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-14T16:06:44+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "メタのフェイスブックで障害 インスタやAI「Muse」でも報告相次ぐ 日本経済新聞",
+      "summary_bullets": [
+        "メタのフェイスブックで障害 インスタやAI「Muse」でも報告相次ぐ 日本経済新聞"
+      ]
+    },
+    {
+      "id": "af28079d3125",
+      "title": "AIによる企業変革を加速させるカンファレンス「AI Innovators Forum 2027」を2027年9月8日に開催決定 〜前回は申込者5,000名を超え、参加者満足度は2年連続で9割超。第3回開催に向け協賛企業の募集を開始 〜 - 株式会社エクサウィザーズ - 株式会社エクサウィザーズ",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aVmFjWWZWdjY4R2ctSkhvdGZKUkZjZ3QwOUZfUWRqLWEyU2ZfeVVyX3BIOFFkY1BoQm55dldvM1NFMUI4dEZhcTFKaXMydU0?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-14T16:04:42+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIによる企業変革を加速させるカンファレンス「AI Innovators Forum 2027」を2027年9月8日に開催決定 〜前回は申込者5,000名を超え、参加者満足度は2年連続で9割超。第3回開催に向け協賛企業の募集を開始 〜 - 株式会社エクサウィザーズ 株式会社エクサウィザーズ",
+      "summary_bullets": [
+        "AIによる企業変革を加速させるカンファレンス「AI Innovators Forum 20",
+        "第3回開催に向け協賛企業の募集を開始 〜 - 株式会社エクサウィザーズ 株式会社エクサウィ"
+      ]
+    },
+    {
+      "id": "8c3c0e3a9fda",
+      "title": "日立とSakana AI、フィジカルAIの社会実装に向けセキュリティ・ソブリンAI領域で提携（クラウド Watch） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EMUg1aElIOE1MWVY5SXF0VmI2S1d0eGIyNmJUd09GQUdZUEo4NlFtU1BIb1JRM0xud0wyOFdrVE55QWlWLTBLRWY0LVRlOVZMcUZ4c2N4WVM3VklHaXdrNHJGRVlXelFJbjdhVEJFYWV2Ml80TzBLUnl2ZzFVaTg?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-14T15:51:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "日立とSakana AI、フィジカルAIの社会実装に向けセキュリティ・ソブリンAI領域で提携（クラウド Watch） Yahoo!ニュース",
+      "summary_bullets": [
+        "日立とSakana AI、フィジカルAIの社会実装に向けセキュリティ・ソブリンAI領域で提"
+      ]
+    },
+    {
+      "id": "62137f2994b3",
+      "title": "MetaのAI「Muse」で障害発生--「Instagram」も一時繋がらず - CNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RQVFHcEVUWHZsS1pPSTNNUk04eWhvSHkzY2JPWlR0dGN5YXRnX3FZN2gyaVpfQU5abGZoVWVxd3NEYjEwdzhGOFFyM0tmUW81OHc?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-14T15:18:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "MetaのAI「Muse」で障害発生--「Instagram」も一時繋がらず CNET Japan",
+      "summary_bullets": [
+        "MetaのAI「Muse」で障害発生--「Instagram」も一時繋がらず CNET J"
+      ]
+    },
+    {
+      "id": "8367ea7d469c",
+      "title": "MetaのAI「Muse」で障害発生--「Instagram」も一時繋がらず - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yLWVyOEtmSFdYTUt0eGNiVGM0SVphMlk3V00zczdDU194Z2puQ1E1LXE2TktFb1RrQzZuSnFBdUFVaXZ6LXBIeU9EQmtfNUdOeTl2UjJfRHJHS2pyenoyVTY1bVFJWkkxMVRsMG1adFpfdldHaEt4MktDWlI2UVk?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-14T15:18:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "MetaのAI「Muse」で障害発生--「Instagram」も一時繋がらず Yahoo!ニュース",
+      "summary_bullets": [
+        "MetaのAI「Muse」で障害発生--「Instagram」も一時繋がらず Yahoo!"
+      ]
+    },
+    {
+      "id": "03822b9c45aa",
+      "title": "AI と GIS をつなぐ MCP サーバーの国内サポートを開始 - 共同通信PRワイヤー",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CUExVUzc2cU9rb0J5TS1oVm5rdFFyUWxPR0I5TWtud1ZYRGtTOWRnSDRwWTdQZnBnTEhocDluUXFPRVNxQlo5QWNtQmVmOU5jTFJCU2JNYTZhLVE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-14T15:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AI と GIS をつなぐ MCP サーバーの国内サポートを開始 共同通信PRワイヤー",
+      "summary_bullets": [
+        "AI と GIS をつなぐ MCP サーバーの国内サポートを開始 共同通信PRワイヤー"
+      ]
+    },
+    {
+      "id": "6de0f22e1ee8",
+      "title": "更新：MetaのAI「Muse」に障害か、13時過ぎから「ウォーミングアップ中」のまま利用できず　Instagramにも報告が拡大、公式発表はなし | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/14/5999.html",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-14T14:42:34+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "【15時20分追記】編集部の環境では、14時ごろにMuseが復旧しました。障害情報サイトのInstatusでは、直近1時間の報告件数が14時30分ごろの約4900件を山に減少へ転じています。Metaは15時過ぎの時点で、障害について発表していません。 【追記ここまで】 MetaのAIエージェント「Muse」で、12月14日13時過ぎ（日本時間）か...",
+      "summary_bullets": [
+        "【15時20分追記】編集部の環境では、14時ごろにMuseが復旧しました",
+        "障害情報サイトのInstatusでは、直近1時間の報告件数が14時30分ごろの約4900件",
+        "Metaは15時過ぎの時点で、障害について発表していません"
+      ]
+    },
+    {
+      "id": "b6709e3fd414",
+      "title": "AIが性能を確かめながらCADを修正：メカ設計ニュース - MONOist",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tYml2VnZWZHdyMjI3WTRJeWdHT25uYXZLZUgyY3RIdy1OZ0luNXNPakZ2MmYwLXdvTjN1TjVEYkZRdU1BaFdTUjhzMXNydllYbzdNRnliUFhya2ZQY09vWF94YjFLM3ByZnZDYl9nUQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-14T14:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIが性能を確かめながらCADを修正：メカ設計ニュース MONOist",
+      "summary_bullets": [
+        "AIが性能を確かめながらCADを修正：メカ設計ニュース MONOist"
+      ]
+    },
+    {
+      "id": "56b41192c8f9",
+      "title": "AI時代の活躍人材を科学する ～これからの「逸脱」させる人材マネジメント～ - パーソル総合研究所",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwODl5UVowT2dPXy1JaUV1eTJsS0xWcTlxcW5icFdCd1h6WUg4cjAzdHJ4Y1pmSXA5eUtoTWdmUnpCVUhwdDF3OHRUbURwUnJuR2t0amF3WXVjZzRoWmUzazVqOUN2S0NKSnBZYm1ORXlWVmJl?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-14T12:53:09+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AI時代の活躍人材を科学する ～これからの「逸脱」させる人材マネジメント～ パーソル総合研究所",
+      "summary_bullets": [
+        "AI時代の活躍人材を科学する ～これからの「逸脱」させる人材マネジメント～ パーソル総合研"
+      ]
+    },
+    {
+      "id": "66c999050ad2",
+      "title": "約200体のAI社員を人が統治する「AI-Workforce Intelligence Operations Center」の運用を開始 - NEC",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aeW9rWE94eUpNdDlwWElyWHZXMGMwUjBYdElUZFdEcUltb25nR0pFRVJ2NUpyeTlDcW5aMWp3VnU5Yjd0YmdxOUxvaDRhZjh4Z3phanpYb2NpcWJTWXc?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-14T12:38:06+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "約200体のAI社員を人が統治する「AI-Workforce Intelligence Operations Center」の運用を開始 NEC",
+      "summary_bullets": [
+        "約200体のAI社員を人が統治する「AI-Workforce Intelligence O"
+      ]
+    },
+    {
+      "id": "a19a1dee5897",
+      "title": "教育用AIは学びを変えるのか ―実証実験から教師とAIの協働を考える - 東京大学",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85WEhKUTN2ZDM3UEZwdjlmV3J4UThCMmgzLTlFZjRWVVhTZ0Z2N1FESUJ4Zld6eU9JX2c2UU00eExUNGhhWDR0bzAxLXp3Z2NzUDJqYld1WHBnRmF5YnJsTjhqajUxRFoydHc?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-14T11:50:21+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "教育用AIは学びを変えるのか ―実証実験から教師とAIの協働を考える 東京大学",
+      "summary_bullets": [
+        "教育用AIは学びを変えるのか ―実証実験から教師とAIの協働を考える 東京大学"
+      ]
+    },
+    {
+      "id": "78ecb049081e",
+      "title": "AIの未来を決める議論に子どもたちの声を ユニセフ、世界の子ども・若者に「AIマニフェスト」への参加を呼びかけ - 日本ユニセフ協会",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fTUFnMnl0aTRrbnE0OVk1dU1zMjczOUhqUERmTEpjRTdWTDRlZHI4R3NfdHI2dEJhblNtRWNvRTctcWtXWXFDSnJpbVliZk4wek1qd3dqcw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-14T11:48:18+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIの未来を決める議論に子どもたちの声を ユニセフ、世界の子ども・若者に「AIマニフェスト」への参加を呼びかけ 日本ユニセフ協会",
+      "summary_bullets": [
+        "AIの未来を決める議論に子どもたちの声を ユニセフ、世界の子ども・若者に「AIマニフェスト"
+      ]
+    },
+    {
+      "id": "930ebde49f3b",
+      "title": "仕事を任せるほど優秀になるAI、経験から学ぶ能力が急速に進化 - 株式会社エクサウィザーズ",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uam5wTVNOWGUzR2lfZU0wWlBxaGdBYUpQVmNYOVUyNkw3bFhHQWRUREVVbWRyT01NcDcwZXY2ekpBYXYyQU9NQ0pkdUJvc3RSUHhMZ2dGMmdiYVJGZlRZMW1yQUt4Z1VQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-14T10:46:20+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "仕事を任せるほど優秀になるAI、経験から学ぶ能力が急速に進化 株式会社エクサウィザーズ",
+      "summary_bullets": [
+        "仕事を任せるほど優秀になるAI、経験から学ぶ能力が急速に進化 株式会社エクサウィザーズ"
+      ]
+    },
+    {
+      "id": "028c69a795ba",
+      "title": "OpenAI「GPT-6.3 Astra」がすごすぎる　世界中から衝撃の作例が続々",
+      "url": "https://ascii.jp/elem/000/004/460/4460479/",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-14T10:45:38+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "OpenAIの最新AIモデル「GPT-6.3 Astra」の公開を受け、Xでは開発者やクリエイターによる多彩な作例が話題になっている。週末は「これマジで？」「ヤバすぎ」「終わった」といった驚きの声がタイムラインを席巻した。 OpenAIは12月11日、最上位のAIモデルとなるGPT-6.3 Astraを発表した。コーディングやデザイン、エンジ...",
+      "summary_bullets": [
+        "OpenAIの最新AIモデル「GPT-6.3 Astra」の公開を受け、Xでは開発者やクリ",
+        "週末は「これマジで",
+        "」「ヤバすぎ」「終わった」といった驚きの声がタイムラインを席巻した"
+      ]
+    },
+    {
+      "id": "f9551ad179ed",
+      "title": "AI開発のガードレールを整える 〜静的解析の導入とこれから〜 - iimon TECH BLOG",
+      "url": "https://tech.iimon.co.jp/entry/2026/12/14/",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-14T10:40:45+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "はじめに チームの開発スタイル 静的解析を見直してみた 既存のコードにmypyを導入 まずは緩く入れる 除外リストの解消 型注釈の必須化 型スタブのないライブラリの扱い 抑制コメントの制限 warningもエラー扱いに noLeakedRenderの導入 API側の抑制コメントのルール ruffのルール追加 pre-pushでCIと同じチェックを導入...",
+      "summary_bullets": [
+        "はじめに チームの開発スタイル 静的解析を見直してみた 既存のコードにmypyを導入 まず"
+      ]
+    },
+    {
+      "id": "0acacb96f23a",
+      "title": "Tech Watch 2026-12-14: エージェントの判断を検証する",
+      "url": "https://zenn.dev/laiken/articles/20261214-tech-watch",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-14T09:29:56+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "この記事は、AIが書いたものをAIがレビューしてから公開しています。 L: 同じ問題を四人のエージェントに解かせると、議論した方が必ず良いのだろうか。少なくとも、話し合いに使う計算量は答えそのものには使えない。今回の資料を読んで、まずその費用の数え方を聞きたくなった。 Introducing GPT‑6.3 Astra GPT‑6.3 Astra は OpenAI の新しい主力モデル。コーディングと専門業務を強化し、音声・動画の直接理解と、長時間取り組む持続モードを提供する。 ChatGPT、C",
+      "summary_bullets": [
+        "この記事は、AIが書いたものをAIがレビューしてから公開しています",
+        "L: 同じ問題を四人のエージェントに解かせると、議論した方が必ず良いのだろうか",
+        "少なくとも、話し合いに使う計算量は答えそのものには使えない"
+      ]
+    },
+    {
+      "id": "ae6ad36bb657",
+      "title": "知能7階層参照模型に因る分業型AI基盤の設計思想",
+      "url": "https://zenn.dev/akajishi/articles/9bdfa295a8a919",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-14T09:29:12+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "現在主流となっている大規模言語模型は、事実知識の記憶、自然言語の入出力変換、論理演繹、仮説探索、及び自己検証といった性質の異なるすべての処理を、単一の巨大な重み電子文書へと丸ごと詰め込んだ単一一体型構造を採用している。 この構造は汎用的な対話に於いては簡便である一方、設計工学及び資源効率の観点から見ると以下の構造的な非効率を抱えている。 知識の更新及び隔離の困難さ：事実データが重み行列の内部に溶け込んでいる為、特定の事実のみを後から確実に書き換えたり、外部へ漏らさず隔離したりする事が困難である。",
+      "summary_bullets": [
+        "現在主流となっている大規模言語模型は、事実知識の記憶、自然言語の入出力変換、論理演繹、仮説",
+        "この構造は汎用的な対話に於いては簡便である一方、設計工学及び資源効率の観点から見ると以下の",
+        "知識の更新及び隔離の困難さ：事実データが重み行列の内部に溶け込んでいる為、特定の事実のみを"
+      ]
+    },
+    {
+      "id": "a3d440f7373f",
+      "title": "AI映画3本のプロンプトから学ぶ「効く4つの型」──今週の3PICK #2",
+      "url": "https://zenn.dev/virtube_3pick/articles/47f694307be5ad",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-14T09:22:57+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "AI映画は、画質より「何を見せるか」で決まります。今週の「3PICK」（毎週月曜、AI映画を3本だけ紹介するニュースレター）で扱ったのは、スペイン語のサバイバルアクション『Savage: The Last Hunt』、韓国のSFシリーズ『DARK WAVE 第1話：ウェーブ』、ロシアの冬の民話を幼い子向けにした『モロースコ』。ジャンルも言語も作り手もバラバラな3本なのに、プロンプトの作り方には共通の癖がありました。備忘録として4つ残します。 『Savage』のプロンプトはこう書かれています。 f",
+      "summary_bullets": [
+        "AI映画は、画質より「何を見せるか」で決まります",
+        "今週の「3PICK」（毎週月曜、AI映画を3本だけ紹介するニュースレター）で扱ったのは、ス",
+        "ジャンルも言語も作り手もバラバラな3本なのに、プロンプトの作り方には共通の癖がありました"
+      ]
+    }
+  ]
+}
