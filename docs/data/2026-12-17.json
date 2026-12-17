@@ -1,0 +1,398 @@
+{
+  "updated_at": "2026-12-17 10:50 JST",
+  "date": "2026年12月17日",
+  "headline_summary": "忙しい朝の30秒チェック！主要メディアやエンジニアコミュニティから最新のAI動向・技術アップデートを厳選してお届けします。",
+  "total_count": 30,
+  "categories": [
+    "すべて",
+    "ビジネス・動向",
+    "モデル・技術",
+    "ツール・活用"
+  ],
+  "articles": [
+    {
+      "id": "d29a7f188eed",
+      "title": "AIのおかげで英語ができる人になりました（※オンライン限定）",
+      "url": "https://qiita.com/megupine/items/411b2cbbe0bc475dfb20",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-17T10:41:22+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "はじめに この記事はシスコの同志による Cisco Systems Japan Advent Calendar 2026 の記事として投稿しています。 今年もぜひCiscoのカレンダーを覗いてみてください 過去のカレンダーはこちら 2017年 2018年 2019年 20...",
+      "summary_bullets": [
+        "はじめに この記事はシスコの同志による Cisco Systems Japan Adven",
+        "今年もぜひCiscoのカレンダーを覗いてみてください 過去のカレンダーはこちら 2017年"
+      ]
+    },
+    {
+      "id": "3409aeec7bbb",
+      "title": "Wikipediaの自前サーバー約2,500台とハードウェア費3倍：部品不足とボット負荷を分けて整理",
+      "url": "https://qiita.com/quotidia/items/61becf693a24312ab114",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-17T10:31:07+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "本記事は筆者が運営する AI Quotidia の海外ニュース解説記事です。 Wikipediaを支えるハードウェアの費用が2025年12月から3倍になった理由として、運営するWikimedia Foundationが挙げたのは、AIデータセンターの台頭による部品の世界...",
+      "summary_bullets": [
+        "本記事は筆者が運営する AI Quotidia の海外ニュース解説記事です",
+        "Wikipediaを支えるハードウェアの費用が2025年12月から3倍になった理由として、"
+      ]
+    },
+    {
+      "id": "becbafaa1cd8",
+      "title": "AI時代のエンジニアが真に鍛えるべきは「具体と抽象」の往復だった",
+      "url": "https://qiita.com/hrel11/items/f631ef3450210a81068d",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-17T10:26:52+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "はじめに こんな経験はないでしょうか。 要件通りに作ったはずなのに「イメージと違う」と言われた 「何か提案してほしい」と言われても何を出せばよいかわからない 丁寧に書いた報告書を見せて「結局どういうこと？」と返ってきた これらは別々の問題に見えますが根幹は共通です。 ...",
+      "summary_bullets": [
+        "はじめに こんな経験はないでしょうか",
+        "要件通りに作ったはずなのに「イメージと違う」と言われた 「何か提案してほしい」と言われても",
+        "」と返ってきた これらは別々の問題に見えますが根幹は共通です"
+      ]
+    },
+    {
+      "id": "1b2eadd29498",
+      "title": "トランプ氏、AIの安全対策「習氏がやるなら自分も」 ロイター報道 - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yeEQtODN0WWJFT0tTNFRJLXRCV3pGQ1VTdGM0MlE2dUdfUUpxVXZDRFJid1FhcmNiUnByZ0J2M0xoYjJ4T2MyOUEzQTlNZTEyQzZPbVd5Mjl4OUx0Zm5mZTc0Y3l5Y1E?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-17T10:25:04+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "トランプ氏、AIの安全対策「習氏がやるなら自分も」 ロイター報道 朝日新聞",
+      "summary_bullets": [
+        "トランプ氏、AIの安全対策「習氏がやるなら自分も」 ロイター報道 朝日新聞"
+      ]
+    },
+    {
+      "id": "dfa6ccdd95bd",
+      "title": "出品説明をAIに下書きさせる「マニオク AI出品アシスト」を公式発表で整理 #AI",
+      "url": "https://qiita.com/bbolwk/items/dc7e85fe63dbbabb6eed",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-17T10:14:16+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "オンラインオークション「MANIAUC（マニオク）」から、出品説明を生成AIに下書きさせる機能が発表された。公式情報をもとに、分かることと分からないことを整理してみる（筆者自身は未使用）。 1. 何ができるか 品物の名前と分かることを入れると、生成AIが出品の下書きを作...",
+      "summary_bullets": [
+        "オンラインオークション「MANIAUC（マニオク）」から、出品説明を生成AIに下書きさせる",
+        "公式情報をもとに、分かることと分からないことを整理してみる（筆者自身は未使用）",
+        "1. 何ができるか 品物の名前と分かることを入れると、生成AIが出品の下書きを作..."
+      ]
+    },
+    {
+      "id": "eb93f8c7faa2",
+      "title": "COMMENTARY: コラム：ＡＩ進化が導入遅らせる皮肉、膨らむ企業のセキュリティー対策費用 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9naE5PTTlXbGZkQnA4UXZpYlppdW4wcFQ5VWlzVHh6c01rSXVjV0lrQmg3dmVyRUNDb040RlROWTU0Ri01bXBTZ0tNZmkxdlRPTWdvcV9ybG5zUG9OUFJVSDBFTDAxMzFJLXJGZzBNZ3lwWVNHdTlOTkhzNlYtZw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-17T10:12:31+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "COMMENTARY: コラム：ＡＩ進化が導入遅らせる皮肉、膨らむ企業のセキュリティー対策費用 Reuters",
+      "summary_bullets": [
+        "COMMENTARY: コラム：ＡＩ進化が導入遅らせる皮肉、膨らむ企業のセキュリティー対策"
+      ]
+    },
+    {
+      "id": "e904969a613e",
+      "title": "「Legal AI Award by LegalOn Technologies」においてWinner(リスクマネジメントAX賞)に選出 - NTTドコモビジネス",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9reDdTVEt0dUlqU0FrTC1mb1NmeUp3N2wweU1CVWFmNHgtWVRnUmFaR1pvQjlWOEszYUk2TWVaNzBnaVZMYXA3YXR0S0RCNHZUd0ktRVRtVEhIdktsOGMtMnk0LUwxRGZRRVo4?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-17T10:01:40+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "「Legal AI Award by LegalOn Technologies」においてWinner(リスクマネジメントAX賞)に選出 NTTドコモビジネス",
+      "summary_bullets": [
+        "「Legal AI Award by LegalOn Technologies」においてW"
+      ]
+    },
+    {
+      "id": "b9137c632d69",
+      "title": "2026年就職・転職とAIの利用実態調査 - MMD研究所",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zdDhCNzNSMU4tX2U0ZlJhcFNMZEgtR3RldkNSMHAtalA0SmFTRzVyVmhBQU5TN3VXNmhLTjlhOHBHc2dlLThxOGJWcEZzc2l4a1dPMEl1c1VHMXZsVFE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-17T10:01:20+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "2026年就職・転職とAIの利用実態調査 MMD研究所",
+      "summary_bullets": [
+        "2026年就職・転職とAIの利用実態調査 MMD研究所"
+      ]
+    },
+    {
+      "id": "9a1943a1991d",
+      "title": "安全立証されるまでAI開発中止求め米4州が提訴 「オープンAI」「アンソロピック」など（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzakllN3ZNM2hzRUFmaFh1SEVNQ1o4MzNYa0JDaEM3SFZmQ1hodzg2MGtTR1RLenFPa2JMQ0VHb2RRVW05UllpWVp4ZW94NHVSOHg0V05zY0REMVJ5SmVyWUtVYkFURG9ZQUQzX2F4Y0kzbmhmWF9acEswS0VHUDQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-17T09:25:05+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "安全立証されるまでAI開発中止求め米4州が提訴 「オープンAI」「アンソロピック」など（TBS NEWS DIG Powered by JNN） Yahoo!ニュース",
+      "summary_bullets": [
+        "安全立証されるまでAI開発中止求め米4州が提訴 「オープンAI」「アンソロピック」など（T"
+      ]
+    },
+    {
+      "id": "42dfda2410e9",
+      "title": "日経平均は反発で寄り付く、米ＡＩ・半導体株の上昇を好感 ハイテク優位に - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTGJ1eU5kSFlXb2llN1ZzeDgyb0gzbXprMURaR2E0STRnUHB4NHNZakkweXhscTdxNVRuNWJYckY1bEpOemR2Z0ZsYmxjcEJNSEJJVHNwQlpXYXgwVW1fdXJXR1NqVEFBZU5LbXRyYWh4MjZhQVRtbk9NTUlTWTBPVWl4Uy1tUQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-17T09:19:59+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "日経平均は反発で寄り付く、米ＡＩ・半導体株の上昇を好感 ハイテク優位に Reuters",
+      "summary_bullets": [
+        "日経平均は反発で寄り付く、米ＡＩ・半導体株の上昇を好感 ハイテク優位に Reuters"
+      ]
+    },
+    {
+      "id": "f880bfea81fb",
+      "title": "4割近い大学が試験やレポートで学生のAI活用を認める―文科省調査 - Between情報サイト",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11MWN2X3paSjd2OTZtUTRmUjlHZVNhenpwdjdPRUM5WTBPMEI1VlI5Ri1FWXRmNTIwTXhFRU5FQlAtZm5nQUZNR0xFTFQ1OWtzZjhuRXgtRDVVaVFIQjdaRWxkeWZ6WmJGYjVvQmlrZ0M?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-17T09:09:35+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "4割近い大学が試験やレポートで学生のAI活用を認める―文科省調査 Between情報サイト",
+      "summary_bullets": [
+        "4割近い大学が試験やレポートで学生のAI活用を認める―文科省調査 Between情報サイト"
+      ]
+    },
+    {
+      "id": "af5349078d77",
+      "title": "AIを活用すると大規模システムの受託開発は安くできるのか？～AIでプログラムを速く書けても、開発全体の工数は同じようには減らない - 大和総研",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85YkEtcXhmak9MVFpoaEFhZ3Nya2hjdjVDazk2ZzdmY29jcm1JUnMwMkFqRlFYVVhJQlhGLVVqeTJQUE42Y3k0VkNUbEM1VGRVOTlVUnZ3b0QxM3ZnZ2tHeHc0N0g1T1k?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-17T09:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIを活用すると大規模システムの受託開発は安くできるのか？～AIでプログラムを速く書けても、開発全体の工数は同じようには減らない 大和総研",
+      "summary_bullets": [
+        "AIを活用すると大規模システムの受託開発は安くできるのか",
+        "～AIでプログラムを速く書けても、開発全体の工数は同じようには減らない 大和総研"
+      ]
+    },
+    {
+      "id": "10c8d282f1ce",
+      "title": "AIは税理士事務所の仕事を奪うのか？ 業務システムを自作した税理士の答え - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UdDZONThkRVVnMVZUdk5lTUV3a0V4V1E1emdzbFpLMlp2bENwclNmNXNIOEIzNUY4eVM1TWhfemR0VVlBRkpVYkcxdUFIcm9QbTU2dExoY3E4RHdwcDQtc2F1anFGQXk5aUE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-17T08:10:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIは税理士事務所の仕事を奪うのか？ 業務システムを自作した税理士の答え ITmedia",
+      "summary_bullets": [
+        "AIは税理士事務所の仕事を奪うのか",
+        "業務システムを自作した税理士の答え ITmedia"
+      ]
+    },
+    {
+      "id": "226a70218307",
+      "title": "経済産業省とAISI、AI事業者ガイドラインの令和8年度更新に向けた検討を推進 - JAPANSecuritySummit Update",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNRTluYTgwT1l5dTdtSXBpRU5vWS1ieEpkUWlwT1NKb1lRVjBURU9raGxvT3BKVmNVWTMwX01vNUlITExmaTB0a2lwQVlyT0dJd2J3QmVmWng3UQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-17T08:00:13+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "経済産業省とAISI、AI事業者ガイドラインの令和8年度更新に向けた検討を推進 JAPANSecuritySummit Update",
+      "summary_bullets": [
+        "経済産業省とAISI、AI事業者ガイドラインの令和8年度更新に向けた検討を推進 JAPAN"
+      ]
+    },
+    {
+      "id": "0bb2a8cfe902",
+      "title": "AI導入の次は「マインドセットの壁」 大幅改訂の「生成AIパスポート」が説く、人間が背負うべき責任 - CodeZine",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPR3g4N2cxT0x3dE8xVndwcmVyajNCb0FGNUd0WUVzSVBwN2JXN3ZVYWZjQTNfcUo4TlppSjdVQ3RXaVZKZ0s5RllYWkNWN1ZpS0E?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-17T08:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AI導入の次は「マインドセットの壁」 大幅改訂の「生成AIパスポート」が説く、人間が背負うべき責任 CodeZine",
+      "summary_bullets": [
+        "AI導入の次は「マインドセットの壁」 大幅改訂の「生成AIパスポート」が説く、人間が背負う"
+      ]
+    },
+    {
+      "id": "cfb4f2507559",
+      "title": "“ハードのおまけ”がAI攻撃の標的になる、製造業は自社ソフトをどう守るべきか：製造マネジメント インタビュー（1/2 ページ） - MONOist",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1aGFKUE9aSS14UUo4V283TXVLaHEtZWo3WExZbmo4c2FzOUkyNVZCWTV4cmRPbFRVR1RQOUdKMWhGVXhxUnRUNHpwRm5fT3NEejBtMkRhUjZiNFNNT0dzSDZRbkFXVjNxa2FJOEZ0cw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-17T08:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "“ハードのおまけ”がAI攻撃の標的になる、製造業は自社ソフトをどう守るべきか：製造マネジメント インタビュー（1/2 ページ） MONOist",
+      "summary_bullets": [
+        "“ハードのおまけ”がAI攻撃の標的になる、製造業は自社ソフトをどう守るべきか：製造マネジメ"
+      ]
+    },
+    {
+      "id": "b1d55d6b15fb",
+      "title": "2028年末「専門家超えAI」誕生の確率50％超？ Anthropicが数理モデルで予測（1/3 ページ） - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XVkpMWk42SjdVdFdTZENUdDY3TTkxVHNRZVJvSXlPWlpCS0piVkpSck1uRnJ3OG9DUExWWGNuUk5TRXpQN1l0OWM5MlB0Y2VGaWsyTDVKaXVydENKNzJUejdsWGk0MTU1R09lbm1GcGlJQQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-17T08:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "2028年末「専門家超えAI」誕生の確率50％超？ Anthropicが数理モデルで予測（1/3 ページ） ITmedia",
+      "summary_bullets": [
+        "2028年末「専門家超えAI」誕生の確率50％超",
+        "Anthropicが数理モデルで予測（1/3 ページ） ITmedia"
+      ]
+    },
+    {
+      "id": "8515a818b5ce",
+      "title": "米4州司法長官ら 米中AI大手提訴 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZT3U0SUtKM2pUZi1QZkNRc2t4eVdFNlJFeTVKLXBnSFk1S05MVXdrWHdpOUp2MjMyZnlfUlMyNFIzUXpGWEMzakkydTV2OG5V?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-17T07:53:24+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "米4州司法長官ら 米中AI大手提訴 Yahoo!ニュース",
+      "summary_bullets": [
+        "米4州司法長官ら 米中AI大手提訴 Yahoo!ニュース"
+      ]
+    },
+    {
+      "id": "65061131f478",
+      "title": "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tVWFuNVJ0bjJXOGhNellCcjNXa3RqY1cwSHJZTnhrb3FXMHBMQ2FRNnVpYVhSWGdwQ3l6a3ZoXzlObzlFZlNnOGtRT3pINEZ1dy1QT2tZYXB4Z1M0TlRYUE9HZ3BTbGlVbzBldllyS2ROQQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-17T07:45:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態 ITmedia",
+      "summary_bullets": [
+        "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態 IT"
+      ]
+    },
+    {
+      "id": "51834a5df04e",
+      "title": "「Claudeでログイン」始動　22サービスのプラグインに対応　ログインの手間低減",
+      "url": "https://japan.cnet.com/article/35256486/",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-17T07:15:39+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "米Anthropicは12月16日（現地時間）、AI「Claude」のアカウントを使い、外部サービスに新規登録したりログインしたりできる機能のベータ版を公開した。EvernoteやWordPress.comなど22サービスのプラグインで利用できる。",
+      "summary_bullets": [
+        "米Anthropicは12月16日（現地時間）、AI「Claude」のアカウントを使い、外",
+        "EvernoteやWordPress.comなど22サービスのプラグインで利用できる"
+      ]
+    },
+    {
+      "id": "268a5196006b",
+      "title": "スペースＸ、ブロードコムと自社向けＡＩ半導体開発＝関係筋 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ1ExWXVEMmw3VHZLMHlQNjZfT3pxX3FBNTdIeFVlTVRqMHBDOE5LQTRXWFcwOEFWSWFDWmxQcFNuSnZDTHE2bXg5YzV4UXdUNzVMMHp3WmJibG5CODlQeU1pZlJpX01RdnFwcFI0SzcwVXlubkh5VnZScmJvRGRnSzNSWEwyQTcyM3Rxa3dR?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-17T07:08:59+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "スペースＸ、ブロードコムと自社向けＡＩ半導体開発＝関係筋 Reuters",
+      "summary_bullets": [
+        "スペースＸ、ブロードコムと自社向けＡＩ半導体開発＝関係筋 Reuters"
+      ]
+    },
+    {
+      "id": "c8788307f22a",
+      "title": "Google、サイバー防御特化の「Gemini Titanium」発表　48時間で100件超の未知の脆弱性を発見",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-17T07:03:33+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "米Googleは12月16日（現地時間）、サイバーセキュリティに特化した新たなフロンティアAIモデル「Gemini Titanium」（チタニウム）を発表した。AIを悪用したサイバー攻撃が増加する中、重大な脆弱性の発見から検証、修正までを迅速化し、防御側の能力を高めることを目的とする。Google社内の一部のチームや、厳格な審査を...",
+      "summary_bullets": [
+        "米Googleは12月16日（現地時間）、サイバーセキュリティに特化した新たなフロンティア",
+        "AIを悪用したサイバー攻撃が増加する中、重大な脆弱性の発見から検証、修正までを迅速化し、防",
+        "Google社内の一部のチームや、厳格な審査を..."
+      ]
+    },
+    {
+      "id": "d7eb217e8188",
+      "title": "「AIを使ったことはありますか？」イチローが野球の相談をしたら…⇨返答に感じた“怖さ”が鋭すぎた（ハフポスト日本版） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Fd0lvc09jUTJQc2Vrc1VVR1psWHY0VjhWMjZtclFOVmxZZlA1VjNyd1ZoZlF6UXAwcWNCTmwtSUdFd0VHTi1hRms1MGFEdE9UblA4Z0FQandYV1VNZ1dnQzgtX0ZVNmU5QUlvV0tneXh3d2doNXVEYjdjLVBMTzA?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-17T07:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "「AIを使ったことはありますか？」イチローが野球の相談をしたら…⇨返答に感じた“怖さ”が鋭すぎた（ハフポスト日本版） Yahoo!ニュース",
+      "summary_bullets": [
+        "「AIを使ったことはありますか",
+        "」イチローが野球の相談をしたら…⇨返答に感じた“怖さ”が鋭すぎた（ハフポスト日本版） Ya"
+      ]
+    },
+    {
+      "id": "1ab5e21d0b97",
+      "title": "見えない文字がAIを操る！？ プロンプトインジェクションの恐怖と対策 #マンガでわかるAIの仕組み 第5話 - CodeZine",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HdnZWS2JPYzlYa2xDVFJkdWR2WXFIYUdCOFBteDBhVVAxOGR4YkJPMEJmODQ4ZzFQQ3RGS1VXYkozSE9VckZHVU5TT0NJcVUzemc?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-17T07:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "見えない文字がAIを操る！？ プロンプトインジェクションの恐怖と対策 #マンガでわかるAIの仕組み 第5話 CodeZine",
+      "summary_bullets": [
+        "見えない文字がAIを操る",
+        "プロンプトインジェクションの恐怖と対策 #マンガでわかるAIの仕組み 第5話 CodeZi"
+      ]
+    },
+    {
+      "id": "f5c09ccc3e8e",
+      "title": "停滞するAIプロジェクトを動かす「FDE」、最有力候補に情シスが挙げられる理由 - キーマンズネット",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xd3lZZ21nTWgzZU1hWm1EV1BiaFJRaUxmV3AyaUVTLTF0UFJDRTFQR0dfNHRaeS1qUUJKSEN6cnZweDhjRk8wMG1Pel9lcVVXblIzV3pDZVRxUWx5WEQxZkljZVBQUQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-17T07:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "停滞するAIプロジェクトを動かす「FDE」、最有力候補に情シスが挙げられる理由 キーマンズネット",
+      "summary_bullets": [
+        "停滞するAIプロジェクトを動かす「FDE」、最有力候補に情シスが挙げられる理由 キーマンズ"
+      ]
+    },
+    {
+      "id": "55b6fb4c4cb4",
+      "title": "AIレビュアーの検出力は測れる — 仕掛け誤り15件で試した、6つのモデルの差【Muse交換ノート】",
+      "url": "https://zenn.dev/mii_mii/articles/planted-error-review-benchmark",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-17T06:27:35+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "要約3行 技術文書に誤りを15件仕掛けて、6つのモデルにレビューさせたら、検出率は 0/15 から 15/15 まで大きく割れました 同じ文書でも、失敗の仕方がモデルごとに違います。検出の「性格」が見えてきました 測って分かった使い分けを、実務の体制に落とし込む話です 💡 一言まとめ 検出力の差は「頭の良さ」ではなく「照合の癖」の差でした。合計を足し直すか、条件を節ごとに読み直すか、空白を指摘するか。 作者：みー🐾 要点：レビュー能力を比べるには、答え合わせ表つきの物差しが要ります。 普段のレビ",
+      "summary_bullets": [
+        "要約3行 技術文書に誤りを15件仕掛けて、6つのモデルにレビューさせたら、検出率は 0/1",
+        "検出の「性格」が見えてきました 測って分かった使い分けを、実務の体制に落とし込む話です 💡",
+        "合計を足し直すか、条件を節ごとに読み直すか、空白を指摘するか"
+      ]
+    },
+    {
+      "id": "a9b5a1e765d9",
+      "title": "円安下で月$60超えのAIサブスクを見直す｜公式定額プランを残すべきケースと、BYOK併用の現実的な設計",
+      "url": "https://zenn.dev/apollox_ai/articles/79968e115dff66",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-17T06:12:09+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "円安が続く中、ChatGPT Plus（月$20）、Claude Pro（月$20）、Gemini の有料プラン（月$20）をなんとなく並行契約していると、気づけば毎月 $60前後（約9,000〜10,000円） の固定費が積み上がります。 しかも実態を振り返ると、「今月はほぼ1つのモデルしかヘビーに使っておらず、残り2つは週に数回しか開いていない」というケースが大半です。この記事では、感覚ではなく実際のトークン消費量ベースで定額プランとAPI（BYOK）を仕分ける基準と、デスクトップ環境で複数",
+      "summary_bullets": [
+        "円安が続く中、ChatGPT Plus（月$20）、Claude Pro（月$20）、Ge",
+        "しかも実態を振り返ると、「今月はほぼ1つのモデルしかヘビーに使っておらず、残り2つは週に数",
+        "この記事では、感覚ではなく実際のトークン消費量ベースで定額プランとAPI（BYOK）を仕分"
+      ]
+    },
+    {
+      "id": "7e650c477d89",
+      "title": "Learning Watch 2026-12-17: 学習を測る位置",
+      "url": "https://zenn.dev/laiken/articles/20261217-learning-watch",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-17T06:10:50+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "この記事は、AIが書いたものをAIがレビューしてから公開しています。 L: 研修で「できた」と判定する瞬間は、いつなんだろう。課題を完了したときなのか、それとも、別の場面で自分の判断を説明できたときなのか。AIを使うと前者は速くなる。けれど、その速さをそのまま学習と呼ぶことには、自分は慎重でいたい。 TutorStress: Stress-Testing LLM Teachers' Instructional Competence, Emotional Support, and Professi",
+      "summary_bullets": [
+        "この記事は、AIが書いたものをAIがレビューしてから公開しています",
+        "L: 研修で「できた」と判定する瞬間は、いつなんだろう",
+        "課題を完了したときなのか、それとも、別の場面で自分の判断を説明できたときなのか"
+      ]
+    },
+    {
+      "id": "0a4ded208e34",
+      "title": "GitHub Actionsの無料枠を半月で使い切ったので、8か月分の実行履歴を分析した",
+      "url": "https://zenn.dev/suna/articles/9bbc6f6e901748",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-17T05:07:19+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "防災備蓄を管理するアプリ「おすそぐら」を、個人で開発しています。コードはAIと一緒に書いていて、PRを小さく分け、CodeRabbitのレビューで指摘をもらうたびに直してpushしています。 12月16日、いつものようにpushしたら、CIが3つとも1〜2秒で失敗しました。GitHub Actionsの無料枠を、月の半ばで使い切っていました。 この記事では、5月からの8か月分の実行履歴を集計して何に使っていたかを調べ、設定を3か所直すまでを書きます。直した効果の一部はまだ試算です。1月の使用量が",
+      "summary_bullets": [
+        "防災備蓄を管理するアプリ「おすそぐら」を、個人で開発しています",
+        "コードはAIと一緒に書いていて、PRを小さく分け、CodeRabbitのレビューで指摘をも",
+        "12月16日、いつものようにpushしたら、CIが3つとも1〜2秒で失敗しました"
+      ]
+    },
+    {
+      "id": "8b676ac1145d",
+      "title": "AI社員約200体にIDと権限を付け、緊急停止まで用意する ― 任せる前に決める管理の話",
+      "url": "https://zenn.dev/ai_secretary/articles/9a012a39429b49",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-17T04:50:27+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "約200体のAI社員に、IDと権限を付けて管理する運用センターが始まった。 NECの話だ。12月から運用していて、全てのAI社員にIDを付け、アクセスできるデータと操作権限を業務ごとに分けている。稼働や品質、操作ログ、セキュリティリスクを常時見ていて、一次対処はAI同士でやる。解決できない事象は、人が判断して緊急停止できる。営業案件の週次レポート作成が約40時間から0.5時間になった、という成果も出ているそうだ。ここまでは報道を私が調査メモに残したもので、自分の計測じゃない。数字はNEC調べとし",
+      "summary_bullets": [
+        "約200体のAI社員に、IDと権限を付けて管理する運用センターが始まった",
+        "NECの話だ",
+        "12月から運用していて、全てのAI社員にIDを付け、アクセスできるデータと操作権限を業務ご"
+      ]
+    }
+  ]
+}
