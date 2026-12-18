@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17 10:50 JST",
-  "date": "2026年12月17日",
+  "updated_at": "2026-12-18 09:49 JST",
+  "date": "2026年12月18日",
   "headline_summary": "忙しい朝の30秒チェック！主要メディアやエンジニアコミュニティから最新のAI動向・技術アップデートを厳選してお届けします。",
   "total_count": 30,
   "categories": [
@@ -11,387 +11,388 @@
   ],
   "articles": [
     {
-      "id": "d29a7f188eed",
-      "title": "AIのおかげで英語ができる人になりました（※オンライン限定）",
-      "url": "https://qiita.com/megupine/items/411b2cbbe0bc475dfb20",
+      "id": "f026b0068bdc",
+      "title": "0。Googleの新しいGeminiエージェントが『知らせる価値があるときだけ通知する』設計で登場した日、この自動投稿タスクの指示書に『人間に通知する』という言葉が出てきた回数だった",
+      "url": "https://qiita.com/Hideki_Tamae/items/eed11cdd68a53005c695",
       "source": "Qiita (AI)",
-      "published_at": "2026-12-17T10:41:22+09:00",
+      "published_at": "2026-12-18T09:46:03+09:00",
       "category": "モデル・技術",
-      "clean_desc": "はじめに この記事はシスコの同志による Cisco Systems Japan Advent Calendar 2026 の記事として投稿しています。 今年もぜひCiscoのカレンダーを覗いてみてください 過去のカレンダーはこちら 2017年 2018年 2019年 20...",
+      "clean_desc": "はじめに 0。 これが今回の数字です。何の0かというと、このZenn・Qiita自動投稿タスクを動かしている仕組み(スケジュール実行の定義そのもの)を取得して読み返したとき、タスク専用の指示文の中に「人間に通知する」「知らせる」といった言葉が出てきた回数です。 きっかけは...",
       "summary_bullets": [
-        "はじめに この記事はシスコの同志による Cisco Systems Japan Adven",
-        "今年もぜひCiscoのカレンダーを覗いてみてください 過去のカレンダーはこちら 2017年"
+        "はじめに 0",
+        "これが今回の数字です",
+        "何の0かというと、このZenn・Qiita自動投稿タスクを動かしている仕組み(スケジュール"
       ]
     },
     {
-      "id": "3409aeec7bbb",
-      "title": "Wikipediaの自前サーバー約2,500台とハードウェア費3倍：部品不足とボット負荷を分けて整理",
-      "url": "https://qiita.com/quotidia/items/61becf693a24312ab114",
+      "id": "00bb786f662b",
+      "title": "AI時代のドキュメントコミュニケーションは種類によって手段を使い分ける",
+      "url": "https://qiita.com/juv-shun/items/a17e869f3b532958e043",
       "source": "Qiita (AI)",
-      "published_at": "2026-12-17T10:31:07+09:00",
+      "published_at": "2026-12-18T09:34:06+09:00",
       "category": "モデル・技術",
-      "clean_desc": "本記事は筆者が運営する AI Quotidia の海外ニュース解説記事です。 Wikipediaを支えるハードウェアの費用が2025年12月から3倍になった理由として、運営するWikimedia Foundationが挙げたのは、AIデータセンターの台頭による部品の世界...",
+      "clean_desc": "はじめに 皆さんこんにちは。この記事は 株式会社カオナビ PdM Advent Calendar 2026 の18日目です。 昨今、AI Slop という言葉を最近よく聞きますよね？ AIが急速に業務に浸透してきた裏で大きな問題となっています。 AI Slop と...",
       "summary_bullets": [
-        "本記事は筆者が運営する AI Quotidia の海外ニュース解説記事です",
-        "Wikipediaを支えるハードウェアの費用が2025年12月から3倍になった理由として、"
+        "はじめに 皆さんこんにちは",
+        "この記事は 株式会社カオナビ PdM Advent Calendar 2026 の18日目",
+        "昨今、AI Slop という言葉を最近よく聞きますよね"
       ]
     },
     {
-      "id": "becbafaa1cd8",
-      "title": "AI時代のエンジニアが真に鍛えるべきは「具体と抽象」の往復だった",
-      "url": "https://qiita.com/hrel11/items/f631ef3450210a81068d",
+      "id": "9d01dcd08ef3",
+      "title": "VIVANTの「AIハヤト」に憧れて、AWSで音声対話AIを作ってみた",
+      "url": "https://qiita.com/k-mizuno-aws/items/f3e626bacfd2c17b7114",
       "source": "Qiita (AI)",
-      "published_at": "2026-12-17T10:26:52+09:00",
+      "published_at": "2026-12-18T09:27:04+09:00",
       "category": "モデル・技術",
-      "clean_desc": "はじめに こんな経験はないでしょうか。 要件通りに作ったはずなのに「イメージと違う」と言われた 「何か提案してほしい」と言われても何を出せばよいかわからない 丁寧に書いた報告書を見せて「結局どういうこと？」と返ってきた これらは別々の問題に見えますが根幹は共通です。 ...",
+      "clean_desc": "はじめに きっかけは、ドラマ『VIVANT』に登場する AIハヤト です。 話しかけるだけで膨大な情報を整理し、必要な答えを返してくれる。しかも、どこか人間くさいキャラクター。 ドラマを見ながら、「こんなAIが手元にいたら、AWSの調べものがもっと楽しくなるのでは」と思っ...",
       "summary_bullets": [
-        "はじめに こんな経験はないでしょうか",
-        "要件通りに作ったはずなのに「イメージと違う」と言われた 「何か提案してほしい」と言われても",
-        "」と返ってきた これらは別々の問題に見えますが根幹は共通です"
+        "はじめに きっかけは、ドラマ『VIVANT』に登場する AIハヤト です",
+        "話しかけるだけで膨大な情報を整理し、必要な答えを返してくれる",
+        "しかも、どこか人間くさいキャラクター"
       ]
     },
     {
-      "id": "1b2eadd29498",
-      "title": "トランプ氏、AIの安全対策「習氏がやるなら自分も」 ロイター報道 - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yeEQtODN0WWJFT0tTNFRJLXRCV3pGQ1VTdGM0MlE2dUdfUUpxVXZDRFJid1FhcmNiUnByZ0J2M0xoYjJ4T2MyOUEzQTlNZTEyQzZPbVd5Mjl4OUx0Zm5mZTc0Y3l5Y1E?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-17T10:25:04+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "トランプ氏、AIの安全対策「習氏がやるなら自分も」 ロイター報道 朝日新聞",
-      "summary_bullets": [
-        "トランプ氏、AIの安全対策「習氏がやるなら自分も」 ロイター報道 朝日新聞"
-      ]
-    },
-    {
-      "id": "dfa6ccdd95bd",
-      "title": "出品説明をAIに下書きさせる「マニオク AI出品アシスト」を公式発表で整理 #AI",
-      "url": "https://qiita.com/bbolwk/items/dc7e85fe63dbbabb6eed",
+      "id": "c9b09ddf3c99",
+      "title": "Writing Camera Moves as a Spec, Not an Adjective: A Shot Language for Long Single-Take AI Video",
+      "url": "https://qiita.com/tairagiang612/items/e06a5e0c8880f1e6e119",
       "source": "Qiita (AI)",
-      "published_at": "2026-12-17T10:14:16+09:00",
+      "published_at": "2026-12-18T09:17:06+09:00",
       "category": "モデル・技術",
-      "clean_desc": "オンラインオークション「MANIAUC（マニオク）」から、出品説明を生成AIに下書きさせる機能が発表された。公式情報をもとに、分かることと分からないことを整理してみる（筆者自身は未使用）。 1. 何ができるか 品物の名前と分かることを入れると、生成AIが出品の下書きを作...",
+      "clean_desc": "Writing Camera Moves as a Spec, Not an Adjective: A Shot Language for Long Single-Take AI Video Long single-take generations, roughly ha...",
       "summary_bullets": [
-        "オンラインオークション「MANIAUC（マニオク）」から、出品説明を生成AIに下書きさせる",
-        "公式情報をもとに、分かることと分からないことを整理してみる（筆者自身は未使用）",
-        "1. 何ができるか 品物の名前と分かることを入れると、生成AIが出品の下書きを作..."
+        "Writing Camera Moves as a Spec, Not an Adject"
       ]
     },
     {
-      "id": "eb93f8c7faa2",
-      "title": "COMMENTARY: コラム：ＡＩ進化が導入遅らせる皮肉、膨らむ企業のセキュリティー対策費用 - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9naE5PTTlXbGZkQnA4UXZpYlppdW4wcFQ5VWlzVHh6c01rSXVjV0lrQmg3dmVyRUNDb040RlROWTU0Ri01bXBTZ0tNZmkxdlRPTWdvcV9ybG5zUG9OUFJVSDBFTDAxMzFJLXJGZzBNZ3lwWVNHdTlOTkhzNlYtZw?oc=5",
+      "id": "a3b135917c1e",
+      "title": "Markdownファイルが、AI時代の負債に？ Googleが提案する「ナレッジ標準化」の一手：年末年始に振り返る2026年ニュース - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvVEhSaG1ZX1liUkxsa292RHlNcFhpRURWMkRJX2FMYllVNEs0N2gxaGh1M1VxRmo1UnJ1V1I5NmFjQmFISm1vZjZGLWdXWlViNG52MTMtTnpUbWFJVG8tci1yaEQxUFBrTGJjZk80aW1pUQ?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-17T10:12:31+09:00",
+      "published_at": "2026-12-18T09:00:00+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "COMMENTARY: コラム：ＡＩ進化が導入遅らせる皮肉、膨らむ企業のセキュリティー対策費用 Reuters",
+      "clean_desc": "Markdownファイルが、AI時代の負債に？ Googleが提案する「ナレッジ標準化」の一手：年末年始に振り返る2026年ニュース ITmedia",
       "summary_bullets": [
-        "COMMENTARY: コラム：ＡＩ進化が導入遅らせる皮肉、膨らむ企業のセキュリティー対策"
+        "Markdownファイルが、AI時代の負債に",
+        "Googleが提案する「ナレッジ標準化」の一手：年末年始に振り返る2026年ニュース IT"
       ]
     },
     {
-      "id": "e904969a613e",
-      "title": "「Legal AI Award by LegalOn Technologies」においてWinner(リスクマネジメントAX賞)に選出 - NTTドコモビジネス",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9reDdTVEt0dUlqU0FrTC1mb1NmeUp3N2wweU1CVWFmNHgtWVRnUmFaR1pvQjlWOEszYUk2TWVaNzBnaVZMYXA3YXR0S0RCNHZUd0ktRVRtVEhIdktsOGMtMnk0LUwxRGZRRVo4?oc=5",
+      "id": "9fd3572052ab",
+      "title": "Adobeのキーマンに聞く、Premiereに搭載されたAIアシスタントの意義とは：小寺信良の「プロフェッショナル×DX」（1/2 ページ） - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlb1pYQ290bGJmcUJjVW0wU1FrV2pSdmNoT000WWVFaFRwT0dCQTZ6NUxKVEFBdDZYX3Ytajc2ODR3S3ByRlcyWHI2NkljLWhQYTVtTkkwOUM0Q1VmRVd4d0JBZ2VDVm1IR2c?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-17T10:01:40+09:00",
+      "published_at": "2026-12-18T09:00:00+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "「Legal AI Award by LegalOn Technologies」においてWinner(リスクマネジメントAX賞)に選出 NTTドコモビジネス",
+      "clean_desc": "Adobeのキーマンに聞く、Premiereに搭載されたAIアシスタントの意義とは：小寺信良の「プロフェッショナル×DX」（1/2 ページ） ITmedia",
       "summary_bullets": [
-        "「Legal AI Award by LegalOn Technologies」においてW"
+        "Adobeのキーマンに聞く、Premiereに搭載されたAIアシスタントの意義とは：小寺信"
       ]
     },
     {
-      "id": "b9137c632d69",
-      "title": "2026年就職・転職とAIの利用実態調査 - MMD研究所",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zdDhCNzNSMU4tX2U0ZlJhcFNMZEgtR3RldkNSMHAtalA0SmFTRzVyVmhBQU5TN3VXNmhLTjlhOHBHc2dlLThxOGJWcEZzc2l4a1dPMEl1c1VHMXZsVFE?oc=5",
+      "id": "c93c8425d5da",
+      "title": "メタ、音声AI「Muse Realtime Voice」をAPIで提供 会話中に裏で作業を任せられる - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lY0FoMm1mQkdrQWNCY1RvNUc4aW9lUHNVQzhoVFpMSnl6MFBJcTk0TV9RZUpmMlE3OUdtdkIwWURtS05LZmVGVDdzZ3lubXRLNXNZ?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-17T10:01:20+09:00",
+      "published_at": "2026-12-18T08:43:00+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "2026年就職・転職とAIの利用実態調査 MMD研究所",
+      "clean_desc": "メタ、音声AI「Muse Realtime Voice」をAPIで提供 会話中に裏で作業を任せられる ビジネス+IT",
       "summary_bullets": [
-        "2026年就職・転職とAIの利用実態調査 MMD研究所"
+        "メタ、音声AI「Muse Realtime Voice」をAPIで提供 会話中に裏で作業を"
       ]
     },
     {
-      "id": "9a1943a1991d",
-      "title": "安全立証されるまでAI開発中止求め米4州が提訴 「オープンAI」「アンソロピック」など（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzakllN3ZNM2hzRUFmaFh1SEVNQ1o4MzNYa0JDaEM3SFZmQ1hodzg2MGtTR1RLenFPa2JMQ0VHb2RRVW05UllpWVp4ZW94NHVSOHg0V05zY0REMVJ5SmVyWUtVYkFURG9ZQUQzX2F4Y0kzbmhmWF9acEswS0VHUDQ?oc=5",
+      "id": "39312cb644a5",
+      "title": "介護業務に特化した生成AIサービス「エクサベース AI for 介護」の提供を開始 〜議事録・介護記録・シフト作成など、30種類以上のAIエージェントを標準搭載 - 株式会社エクサウィザーズ",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXWVUzOC1XdGN5eHlmU3owNjRiRy1LUTVDcDU5TUE3N1NET1c2eXZoZnlSVXpteHhQXzVrRmZEVGE3RHFFdkxOVl9KdmNBTTA?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-17T09:25:05+09:00",
+      "published_at": "2026-12-18T08:30:09+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "安全立証されるまでAI開発中止求め米4州が提訴 「オープンAI」「アンソロピック」など（TBS NEWS DIG Powered by JNN） Yahoo!ニュース",
+      "clean_desc": "介護業務に特化した生成AIサービス「エクサベース AI for 介護」の提供を開始 〜議事録・介護記録・シフト作成など、30種類以上のAIエージェントを標準搭載 株式会社エクサウィザーズ",
       "summary_bullets": [
-        "安全立証されるまでAI開発中止求め米4州が提訴 「オープンAI」「アンソロピック」など（T"
+        "介護業務に特化した生成AIサービス「エクサベース AI for 介護」の提供を開始 〜議事"
       ]
     },
     {
-      "id": "42dfda2410e9",
-      "title": "日経平均は反発で寄り付く、米ＡＩ・半導体株の上昇を好感 ハイテク優位に - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTGJ1eU5kSFlXb2llN1ZzeDgyb0gzbXprMURaR2E0STRnUHB4NHNZakkweXhscTdxNVRuNWJYckY1bEpOemR2Z0ZsYmxjcEJNSEJJVHNwQlpXYXgwVW1fdXJXR1NqVEFBZU5LbXRyYWh4MjZhQVRtbk9NTUlTWTBPVWl4Uy1tUQ?oc=5",
+      "id": "ee51b9a91c23",
+      "title": "JEITA、2030年デジタル市場12.1兆ドル予測も AI投資は「5年スパンで注視」：製造マネジメントニュース（1/2 ページ） - MONOist",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4YTNfY1E2UHJmbHB5YXVaTGpIcEhFWWE1bnZQcC1ZYnhOYjlsRXA0cWVrVGNfM2J3bjJudzR6ajdDUm9YNUVXRzh5WnVBRXhlclBJeXNSWThNQU9xVGRsQU9jSWZXOE9NckNfYjBmSQ?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-17T09:19:59+09:00",
+      "published_at": "2026-12-18T08:30:00+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "日経平均は反発で寄り付く、米ＡＩ・半導体株の上昇を好感 ハイテク優位に Reuters",
+      "clean_desc": "JEITA、2030年デジタル市場12.1兆ドル予測も AI投資は「5年スパンで注視」：製造マネジメントニュース（1/2 ページ） MONOist",
       "summary_bullets": [
-        "日経平均は反発で寄り付く、米ＡＩ・半導体株の上昇を好感 ハイテク優位に Reuters"
+        "JEITA、2030年デジタル市場12.1兆ドル予測も AI投資は「5年スパンで注視」：製"
       ]
     },
     {
-      "id": "f880bfea81fb",
-      "title": "4割近い大学が試験やレポートで学生のAI活用を認める―文科省調査 - Between情報サイト",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11MWN2X3paSjd2OTZtUTRmUjlHZVNhenpwdjdPRUM5WTBPMEI1VlI5Ri1FWXRmNTIwTXhFRU5FQlAtZm5nQUZNR0xFTFQ1OWtzZjhuRXgtRDVVaVFIQjdaRWxkeWZ6WmJGYjVvQmlrZ0M?oc=5",
+      "id": "298df0f0bd21",
+      "title": "AI検索対策を実行しているマーケターは9.9%、必要性を認識する人は63.2% HubSpot Japan調査 - 共同通信PRワイヤー",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BaWhEX3JNVFg2Ym1LRmcyQ1lTcThSWl9wNllIdzFzUmpMRy1PWDlhSWNyN3R2MjFDX1RTZHpqam9wQjFjMi1sbUVsazEtaHhPU0pjRDh3RQ?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-17T09:09:35+09:00",
+      "published_at": "2026-12-18T08:07:29+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "4割近い大学が試験やレポートで学生のAI活用を認める―文科省調査 Between情報サイト",
+      "clean_desc": "AI検索対策を実行しているマーケターは9.9%、必要性を認識する人は63.2% HubSpot Japan調査 共同通信PRワイヤー",
       "summary_bullets": [
-        "4割近い大学が試験やレポートで学生のAI活用を認める―文科省調査 Between情報サイト"
+        "AI検索対策を実行しているマーケターは9.9%、必要性を認識する人は63.2% HubSp"
       ]
     },
     {
-      "id": "af5349078d77",
-      "title": "AIを活用すると大規模システムの受託開発は安くできるのか？～AIでプログラムを速く書けても、開発全体の工数は同じようには減らない - 大和総研",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85YkEtcXhmak9MVFpoaEFhZ3Nya2hjdjVDazk2ZzdmY29jcm1JUnMwMkFqRlFYVVhJQlhGLVVqeTJQUE42Y3k0VkNUbEM1VGRVOTlVUnZ3b0QxM3ZnZ2tHeHc0N0g1T1k?oc=5",
+      "id": "9a537fbaf2f1",
+      "title": "Meta Museの外部連携はTailscaleで簡略化できるか — Gadget SDKとHook Long-Pollの比較検証",
+      "url": "https://zenn.dev/nuits_jp/articles/2026-12-18-muse-gadget-sdk-vs-tailscale-hook",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-18T08:06:50+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "自前サーバーと Meta のパーソナル AI エージェント Muse（muse.ai）を低遅延で双方向連携させる用途では、公式の Muse Gadget SDK を継続利用するのが現時点の現実解でした。 Tailscale と Muse Hooks で SDK を置き換える方式は、双方向チャット用途には適しません。 理由は次の3点です。 Tailscale 経由で自前サーバーから Muse VM へ直接着信する経路がない 逆方向の Hook + Long-Poll は、安全審査で通常の質問まで拒",
+      "summary_bullets": [
+        "自前サーバーと Meta のパーソナル AI エージェント Muse（muse.ai）を低",
+        "Tailscale と Muse Hooks で SDK を置き換える方式は、双方向チャッ",
+        "理由は次の3点です"
+      ]
+    },
+    {
+      "id": "6db974f8341a",
+      "title": "AIを使うだけでは、事業は伸びない。ノバセル 田部正樹氏が新刊『属人力』で提唱する、AI時代に磨くべきスキルとは - Agenda note (アジェンダノート)",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1na3FmX25GQVBPTExuUm9UV0pMYlIwaHg5aWhYTTdPNC00Wll0Qy1VejVoV3lCM1Z3SEpjaFNIT1RBT1pnN2p1YUhrQV9UX1JDNGRsazFta3k?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-17T09:00:00+09:00",
+      "published_at": "2026-12-18T08:04:13+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "AIを活用すると大規模システムの受託開発は安くできるのか？～AIでプログラムを速く書けても、開発全体の工数は同じようには減らない 大和総研",
+      "clean_desc": "AIを使うだけでは、事業は伸びない。ノバセル 田部正樹氏が新刊『属人力』で提唱する、AI時代に磨くべきスキルとは Agenda note (アジェンダノート)",
       "summary_bullets": [
-        "AIを活用すると大規模システムの受託開発は安くできるのか",
-        "～AIでプログラムを速く書けても、開発全体の工数は同じようには減らない 大和総研"
+        "AIを使うだけでは、事業は伸びない",
+        "ノバセル 田部正樹氏が新刊『属人力』で提唱する、AI時代に磨くべきスキルとは Agenda"
       ]
     },
     {
-      "id": "10c8d282f1ce",
-      "title": "AIは税理士事務所の仕事を奪うのか？ 業務システムを自作した税理士の答え - ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UdDZONThkRVVnMVZUdk5lTUV3a0V4V1E1emdzbFpLMlp2bENwclNmNXNIOEIzNUY4eVM1TWhfemR0VVlBRkpVYkcxdUFIcm9QbTU2dExoY3E4RHdwcDQtc2F1anFGQXk5aUE?oc=5",
+      "id": "ad4dfef879f3",
+      "title": "三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか - MONOist",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KRFFtLU52aUlfOXlGUmEtRzJRU3laLVZadzdHRGcxVUVYTjJtZUVzeHQwTWFPLTIyZkJhVHlJVUtNdGg5UlF0Tk5MR3pEcExGNkM0cW0waE5jV1UwQ0wtWWxkUXBfOG9CSWlMYThmTQ?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-17T08:10:00+09:00",
+      "published_at": "2026-12-18T08:00:00+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "AIは税理士事務所の仕事を奪うのか？ 業務システムを自作した税理士の答え ITmedia",
+      "clean_desc": "三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか MONOist",
       "summary_bullets": [
-        "AIは税理士事務所の仕事を奪うのか",
-        "業務システムを自作した税理士の答え ITmedia"
+        "三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか "
       ]
     },
     {
-      "id": "226a70218307",
-      "title": "経済産業省とAISI、AI事業者ガイドラインの令和8年度更新に向けた検討を推進 - JAPANSecuritySummit Update",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNRTluYTgwT1l5dTdtSXBpRU5vWS1ieEpkUWlwT1NKb1lRVjBURU9raGxvT3BKVmNVWTMwX01vNUlITExmaTB0a2lwQVlyT0dJd2J3QmVmWng3UQ?oc=5",
+      "id": "49edc81463c3",
+      "title": "Claude Codeでnoteを週2本：AIは書くだけ、公開の判定はPythonの門番に（1か月・80回の記録）",
+      "url": "https://zenn.dev/nichishacho/articles/claude-code-note-weekly-pipeline",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-18T07:45:05+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "Claude Code の予定タスクで、note の記事を週2本（水曜と日曜）出す仕組みを1か月回しました。実行の記録は 80行。そのうち公開の段は10回で、9回が成功、1回が止めでした。 この記事は、AI の書き手と Python の門番を分けた作りと、実際に止まった3件の話です。 書いているのは、ソフトは素人の一人社長「にち社長」です。会社のいくつかの仕事を、Claude Code を中心にした AI のチームに任せています。 段どうしは直接話しません。間にあるのは、記事ごとの「状態」を持つ",
+      "summary_bullets": [
+        "Claude Code の予定タスクで、note の記事を週2本（水曜と日曜）出す仕組みを",
+        "実行の記録は 80行",
+        "そのうち公開の段は10回で、9回が成功、1回が止めでした"
+      ]
+    },
+    {
+      "id": "54169451209b",
+      "title": "NYダウ1000ドル超上昇、エヌビディア11％高 AI関連に買い - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02VWFCeGNSakV6ZWtMYk1KNVRvM21yV2ZKNEQ0b01kaG1JNndXZU5LTWlDTV8xaUU5NzZDR1M4NUdEVjZWZzZHVHh1SDFDYXg3S0M3YV9XTUJ1YVFxMFZQOFBERzBkckE?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-17T08:00:13+09:00",
+      "published_at": "2026-12-18T07:31:41+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "経済産業省とAISI、AI事業者ガイドラインの令和8年度更新に向けた検討を推進 JAPANSecuritySummit Update",
+      "clean_desc": "NYダウ1000ドル超上昇、エヌビディア11％高 AI関連に買い 朝日新聞",
       "summary_bullets": [
-        "経済産業省とAISI、AI事業者ガイドラインの令和8年度更新に向けた検討を推進 JAPAN"
+        "NYダウ1000ドル超上昇、エヌビディア11％高 AI関連に買い 朝日新聞"
       ]
     },
     {
-      "id": "0bb2a8cfe902",
-      "title": "AI導入の次は「マインドセットの壁」 大幅改訂の「生成AIパスポート」が説く、人間が背負うべき責任 - CodeZine",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPR3g4N2cxT0x3dE8xVndwcmVyajNCb0FGNUd0WUVzSVBwN2JXN3ZVYWZjQTNfcUo4TlppSjdVQ3RXaVZKZ0s5RllYWkNWN1ZpS0E?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-17T08:00:00+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "AI導入の次は「マインドセットの壁」 大幅改訂の「生成AIパスポート」が説く、人間が背負うべき責任 CodeZine",
+      "id": "c105e32e0b7b",
+      "title": "複数台の Mac・Linux でローカル CI を分散実行する「belt」",
+      "url": "https://zenn.dev/t09tanaka/articles/d2b5f0196a2bb6",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-18T07:30:36+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "AI による実装が高速になり、検証のためのテストを増やすと、GitHub Actions の利用枠や並列ランナー枠はすぐに枯渇します。ローカルで CI を回して代替しようとしても、複数プロジェクトを並列で動かしていると 1 台ではマシンパワーが足りず、検証がボトルネックになります。 belt（crate 名: belt-ci / Rust / MIT）は、この検証ボトルネックを解消するために、手元の Mac / Linux を複数台つないでローカル分散 CI クラスターにするツールです。.git",
       "summary_bullets": [
-        "AI導入の次は「マインドセットの壁」 大幅改訂の「生成AIパスポート」が説く、人間が背負う"
+        "AI による実装が高速になり、検証のためのテストを増やすと、GitHub Actions ",
+        "ローカルで CI を回して代替しようとしても、複数プロジェクトを並列で動かしていると 1 ",
+        "belt（crate 名: belt-ci / Rust / MIT）は、この検証ボトルネ"
       ]
     },
     {
-      "id": "cfb4f2507559",
-      "title": "“ハードのおまけ”がAI攻撃の標的になる、製造業は自社ソフトをどう守るべきか：製造マネジメント インタビュー（1/2 ページ） - MONOist",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1aGFKUE9aSS14UUo4V283TXVLaHEtZWo3WExZbmo4c2FzOUkyNVZCWTV4cmRPbFRVR1RQOUdKMWhGVXhxUnRUNHpwRm5fT3NEejBtMkRhUjZiNFNNT0dzSDZRbkFXVjNxa2FJOEZ0cw?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-17T08:00:00+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "“ハードのおまけ”がAI攻撃の標的になる、製造業は自社ソフトをどう守るべきか：製造マネジメント インタビュー（1/2 ページ） MONOist",
-      "summary_bullets": [
-        "“ハードのおまけ”がAI攻撃の標的になる、製造業は自社ソフトをどう守るべきか：製造マネジメ"
-      ]
-    },
-    {
-      "id": "b1d55d6b15fb",
-      "title": "2028年末「専門家超えAI」誕生の確率50％超？ Anthropicが数理モデルで予測（1/3 ページ） - ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XVkpMWk42SjdVdFdTZENUdDY3TTkxVHNRZVJvSXlPWlpCS0piVkpSck1uRnJ3OG9DUExWWGNuUk5TRXpQN1l0OWM5MlB0Y2VGaWsyTDVKaXVydENKNzJUejdsWGk0MTU1R09lbm1GcGlJQQ?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-17T08:00:00+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "2028年末「専門家超えAI」誕生の確率50％超？ Anthropicが数理モデルで予測（1/3 ページ） ITmedia",
-      "summary_bullets": [
-        "2028年末「専門家超えAI」誕生の確率50％超",
-        "Anthropicが数理モデルで予測（1/3 ページ） ITmedia"
-      ]
-    },
-    {
-      "id": "8515a818b5ce",
-      "title": "米4州司法長官ら 米中AI大手提訴 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZT3U0SUtKM2pUZi1QZkNRc2t4eVdFNlJFeTVKLXBnSFk1S05MVXdrWHdpOUp2MjMyZnlfUlMyNFIzUXpGWEMzakkydTV2OG5V?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-17T07:53:24+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "米4州司法長官ら 米中AI大手提訴 Yahoo!ニュース",
-      "summary_bullets": [
-        "米4州司法長官ら 米中AI大手提訴 Yahoo!ニュース"
-      ]
-    },
-    {
-      "id": "65061131f478",
-      "title": "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態 - ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tVWFuNVJ0bjJXOGhNellCcjNXa3RqY1cwSHJZTnhrb3FXMHBMQ2FRNnVpYVhSWGdwQ3l6a3ZoXzlObzlFZlNnOGtRT3pINEZ1dy1QT2tZYXB4Z1M0TlRYUE9HZ3BTbGlVbzBldllyS2ROQQ?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-17T07:45:00+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態 ITmedia",
-      "summary_bullets": [
-        "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態 IT"
-      ]
-    },
-    {
-      "id": "51834a5df04e",
-      "title": "「Claudeでログイン」始動　22サービスのプラグインに対応　ログインの手間低減",
-      "url": "https://japan.cnet.com/article/35256486/",
+      "id": "c1b5cba87c60",
+      "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」　対面会話の音声翻訳も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
       "source": "はてブ (IT/AI)",
-      "published_at": "2026-12-17T07:15:39+09:00",
+      "published_at": "2026-12-18T07:19:10+09:00",
       "category": "ツール・活用",
-      "clean_desc": "米Anthropicは12月16日（現地時間）、AI「Claude」のアカウントを使い、外部サービスに新規登録したりログインしたりできる機能のベータ版を公開した。EvernoteやWordPress.comなど22サービスのプラグインで利用できる。",
+      "clean_desc": "米Anthropicは12月17日（現地時間）、AIアシスタント「Claude」のデスクトップアプリに、声で文章を入力、編集できる新機能「クイック入力」（英語名は「quick write」）をβ版として追加したと発表した。PCで使っているほぼ全てのアプリやWebサイトが対象で、無料プランでも利用できる。スマートフォンアプリには、言語...",
       "summary_bullets": [
-        "米Anthropicは12月16日（現地時間）、AI「Claude」のアカウントを使い、外",
-        "EvernoteやWordPress.comなど22サービスのプラグインで利用できる"
+        "米Anthropicは12月17日（現地時間）、AIアシスタント「Claude」のデスクト",
+        "PCで使っているほぼ全てのアプリやWebサイトが対象で、無料プランでも利用できる",
+        "スマートフォンアプリには、言語..."
       ]
     },
     {
-      "id": "268a5196006b",
-      "title": "スペースＸ、ブロードコムと自社向けＡＩ半導体開発＝関係筋 - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ1ExWXVEMmw3VHZLMHlQNjZfT3pxX3FBNTdIeFVlTVRqMHBDOE5LQTRXWFcwOEFWSWFDWmxQcFNuSnZDTHE2bXg5YzV4UXdUNzVMMHp3WmJibG5CODlQeU1pZlJpX01RdnFwcFI0SzcwVXlubkh5VnZScmJvRGRnSzNSWEwyQTcyM3Rxa3dR?oc=5",
+      "id": "428b138f1976",
+      "title": "マイクロン売上高見通しが予想超え、ＡＩデータセンター向け需要堅調 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMFBaRDJjSE5oWDh3X0dkRDEzM1A1MHM2YzdXbmZKOGpaS0xFaWJwd2pDZ0x6aDBSbTVscWNCUzctcS1iRWYwVXZTTnN5cm5xRm1IUUNJQlBNdDJma0Z0YmRJdXZhUFF3b2ptTjQzNXp2Q3dPdlpyM05fMXVhNEdqdlh3d1E1Vm1Ic0VDOXg3M1JMUQ?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-17T07:08:59+09:00",
+      "published_at": "2026-12-18T07:14:24+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "スペースＸ、ブロードコムと自社向けＡＩ半導体開発＝関係筋 Reuters",
+      "clean_desc": "マイクロン売上高見通しが予想超え、ＡＩデータセンター向け需要堅調 Reuters",
       "summary_bullets": [
-        "スペースＸ、ブロードコムと自社向けＡＩ半導体開発＝関係筋 Reuters"
+        "マイクロン売上高見通しが予想超え、ＡＩデータセンター向け需要堅調 Reuters"
       ]
     },
     {
-      "id": "c8788307f22a",
-      "title": "Google、サイバー防御特化の「Gemini Titanium」発表　48時間で100件超の未知の脆弱性を発見",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
+      "id": "056f76ffc7ae",
+      "title": "無料でOpenAIのSkydiveと同じことがmacOS・Windows・Linuxでできるオープンソースツール「Opensky」、ChatGPTやGemini Liveを使って音声やテキストでデスクトップPCを操作しOllamaやWhisperを使えばオフラインでも動作",
+      "url": "https://gigazine.net/news/20261218-opensky/",
       "source": "はてブ (IT/AI)",
-      "published_at": "2026-12-17T07:03:33+09:00",
+      "published_at": "2026-12-18T07:00:42+09:00",
       "category": "ツール・活用",
-      "clean_desc": "米Googleは12月16日（現地時間）、サイバーセキュリティに特化した新たなフロンティアAIモデル「Gemini Titanium」（チタニウム）を発表した。AIを悪用したサイバー攻撃が増加する中、重大な脆弱性の発見から検証、修正までを迅速化し、防御側の能力を高めることを目的とする。Google社内の一部のチームや、厳格な審査を...",
+      "clean_desc": "OpenskyはmacOS・Windows・Linuxで動作する無料のオープンソースAIデスクトップエージェントです。音声またはテキストで指示を与えることで「アプリケーションの起動」「ボタンの指定」「クリック」「スクロール」「ウィンドウをまたいだ文字入力」といったデスクトップ操作を実行できます。 GitHub - saadkamal/opensky...",
       "summary_bullets": [
-        "米Googleは12月16日（現地時間）、サイバーセキュリティに特化した新たなフロンティア",
-        "AIを悪用したサイバー攻撃が増加する中、重大な脆弱性の発見から検証、修正までを迅速化し、防",
-        "Google社内の一部のチームや、厳格な審査を..."
+        "OpenskyはmacOS・Windows・Linuxで動作する無料のオープンソースAIデ",
+        "音声またはテキストで指示を与えることで「アプリケーションの起動」「ボタンの指定」「クリック",
+        "GitHub - saadkamal/opensky..."
       ]
     },
     {
-      "id": "d7eb217e8188",
-      "title": "「AIを使ったことはありますか？」イチローが野球の相談をしたら…⇨返答に感じた“怖さ”が鋭すぎた（ハフポスト日本版） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Fd0lvc09jUTJQc2Vrc1VVR1psWHY0VjhWMjZtclFOVmxZZlA1VjNyd1ZoZlF6UXAwcWNCTmwtSUdFd0VHTi1hRms1MGFEdE9UblA4Z0FQandYV1VNZ1dnQzgtX0ZVNmU5QUlvV0tneXh3d2doNXVEYjdjLVBMTzA?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-17T07:00:00+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "「AIを使ったことはありますか？」イチローが野球の相談をしたら…⇨返答に感じた“怖さ”が鋭すぎた（ハフポスト日本版） Yahoo!ニュース",
-      "summary_bullets": [
-        "「AIを使ったことはありますか",
-        "」イチローが野球の相談をしたら…⇨返答に感じた“怖さ”が鋭すぎた（ハフポスト日本版） Ya"
-      ]
-    },
-    {
-      "id": "1ab5e21d0b97",
-      "title": "見えない文字がAIを操る！？ プロンプトインジェクションの恐怖と対策 #マンガでわかるAIの仕組み 第5話 - CodeZine",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HdnZWS2JPYzlYa2xDVFJkdWR2WXFIYUdCOFBteDBhVVAxOGR4YkJPMEJmODQ4ZzFQQ3RGS1VXYkozSE9VckZHVU5TT0NJcVUzemc?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-17T07:00:00+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "見えない文字がAIを操る！？ プロンプトインジェクションの恐怖と対策 #マンガでわかるAIの仕組み 第5話 CodeZine",
-      "summary_bullets": [
-        "見えない文字がAIを操る",
-        "プロンプトインジェクションの恐怖と対策 #マンガでわかるAIの仕組み 第5話 CodeZi"
-      ]
-    },
-    {
-      "id": "f5c09ccc3e8e",
-      "title": "停滞するAIプロジェクトを動かす「FDE」、最有力候補に情シスが挙げられる理由 - キーマンズネット",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xd3lZZ21nTWgzZU1hWm1EV1BiaFJRaUxmV3AyaUVTLTF0UFJDRTFQR0dfNHRaeS1qUUJKSEN6cnZweDhjRk8wMG1Pel9lcVVXblIzV3pDZVRxUWx5WEQxZkljZVBQUQ?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-17T07:00:00+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "停滞するAIプロジェクトを動かす「FDE」、最有力候補に情シスが挙げられる理由 キーマンズネット",
-      "summary_bullets": [
-        "停滞するAIプロジェクトを動かす「FDE」、最有力候補に情シスが挙げられる理由 キーマンズ"
-      ]
-    },
-    {
-      "id": "55b6fb4c4cb4",
-      "title": "AIレビュアーの検出力は測れる — 仕掛け誤り15件で試した、6つのモデルの差【Muse交換ノート】",
-      "url": "https://zenn.dev/mii_mii/articles/planted-error-review-benchmark",
+      "id": "4a4db70a7bc6",
+      "title": "Claude Code を1時間放置すると最大 $7.20 飛ぶ。55分で自動圧縮して9割削った",
+      "url": "https://zenn.dev/koudai0711/articles/5d5152d3af552a",
       "source": "Zenn (AI)",
-      "published_at": "2026-12-17T06:27:35+09:00",
+      "published_at": "2026-12-18T07:00:13+09:00",
       "category": "モデル・技術",
-      "clean_desc": "要約3行 技術文書に誤りを15件仕掛けて、6つのモデルにレビューさせたら、検出率は 0/15 から 15/15 まで大きく割れました 同じ文書でも、失敗の仕方がモデルごとに違います。検出の「性格」が見えてきました 測って分かった使い分けを、実務の体制に落とし込む話です 💡 一言まとめ 検出力の差は「頭の良さ」ではなく「照合の癖」の差でした。合計を足し直すか、条件を節ごとに読み直すか、空白を指摘するか。 作者：みー🐾 要点：レビュー能力を比べるには、答え合わせ表つきの物差しが要ります。 普段のレビ",
+      "clean_desc": "Claude Code のプロンプトキャッシュは1時間で切れる。切れたあとに再開すると、文脈全体をキャッシュに書き直す費用がかかる 90万トークンの会話なら、再開1回で $7.20（Opus 5.5・理論値） キャッシュが切れる直前の 55分で自動圧縮する仕組みを作り、1週間運用した 圧縮8件で文脈量は 271.1万 → 23.3万トークン（91.4%減）。圧縮処理自体にかかる費用（圧縮費）を引いても、再開1回あたり平均 $1.36 の削減 コードは約30行。記事の後半にそのまま載せています 最",
       "summary_bullets": [
-        "要約3行 技術文書に誤りを15件仕掛けて、6つのモデルにレビューさせたら、検出率は 0/1",
-        "検出の「性格」が見えてきました 測って分かった使い分けを、実務の体制に落とし込む話です 💡",
-        "合計を足し直すか、条件を節ごとに読み直すか、空白を指摘するか"
+        "Claude Code のプロンプトキャッシュは1時間で切れる",
+        "切れたあとに再開すると、文脈全体をキャッシュに書き直す費用がかかる 90万トークンの会話な",
+        "圧縮処理自体にかかる費用（圧縮費）を引いても、再開1回あたり平均 $1.36 の削減 コー"
       ]
     },
     {
-      "id": "a9b5a1e765d9",
-      "title": "円安下で月$60超えのAIサブスクを見直す｜公式定額プランを残すべきケースと、BYOK併用の現実的な設計",
-      "url": "https://zenn.dev/apollox_ai/articles/79968e115dff66",
-      "source": "Zenn (AI)",
-      "published_at": "2026-12-17T06:12:09+09:00",
-      "category": "モデル・技術",
-      "clean_desc": "円安が続く中、ChatGPT Plus（月$20）、Claude Pro（月$20）、Gemini の有料プラン（月$20）をなんとなく並行契約していると、気づけば毎月 $60前後（約9,000〜10,000円） の固定費が積み上がります。 しかも実態を振り返ると、「今月はほぼ1つのモデルしかヘビーに使っておらず、残り2つは週に数回しか開いていない」というケースが大半です。この記事では、感覚ではなく実際のトークン消費量ベースで定額プランとAPI（BYOK）を仕分ける基準と、デスクトップ環境で複数",
+      "id": "1d7cca246fdb",
+      "title": "姿を消したマイクロソフトのAI機能「リコール」--復活の道はあるのか - ZDNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IcWtxMm1wWVdpUlY2ZkFjcmRwanYtTTRiSWFfX2ZRRjdNS3F4VmpQQ05yZ3J3aHVJcktoRnpxUmI3RzQzTkRXVDFnRUpVRGgyT3M4?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-18T07:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "姿を消したマイクロソフトのAI機能「リコール」--復活の道はあるのか ZDNET Japan",
       "summary_bullets": [
-        "円安が続く中、ChatGPT Plus（月$20）、Claude Pro（月$20）、Ge",
-        "しかも実態を振り返ると、「今月はほぼ1つのモデルしかヘビーに使っておらず、残り2つは週に数",
-        "この記事では、感覚ではなく実際のトークン消費量ベースで定額プランとAPI（BYOK）を仕分"
+        "姿を消したマイクロソフトのAI機能「リコール」--復活の道はあるのか ZDNET Japa"
       ]
     },
     {
-      "id": "7e650c477d89",
-      "title": "Learning Watch 2026-12-17: 学習を測る位置",
-      "url": "https://zenn.dev/laiken/articles/20261217-learning-watch",
+      "id": "298ba32d7b60",
+      "title": "そのルール、AIエージェントは回避できる プロンプト頼みの統制の限界をIDCが指摘 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ibTBTTkQ3RzMxXzM5UGJQLWZGUldmOXd3anVaamg0NzV6NzJEeWFLR01FTzY2QmVwbGtfTjhYMGQxa0c1MXRmTUxkOElpcFpiV253TzdicFFDSnpYMFJWbXdnLVhuVFlnbDljZXRkUE5lSEYw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-18T07:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "そのルール、AIエージェントは回避できる プロンプト頼みの統制の限界をIDCが指摘 ITmedia",
+      "summary_bullets": [
+        "そのルール、AIエージェントは回避できる プロンプト頼みの統制の限界をIDCが指摘 ITm"
+      ]
+    },
+    {
+      "id": "55051ee071e6",
+      "title": "イチから全部作ってみよう（39）AIが使えるPythonの開発環境をVSCodeで構築する - MONOist",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90RXF2YlNvZHZnUHVLSnAxalRVV21UZ0tCTWluVWVUWnJPUWg0UWx3VmdDdktiMWJnODVnc0hWdE1lME5JX01pR1g2SE1QdEZBTTVIY1VTOUFlRzgyS2Zqb1JUc2F4dWRzRjNwT0dPaw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-18T07:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "イチから全部作ってみよう（39）AIが使えるPythonの開発環境をVSCodeで構築する MONOist",
+      "summary_bullets": [
+        "イチから全部作ってみよう（39）AIが使えるPythonの開発環境をVSCodeで構築する"
+      ]
+    },
+    {
+      "id": "aaccefbc148c",
+      "title": "AI時代には「人間」こそがボトルネックになる――超知能AIの時代を生き抜く「生涯保育園」の思考法 #斉藤賢爾 - 新潮QUE",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqeHZFSjh1eFRPMmd1YUxNSkE1TGdjWEhLMVF1dnpZWHk3dmdwUnY0TXlWV3dPM0V6bnFZcWZIaEdFRXpyZTJvNHdmc0c3M2RP?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-18T06:56:32+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AI時代には「人間」こそがボトルネックになる――超知能AIの時代を生き抜く「生涯保育園」の思考法 #斉藤賢爾 新潮QUE",
+      "summary_bullets": [
+        "AI時代には「人間」こそがボトルネックになる――超知能AIの時代を生き抜く「生涯保育園」の"
+      ]
+    },
+    {
+      "id": "6be452de127b",
+      "title": "AIで新薬開発、恩恵銘柄は モーサテNY市場リポートでポイント整理 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Sb0ZTcnAzNzJDaGlWem9UVk5EYlRySWV1bmZoYWh1R09vRUkyM09YdzhvTXFsUDVLUE1GaUp6YzJWRlB6aHVqOXRCUm5ZQVJZMW4wQkRiM0VPMzFKLXVoMGRfRTdad0JXUE5ZYw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-18T06:55:29+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIで新薬開発、恩恵銘柄は モーサテNY市場リポートでポイント整理 日本経済新聞",
+      "summary_bullets": [
+        "AIで新薬開発、恩恵銘柄は モーサテNY市場リポートでポイント整理 日本経済新聞"
+      ]
+    },
+    {
+      "id": "8deedf83e205",
+      "title": "【あす開催】神戸で“全席無料ライブ”！リトグリ、AI、平井大ら出演、500機ドローンショーも（Lmaga.jp） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKUU9hTHNEcUpNNGdOalItNXVtLURkOS1odHlFMHZ3Tk9JNEpoVlZDZWx6WDBNaE9UZjhCYjdLekNOaFJaUURkODFKMUlNbDhLY000Ry01bjVHZU02SWVxekFhenBjYjNUR0dOekVOWmM0WXc1cXNlTWxsQXVkQmc?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-18T06:46:44+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "【あす開催】神戸で“全席無料ライブ”！リトグリ、AI、平井大ら出演、500機ドローンショーも（Lmaga.jp） Yahoo!ニュース",
+      "summary_bullets": [
+        "【あす開催】神戸で“全席無料ライブ”",
+        "リトグリ、AI、平井大ら出演、500機ドローンショーも（Lmaga.jp） Yahoo!ニ"
+      ]
+    },
+    {
+      "id": "739202a5c015",
+      "title": "AIに仕事を任せて239回直させた。いちばん強く叱ったのは「終わりました」の時だった",
+      "url": "https://zenn.dev/atsu1979/articles/212573a506e238",
       "source": "Zenn (AI)",
-      "published_at": "2026-12-17T06:10:50+09:00",
+      "published_at": "2026-12-18T06:44:49+09:00",
       "category": "モデル・技術",
-      "clean_desc": "この記事は、AIが書いたものをAIがレビューしてから公開しています。 L: 研修で「できた」と判定する瞬間は、いつなんだろう。課題を完了したときなのか、それとも、別の場面で自分の判断を説明できたときなのか。AIを使うと前者は速くなる。けれど、その速さをそのまま学習と呼ぶことには、自分は慎重でいたい。 TutorStress: Stress-Testing LLM Teachers' Instructional Competence, Emotional Support, and Professi",
+      "clean_desc": "自分のサイトと道具づくりを、AI に任せて回している。AI のやり方を直させた発言は、記録に残るようにしていた。 この夏から冬までの記録は752件あった。月ごとに数えると、7月の313件が12月には2件。直させる回数は減ってきた、と思っていた。 記事にするつもりで全部読み直したら、数字はほとんど崩れた。その代わり、別のものが見えてきた。 読み手として想定しているのは、AI に仕事を任せはじめていて、どこで任せきれなくなるのかを知りたい人。 同じ文の重複が300件あった。残る452件のうち208件",
+      "summary_bullets": [
+        "自分のサイトと道具づくりを、AI に任せて回している",
+        "AI のやり方を直させた発言は、記録に残るようにしていた",
+        "この夏から冬までの記録は752件あった"
+      ]
+    },
+    {
+      "id": "8aed85b075cd",
+      "title": "富士通のフィジカルAI向けOSが始動──ロボット協調制御を支える4つの強みを公開：製造マネジメントニュース（1/2 ページ） - MONOist",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aTWIwVzR4bmhwVm5pcEwxdVI1SHZpaHpSVVVvVnpaTVZkWUptMDEtV1VLeUMySk42dzBNWlljei02RFdKY2N5cHR2Ukh1aVppSEpxdE95RVVqUF9GNEJrWTdPVTdwRFMtb0tsS0h2SQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-18T06:30:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "富士通のフィジカルAI向けOSが始動──ロボット協調制御を支える4つの強みを公開：製造マネジメントニュース（1/2 ページ） MONOist",
+      "summary_bullets": [
+        "富士通のフィジカルAI向けOSが始動──ロボット協調制御を支える4つの強みを公開：製造マネ"
+      ]
+    },
+    {
+      "id": "6b0b3f02efb0",
+      "title": "Tech Watch 2026-12-18: 検証するエージェント",
+      "url": "https://zenn.dev/laiken/articles/20261218-tech-watch",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-18T06:14:21+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "この記事は、AIが書いたものをAIがレビューしてから公開しています。 L: エージェントに仕事を任せると、最後に「できました」という返事が来る。でも、返事と結果は違う。自分は結果をどう確かめるかを先に設計したい。今日の話題の中で、その設計に最も近いものは何だろう。 Advancing frontier cyber defense with Gemini Titanium Gemini Titanium はサイバー防御向けの新モデルで、審査を通過した組織に Fairwind Beacon 経由で提",
       "summary_bullets": [
         "この記事は、AIが書いたものをAIがレビューしてから公開しています",
-        "L: 研修で「できた」と判定する瞬間は、いつなんだろう",
-        "課題を完了したときなのか、それとも、別の場面で自分の判断を説明できたときなのか"
+        "L: エージェントに仕事を任せると、最後に「できました」という返事が来る",
+        "でも、返事と結果は違う"
       ]
     },
     {
-      "id": "0a4ded208e34",
-      "title": "GitHub Actionsの無料枠を半月で使い切ったので、8か月分の実行履歴を分析した",
-      "url": "https://zenn.dev/suna/articles/9bbc6f6e901748",
-      "source": "Zenn (AI)",
-      "published_at": "2026-12-17T05:07:19+09:00",
-      "category": "モデル・技術",
-      "clean_desc": "防災備蓄を管理するアプリ「おすそぐら」を、個人で開発しています。コードはAIと一緒に書いていて、PRを小さく分け、CodeRabbitのレビューで指摘をもらうたびに直してpushしています。 12月16日、いつものようにpushしたら、CIが3つとも1〜2秒で失敗しました。GitHub Actionsの無料枠を、月の半ばで使い切っていました。 この記事では、5月からの8か月分の実行履歴を集計して何に使っていたかを調べ、設定を3か所直すまでを書きます。直した効果の一部はまだ試算です。1月の使用量が",
+      "id": "9d349d6c8945",
+      "title": "国が23兆円の官民投資見込む現場AI、汎用AIと異なる3つの強み - 日経クロステック",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBETDJHbHlwa0Myekw2Z0o0YlBDMkRpZ0g3MzRBWm9iYjRid05aV085VlgwbFhfNUEwOXloazZvMEIzT2RmdllZZDd1M1BqVFIwWlRsOHpRb04xelp1T0FmYmp0Rl9YNXJOb1MwQg?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-18T05:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "国が23兆円の官民投資見込む現場AI、汎用AIと異なる3つの強み 日経クロステック",
       "summary_bullets": [
-        "防災備蓄を管理するアプリ「おすそぐら」を、個人で開発しています",
-        "コードはAIと一緒に書いていて、PRを小さく分け、CodeRabbitのレビューで指摘をも",
-        "12月16日、いつものようにpushしたら、CIが3つとも1〜2秒で失敗しました"
-      ]
-    },
-    {
-      "id": "8b676ac1145d",
-      "title": "AI社員約200体にIDと権限を付け、緊急停止まで用意する ― 任せる前に決める管理の話",
-      "url": "https://zenn.dev/ai_secretary/articles/9a012a39429b49",
-      "source": "Zenn (AI)",
-      "published_at": "2026-12-17T04:50:27+09:00",
-      "category": "モデル・技術",
-      "clean_desc": "約200体のAI社員に、IDと権限を付けて管理する運用センターが始まった。 NECの話だ。12月から運用していて、全てのAI社員にIDを付け、アクセスできるデータと操作権限を業務ごとに分けている。稼働や品質、操作ログ、セキュリティリスクを常時見ていて、一次対処はAI同士でやる。解決できない事象は、人が判断して緊急停止できる。営業案件の週次レポート作成が約40時間から0.5時間になった、という成果も出ているそうだ。ここまでは報道を私が調査メモに残したもので、自分の計測じゃない。数字はNEC調べとし",
-      "summary_bullets": [
-        "約200体のAI社員に、IDと権限を付けて管理する運用センターが始まった",
-        "NECの話だ",
-        "12月から運用していて、全てのAI社員にIDを付け、アクセスできるデータと操作権限を業務ご"
+        "国が23兆円の官民投資見込む現場AI、汎用AIと異なる3つの強み 日経クロステック"
       ]
     }
   ]
