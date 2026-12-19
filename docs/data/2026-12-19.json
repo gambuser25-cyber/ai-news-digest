@@ -1,0 +1,388 @@
+{
+  "updated_at": "2026-12-19 09:43 JST",
+  "date": "2026年12月19日",
+  "headline_summary": "忙しい朝の30秒チェック！主要メディアやエンジニアコミュニティから最新のAI動向・技術アップデートを厳選してお届けします。",
+  "total_count": 30,
+  "categories": [
+    "すべて",
+    "ビジネス・動向",
+    "モデル・技術",
+    "ツール・活用"
+  ],
+  "articles": [
+    {
+      "id": "4b5ace15f565",
+      "title": "AIレビューの指摘はどこまで正しいか: OSS翻訳PRでCodeRabbitにキー不一致を拾われた話",
+      "url": "https://qiita.com/YUK_KND/items/e9eb4a53667308b9e0b9",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-19T09:37:30+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "メンテナーの一言から始まった ある日、PRの見回りをしていたら、メンテナーから短いコメントが来ていました。 「please check Coderabbit recommendations.（CodeRabbitの指摘を確認して）」 対象は、BluditというCMSの日本...",
+      "summary_bullets": [
+        "メンテナーの一言から始まった ある日、PRの見回りをしていたら、メンテナーから短いコメント",
+        "「please check Coderabbit recommendations.（Cod"
+      ]
+    },
+    {
+      "id": "86596946e546",
+      "title": "HappyWan API vs HappyWan Beta API（2026年12月）：損益分岐点・45秒動画3強円建て比較・非同期Webhook設計",
+      "url": "https://qiita.com/beatapi/items/aad94ba77af89d28b102",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-19T09:35:55+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "HappyWan API（秒課金 happywan）と定額版 HappyWan Beta API（happywan-beta）はいずれもBeatAPIの共通エンドポイント POST https://api.beatapi.io/v1/videos/tasks で4〜45秒...",
+      "summary_bullets": [
+        "HappyWan API（秒課金 happywan）と定額版 HappyWan Beta "
+      ]
+    },
+    {
+      "id": "6c383543f81c",
+      "title": "「史上最大のコンピューター基盤の刷新」が始まった Anthropicが新言語を公開 - 株式会社エクサウィザーズ",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GZUlGWG5RVUZHT3dfS2dIRnJfcXZIY05OY0JNeGVlVVVudGlaY21TRjdiMTN5RUNvZkxDbkhucjU0ZU5yQzZtMjdKRnpkcTBJYzRYVUFsZHJSSmNTZTVueEFDUGdOUQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-19T09:32:55+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "「史上最大のコンピューター基盤の刷新」が始まった Anthropicが新言語を公開 株式会社エクサウィザーズ",
+      "summary_bullets": [
+        "「史上最大のコンピューター基盤の刷新」が始まった Anthropicが新言語を公開 株式会"
+      ]
+    },
+    {
+      "id": "0b8d84cd92d9",
+      "title": "Claude Code が出すコマンドは、スクリプトに置かせて `bash` の1行だけ打つ",
+      "url": "https://qiita.com/yuuki4135/items/8dc5d8959ee46fce59fb",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-19T09:20:27+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "はじめに Claude Code と作業していると、「このコマンドをターミナルに貼ってください」と頼まれる場面があります。秘密の値を扱う所や、自分のアカウントでしかできない所です。 何行もあるコマンドを貼ったら、コマンドは正しいのに3通りに壊れ、最後には API トークン...",
+      "summary_bullets": [
+        "はじめに Claude Code と作業していると、「このコマンドをターミナルに貼ってくだ",
+        "秘密の値を扱う所や、自分のアカウントでしかできない所です",
+        "何行もあるコマンドを貼ったら、コマンドは正しいのに3通りに壊れ、最後には API トークン"
+      ]
+    },
+    {
+      "id": "b4c4d850da0b",
+      "title": "Googleが高速で低コストの新AIモデル「Gemini Helium」発表、前モデルHydrogenと同等の知能で出力トークン4割減 - テクノエッジ TechnoEdge",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3cVNkc05pTnNjMTBscThTWE9fTHpZNWJ6aUxZaXkyRzNjRi1uVjFQT05sUEoyWmt3N215TUNfN0RGOXJxVlZLVndQS3Q2T3U0Z1FfcWxUSkdJYTBXUHFqYXRMRHFLM0E?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-19T09:07:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "Googleが高速で低コストの新AIモデル「Gemini Helium」発表、前モデルHydrogenと同等の知能で出力トークン4割減 テクノエッジ TechnoEdge",
+      "summary_bullets": [
+        "Googleが高速で低コストの新AIモデル「Gemini Helium」発表、前モデルHy"
+      ]
+    },
+    {
+      "id": "6e26105d98d2",
+      "title": "「学校で生徒にAIを使わせる国」の共通点は“出来合いの答えを提示させない”…では、敢えて“禁じていること”とは（デイリー新潮） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jQjJ2WDRYVGM2N3J1YzRKSWNtYnlDRnh5TUFhWFAzMTAyVTY3WVp5Z3lWN2MwSkFNWV9PR3FFS1JFa1p4dm52TjR3MHdGNUtIUmRaNlFTQ0gyQ21maTVFVUhpR05FMVRsUmI3cmdZNVlyUFNURVVEUGFyRWotVGM?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-19T09:03:07+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "「学校で生徒にAIを使わせる国」の共通点は“出来合いの答えを提示させない”…では、敢えて“禁じていること”とは（デイリー新潮） Yahoo!ニュース",
+      "summary_bullets": [
+        "「学校で生徒にAIを使わせる国」の共通点は“出来合いの答えを提示させない”…では、敢えて“"
+      ]
+    },
+    {
+      "id": "b7d14488bb79",
+      "title": "AIがアプリとデバイスの壁を超えていく 音声操作と「スマホ以降」の世界 - Impress Watch",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ld3M0Qk9ZV2NmM0lRTkdFWHhhdlc3ZHpLSGpSbWZUd21GekFuZUFQdHZxb3FQT1lUb2M1TzE5WDdha0pFRTg1REdZam1wYzlRODA0N3Vvb3BHTXJZMTF1YjVQYTVvZ2JMcXdDWnhhaUR6VTA?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-19T09:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIがアプリとデバイスの壁を超えていく 音声操作と「スマホ以降」の世界 Impress Watch",
+      "summary_bullets": [
+        "AIがアプリとデバイスの壁を超えていく 音声操作と「スマホ以降」の世界 Impress W"
+      ]
+    },
+    {
+      "id": "016ba4ec4e54",
+      "title": "Gemini Helium徹底解説！出力トークン40%減でHydrogenを置き換える新モデルと海外の反応",
+      "url": "https://qiita.com/mikaka/items/1af857462671c2233e45",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-19T08:49:35+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "2026年12月18日（米国時間）、Googleは新しい軽量・高速AIモデル「Gemini Helium」（モデルID: gemini-helium）を発表し、同日からGemini APIやGoogle AI Studio、Geminiアプリなどで一般提供を開始しました。...",
+      "summary_bullets": [
+        "2026年12月18日（米国時間）、Googleは新しい軽量・高速AIモデル「Gemini",
+        "..."
+      ]
+    },
+    {
+      "id": "ec90878de50f",
+      "title": "休暇中の社員名義で「Slack」に投稿 AIエージェントの“暴走”3事例（TechTargetジャパン） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zczNzNmQtSDBFM3I0STkwbVY1anRYY1hET293UXN5SEpaNklscVR6OTlPbEJ0T25PUmpZUDE5a2ZQT181UjhDRUdtTkk5MU9ZUjhOU0U3WkZ6bmJXRVUwOTBjVjl0YkRFaGduU0tjcUMxWWhGMC1hUmJhU2Vud0U?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-19T08:25:34+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "休暇中の社員名義で「Slack」に投稿 AIエージェントの“暴走”3事例（TechTargetジャパン） Yahoo!ニュース",
+      "summary_bullets": [
+        "休暇中の社員名義で「Slack」に投稿 AIエージェントの“暴走”3事例（TechTarg"
+      ]
+    },
+    {
+      "id": "1e5a0a5b8807",
+      "title": "「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金据え置きで速く・賢く／「Gemini エージェント」では既定モデルに",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2166278.html",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-19T08:15:29+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "",
+      "summary_bullets": [
+        "「Hydrogen」からわずか5週間、Googleが後継「Gemini Heli"
+      ]
+    },
+    {
+      "id": "b4872bc809b1",
+      "title": "豪・アルバニージー首相がG20で訴えたAIを利用したサイバー攻撃への対策―先端AIによる防御（佐藤仁） - エキスパート - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb3NiOTlHZE5FcWdNMHZNbG8wNHlNdU8wVFl5Y3NfVnRxck5ma2FybWNvNm5URi0wTmlBZDlhMXJuaVZCdmpvbkI0ZWliUFhMaHM3U0J2UXkzM3IybnEteDBuWDhFWklPM1FZdXQtX09pbktyYlNZWGV4QTlHallMenRGVFR2c3Zk?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-19T08:00:59+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "豪・アルバニージー首相がG20で訴えたAIを利用したサイバー攻撃への対策―先端AIによる防御（佐藤仁） - エキスパート Yahoo!ニュース",
+      "summary_bullets": [
+        "豪・アルバニージー首相がG20で訴えたAIを利用したサイバー攻撃への対策―先端AIによる防"
+      ]
+    },
+    {
+      "id": "c084bcee92a7",
+      "title": "「ルーター2台が不要だった」「エンジニア不要論は昔話」 AI時代に変わるIT現場の常識：今週の「＠IT」よく読まれた記事“10選” - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jeW1LTnlwNHN2OFQzaVBKNnZUMmdYWUloQ3J3ekZoQVFFVXpubUdUMnd3bGpQN0J2YVBnQXRQNXJtVDdZaDJGR09uQll4S2pWdUlfRHM1SGllYnY3eHZCTkd6ck82NE1Na0hRN25YbXpJZw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-19T08:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "「ルーター2台が不要だった」「エンジニア不要論は昔話」 AI時代に変わるIT現場の常識：今週の「＠IT」よく読まれた記事“10選” ITmedia",
+      "summary_bullets": [
+        "「ルーター2台が不要だった」「エンジニア不要論は昔話」 AI時代に変わるIT現場の常識：今"
+      ]
+    },
+    {
+      "id": "51a4f8caf65b",
+      "title": "相次ぐAIによる超難問の証明 「ABC予想」をNewtonで読む [AIの時代] - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MaE1zUlUtRW9nMEdOdUZKZVNyRFJDaGswNGVNXzc1WlREa09JYUFLVUluS1RrQzRxejNMNkxlREZ0OVVzZ3B4ZkIwMllVQXl3YVRKSVRucWVuMndudm1EMW4yU09nQ3M?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-19T07:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "相次ぐAIによる超難問の証明 「ABC予想」をNewtonで読む [AIの時代] 朝日新聞",
+      "summary_bullets": [
+        "相次ぐAIによる超難問の証明 「ABC予想」をNewtonで読む [AIの時代] 朝日新聞"
+      ]
+    },
+    {
+      "id": "3c82d2884089",
+      "title": "AIブームを支える中国バイブコーディングの中心地 - WIRED.jp",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY1VuTkdoVktONDdNWVl1SEpMc0I4cEJkenJRT20wWW15TmptTFJPR1ZFT0RjSjY2RDZYYzFzbm01VC00R3NsU0VsQ2pFWjgtUGdmbE0yY29xak05SDBBRW53LUlSYUt0WnJPd3ZjRlpTMlpTZC1mMU5Ed3p2Ym9pRm9XTHkwSTJFRmNJcEVNR3J3NnRm?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-19T07:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIブームを支える中国バイブコーディングの中心地 WIRED.jp",
+      "summary_bullets": [
+        "AIブームを支える中国バイブコーディングの中心地 WIRED.jp"
+      ]
+    },
+    {
+      "id": "7cb24fa50ba6",
+      "title": "今週の【早わかり株式市況】反発、AI・半導体関連が買われ6万円台回復 - 株探",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1paVhBYjI5ZV9QTDhLUXpmb3RLeVZKTUR6MlhvOEl2OG93TmljVFlEV3h4QXM0X245Ym91aEFvc2JyRGJ4SFZzQXJ1cUhVZWlzR2Y4SWpjeVNnMmI1RXZBXw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-19T06:40:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "今週の【早わかり株式市況】反発、AI・半導体関連が買われ6万円台回復 株探",
+      "summary_bullets": [
+        "今週の【早わかり株式市況】反発、AI・半導体関連が買われ6万円台回復 株探"
+      ]
+    },
+    {
+      "id": "9bf178b90b61",
+      "title": "【今週読まれた記事】AI時代のセキュリティ“量子”にかける期待と展望 - 株探",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wTlRnUllkMjdvaFZMMGQzMWhqRElRRG9tOFl6WVhtRUJBNG95RmpMRnVac0ljVGtjTmFhZHM2cGFEN1IzQ3hSUWN5Y2xBMm1zamJwc2tsS1A1X2ZFVk96Qg?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-19T06:30:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "【今週読まれた記事】AI時代のセキュリティ“量子”にかける期待と展望 株探",
+      "summary_bullets": [
+        "【今週読まれた記事】AI時代のセキュリティ“量子”にかける期待と展望 株探"
+      ]
+    },
+    {
+      "id": "29e7caeb132c",
+      "title": "AWSがクラウド投資を拡大、サウジアラビアはAIの本格導入へ移行と幹部が認める - アラブニュース",
+      "url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxNcHVHRHFHNzRxME5pbEtWY2h5YVk4Skc1RVdCOWF3M1BoT0JCbWFuc2JUSVJrRHBuaDB5VFM2VmZGMEpMc2p6VE54UkM4X3k1clJYT0hyZ2EtNjI2MzBsU3pKa0RXYTdPRVNsUFhXUEJjcC1CNzBWQ2JyQXo4ckt0dEdOOTR2OHlGS0puQk5iWFl3Z0NTczBkVGhGODZuenp1X3k3SUhaeWJfQ1JfODE4YWVhRk1MY1k0NVkwN09GTEJPQW1nOG13RmZwa2dwSjBoTTlTRWNuVlc0UlNRRzhZNWJnQmQ5OUxXbWE1cFUzS2xkczQzXy1TWW5uQmhOYUNtT3ljWElTUnkyeE1sY21CQW9pUW9QTm8yYXNRczhmR2s1RUREMEowWE1yNkZaWlF0M1RUU1F0MzBDblp5Mk5jdy1Dci1uVkE2WXowa3lYd3JJR28xcW44SjhlVDlhanE1TkxLVmpzLWx3UXBZLW5XQUJtMjNWRnVIaV9FTi1Fajh1RGxXenF1ZmFzNlNvNWJKYXQtOTNISV9uRjYxcDBKbW9NWkM0SlFNLVN3SEwzeFFEc01nU0ZQU3F1REZCWFJTQm1iWXFLN1JFeWF0X3hURzlpLTZ4VDltcEt6UV9rYlVDNDV5d3c?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-19T06:26:45+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AWSがクラウド投資を拡大、サウジアラビアはAIの本格導入へ移行と幹部が認める アラブニュース",
+      "summary_bullets": [
+        "AWSがクラウド投資を拡大、サウジアラビアはAIの本格導入へ移行と幹部が認める アラブニュ"
+      ]
+    },
+    {
+      "id": "54ef7d0f309c",
+      "title": "フィジカルAIのユーザー企業主導によるコンソーシアムの立ち上げへ - Deloitte",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNzJ2Q1NZMFFZVFJ6empsLXB2OUJnLXY1WVlpcEk2ZTdTQ24xb3ZONHNGME1vVVNCRU1GUldxTkNVZm0tTXlSeXZmM19ENEQxaUZyS1hDZHdYb3RsOWphTDd2QnF0VXNjZzM1M3c1V0VNNVRHbjQwaXItZnMyT1FXSG04MXhMeDFaZl9ucVVkdw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-19T06:06:27+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "フィジカルAIのユーザー企業主導によるコンソーシアムの立ち上げへ Deloitte",
+      "summary_bullets": [
+        "フィジカルAIのユーザー企業主導によるコンソーシアムの立ち上げへ Deloitte"
+      ]
+    },
+    {
+      "id": "97524803cc98",
+      "title": "AIエージェントと材料研究をする。物材機構・IBMが基盤構築 - ニュースイッチ by 日刊工業新聞社",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9SWGpaSTg1VFdGZEx1X2E4T3QwTWtTQUNhOU9JVUd5bk5EZWs4VlREZGJQcVN2M3E3S1RRWHY4d3oxZw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-19T06:01:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIエージェントと材料研究をする。物材機構・IBMが基盤構築 ニュースイッチ by 日刊工業新聞社",
+      "summary_bullets": [
+        "AIエージェントと材料研究をする",
+        "物材機構・IBMが基盤構築 ニュースイッチ by 日刊工業新聞社"
+      ]
+    },
+    {
+      "id": "a481ae69f4d9",
+      "title": "発達凸凹の子をAIで伸ばす 得意な「論理的な整理」で学習支援 [大学入学共通テスト][AIの時代] - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94c24zUlBKLTRILVM1LXlvSkNialB3SVpIMHBmMlN2eEVkanZpSW8tV18zaFNtUDI5dlh0cmtXZjlVQW9LNC1jc2RKbTFQTXZhLWZVcU5BbXhrUllCUUc4OVZCaWhDa3c?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-19T06:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "発達凸凹の子をAIで伸ばす 得意な「論理的な整理」で学習支援 [大学入学共通テスト][AIの時代] 朝日新聞",
+      "summary_bullets": [
+        "発達凸凹の子をAIで伸ばす 得意な「論理的な整理」で学習支援 [大学入学共通テスト][AI"
+      ]
+    },
+    {
+      "id": "177eb3cbe478",
+      "title": "【ターコイズS】AI予想 マイル実績が魅力のエリカエクスプレス - スポニチ競馬Web",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xcmRzbzBnZHF1QmI2bF9zckh0NFhHbkhIdjEyQlZYTUVjcS1ZWXR6Z0MydlZMXzcyNEt6N19rNFZldmEtZzR3enFWcm85LVJ4cFZ5ckVLdU14RWtUM1FPRFZxOTREbEt4THc?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-19T05:30:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "【ターコイズS】AI予想 マイル実績が魅力のエリカエクスプレス スポニチ競馬Web",
+      "summary_bullets": [
+        "【ターコイズS】AI予想 マイル実績が魅力のエリカエクスプレス スポニチ競馬Web"
+      ]
+    },
+    {
+      "id": "95508577b727",
+      "title": "27年末の日経平均7万3000円へ AIに頼らない利益成長が強み - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wTU9jVkh0SExIR2tWY1JPWVFUMlFSZmtDSXRUY3lUSWstOS1BTmlsQmg0U0pRTG52cFFwWEJ2RV92RnFrQUFQRE1jdzMxd1NGeGJjSHVWTVFBMkRzemhlWW9ETDVIMHN6MnQzZEs2M2ZZYWlvX0xXc3BJRWtFZw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-19T05:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "27年末の日経平均7万3000円へ AIに頼らない利益成長が強み 日本経済新聞",
+      "summary_bullets": [
+        "27年末の日経平均7万3000円へ AIに頼らない利益成長が強み 日本経済新聞"
+      ]
+    },
+    {
+      "id": "165834f95c99",
+      "title": "富山県、マイクロソフトとＡＩ開発へ 事務効率化へ県立大含め三者連携協定 人材育成や共同研究も - 北國新聞",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ZSmNQcUdVb3VENkc5SU1qdmUyTEZlLVdyenBITlRtcnNNbTN1dDhNWEJXX0ZfMHZSLTdqZ2wzRXc1c2R1ZXo0WnJBem9pbDl2NjB3dkhvWQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-19T05:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "富山県、マイクロソフトとＡＩ開発へ 事務効率化へ県立大含め三者連携協定 人材育成や共同研究も 北國新聞",
+      "summary_bullets": [
+        "富山県、マイクロソフトとＡＩ開発へ 事務効率化へ県立大含め三者連携協定 人材育成や共同研究"
+      ]
+    },
+    {
+      "id": "5e83d7ed28eb",
+      "title": "Introducing Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-19T01:42:33+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "Back Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Go",
+      "summary_bullets": [
+        "Back Innovation & AI See all in Innovation & "
+      ]
+    },
+    {
+      "id": "73d72573f796",
+      "title": "【参加募集】光・電子技術活用セミナー「仕事で使うAI最前線とフィジカルAIの現在地」 - 静岡県森町",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaTY0bGc0Wnd0Y2tiS1Q5M1ZYZEZGNmp4R01fcy1hRWpCRWpfZVZqWDdfTzltaEkwWFR3cF9LRDdwZDVXR2JWUlpBc0ZMeDdWNjAwNEg4Xzk1a05Rd004YkZuVXpjZ2JFMWhmMHZFbVpDUXBjVVhidUhwNlFMTjNSMjlENU9BOENQeXJYempqOUJaSWZ3OC1rVW56RjBraUlFRUV2TlpaaF9LUzQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-18T23:57:10+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "【参加募集】光・電子技術活用セミナー「仕事で使うAI最前線とフィジカルAIの現在地」 静岡県森町",
+      "summary_bullets": [
+        "【参加募集】光・電子技術活用セミナー「仕事で使うAI最前線とフィジカルAIの現在地」 静岡"
+      ]
+    },
+    {
+      "id": "6d1cdeb63fea",
+      "title": "2年間制作中のゲームを「AI製の粗悪品」扱いされた開発者の嘆きが話題に。でも問題は“見せ方”にもありそう - AUTOMATON",
+      "url": "https://automaton-media.com/articles/newsjp/20261218-485974/",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-18T22:44:05+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "2年間制作中のゲームを「AI製の粗悪品」扱いされた開発者の嘆きが話題に。でも問題は“見せ方”にもありそう Redditにて、2年間かけて開発してきたゲームを「AI slop」だと決めつけられた開発者の投稿が話題となっている。共感が寄せられる一方で、開発者の「見せ方」にも問題があると指摘する声もみられる。 海外掲示板Re...",
+      "summary_bullets": [
+        "2年間制作中のゲームを「AI製の粗悪品」扱いされた開発者の嘆きが話題に",
+        "でも問題は“見せ方”にもありそう Redditにて、2年間かけて開発してきたゲームを「AI",
+        "共感が寄せられる一方で、開発者の「見せ方」にも問題があると指摘する声もみられる"
+      ]
+    },
+    {
+      "id": "6d9848ab24cf",
+      "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
+      "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-18T22:07:33+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "こんにちは！ atama plusのtakeiです。 最近、Claude CodeのProjectsがTeamプランでも使えるようになりました[1]。2週間ほど使ってみてとても気に入り、Claude Codeでの作業はすべてProjectsに移しました。ターミナルでClaude Codeを起動することもなくなりました。もともとクラウドセッション（Claude Code on the web...",
+      "summary_bullets": [
+        "こんにちは",
+        "atama plusのtakeiです",
+        "最近、Claude CodeのProjectsがTeamプランでも使えるようになりました["
+      ]
+    },
+    {
+      "id": "28278ea67a6c",
+      "title": "工数削減の実感76.2%なのに、売上が増えたのは4.9% ― 効率化だけでは稼げない話",
+      "url": "https://zenn.dev/ai_secretary/articles/329a9e9fd9e213",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-18T21:56:12+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "AIで工数が減ったと感じた人は76.2%。でも、売上が増えたと確認できたのは4.9%だった。 メンバーズが12月3日に公表した「企業のAX実態調査2026」の数字だ。対象は従業員500人以上の大企業の経営・管理職1,003人で、調査期間は2026年10月28日から11月4日。私の計測じゃないし、個人開発者の数字でもない。そこは先に書いておく。利益が増えたと確認できたのも5.6%にとどまる。AIを入れて仕事は楽になった。でも、稼ぎのほうはほとんど動いていない。そういう結果だ。 最初にこの数字を見た",
+      "summary_bullets": [
+        "AIで工数が減ったと感じた人は76.2%",
+        "でも、売上が増えたと確認できたのは4.9%だった",
+        "メンバーズが12月3日に公表した「企業のAX実態調査2026」の数字だ"
+      ]
+    },
+    {
+      "id": "196c5a85130c",
+      "title": "AIサブスクの利用枠と料金、GPUの費用を公式情報で読む実用ガイド",
+      "url": "https://zenn.dev/nullc/books/5afd49dedc3d52",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-18T21:55:40+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "ChatGPT・Claude・Google AI の料金、利用枠、年払い、返金を、公式ページの記載と確認日つきで横並びに整理します。使い方から選ぶ手順、API・サブスク・GPU の費用の比べ方、契約前後のチェックリストも付けました。",
+      "summary_bullets": [
+        "ChatGPT・Claude・Google AI の料金、利用枠、年払い、返金を、公式ペー",
+        "使い方から選ぶ手順、API・サブスク・GPU の費用の比べ方、契約前後のチェックリストも付"
+      ]
+    },
+    {
+      "id": "e3981e7777a9",
+      "title": "5000万パラメータ未満のOCR「OpenOCRv2」を日本語混在画像で試した",
+      "url": "https://zenn.dev/matsushima_a/articles/day-079-openocrv2-japanese-ocr-test",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-18T21:55:02+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "Topdu/OpenOCRチームが2026-12-15に発表した軽量汎用OCR「OpenOCRv2」を検証した。 論文はarXiv:2612.19433(Hugging Face Daily Papersに掲載、37票)、コードはGitHubリポジトリ(Apache-2.0)、重みはYesianrohn/OpenOCRv2(同じくApache-2.0)として公開されている。 テキスト検出器(約9.4Mパラメータ)+自己回帰型認識器AR(約36.7M、高精度志向)+CTC型認識器(約22.0M、速",
+      "summary_bullets": [
+        "Topdu/OpenOCRチームが2026-12-15に発表した軽量汎用OCR「OpenO",
+        "論文はarXiv:2612.19433(Hugging Face Daily Papers",
+        "テキスト検出器(約9.4Mパラメータ)+自己回帰型認識器AR(約36.7M、高精度志向)+"
+      ]
+    }
+  ]
+}
