@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23 10:29 JST",
-  "date": "2026年12月23日",
+  "updated_at": "2026-12-24 10:35 JST",
+  "date": "2026年12月24日",
   "headline_summary": "忙しい朝の30秒チェック！主要メディアやエンジニアコミュニティから最新のAI動向・技術アップデートを厳選してお届けします。",
   "total_count": 30,
   "categories": [
@@ -11,399 +11,401 @@
   ],
   "articles": [
     {
-      "id": "7e825f6cec5d",
-      "title": "Kimi K3.2 Flash を Claude Code と OpenCode で使う",
-      "url": "https://qiita.com/folkbench/items/e0f0b46ff30c732ebc15",
+      "id": "dd859f90d37a",
+      "title": "「シニアの好み」でAIを採点する限界：コーディングエージェントを「進化耐性」で評価する提案",
+      "url": "https://qiita.com/dayaa/items/6986955e0b06a8a4eade",
       "source": "Qiita (AI)",
-      "published_at": "2026-12-23T10:23:36+09:00",
+      "published_at": "2026-12-24T10:29:15+09:00",
       "category": "モデル・技術",
-      "clean_desc": "本記事は Folkbench 公式ブログの日本語版全文転載です。原文: https://folkbench.com/ja/blog/qiita/kimi-k3-2-flash-claude-code-opencode Kimi K3.2 Flash の使い方。Kimi ...",
+      "clean_desc": "AIが書いたコードの良し悪しを, 経験を積んだ人の好みで採点しつづけるのは, そろそろ限界が近いのではないかと, 僕は思う. 「動くコード」の次に来る壁と, Senior SWE-benchの示唆 コーディングエージェントの評価は, 長らく「テストに通るか」を中心に組み立...",
       "summary_bullets": [
-        "本記事は Folkbench 公式ブログの日本語版全文転載です",
-        "原文: https://folkbench.com/ja/blog/qiita/kimi-",
-        "Kimi ..."
+        "AIが書いたコードの良し悪しを, 経験を積んだ人の好みで採点しつづけるのは, そろそろ限界"
       ]
     },
     {
-      "id": "5358259af977",
-      "title": "AIに任せたのに、なぜ毎回「進めていいですか？」と聞かれるのか",
-      "url": "https://qiita.com/chooser/items/25807103fee25dbdb8c3",
+      "id": "123bc5965872",
+      "title": "第９弾は最新AIを紹介！柴田英嗣＆森田哲矢そっくりの“AIアバター”が登場！？都市伝説専門家が厳選する、超アツい都市伝説ランキングも！ - フジテレビ",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NNjloY1FPRzl1bEh0aGZsUnlNa0VmZS02ZGE3S1B2NGNmaHN5UTNEc0J4b0Y3TU1qb0syYVYtY0xwYVRndXlDMFZieGNCQTlXZENzZEVLRkJBUG5aRHpr?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-24T10:26:52+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "第９弾は最新AIを紹介！柴田英嗣＆森田哲矢そっくりの“AIアバター”が登場！？都市伝説専門家が厳選する、超アツい都市伝説ランキングも！ フジテレビ",
+      "summary_bullets": [
+        "第９弾は最新AIを紹介",
+        "柴田英嗣＆森田哲矢そっくりの“AIアバター”が登場",
+        "都市伝説専門家が厳選する、超アツい都市伝説ランキングも"
+      ]
+    },
+    {
+      "id": "af7a4eef58ae",
+      "title": "AI支援型フォーマル検証（FV）の設計論：プロパティ自動生成と信頼性評価のトレードオフ",
+      "url": "https://qiita.com/savor-speedup-dotage/items/0b850964eaef98dbe33d",
       "source": "Qiita (AI)",
-      "published_at": "2026-12-23T10:10:01+09:00",
+      "published_at": "2026-12-24T10:25:59+09:00",
       "category": "モデル・技術",
-      "clean_desc": "この記事は AIについて思うこと Advent Calendar 2026 の 23 日目の記事です。 上原正吉（EarthLink Network Co., Ltd. 代表） AIに任せたのに、なぜ毎回「進めていいですか？」と聞かれるのか 「merge は人の判断に委...",
+      "clean_desc": "概要 半導体プロセスの微細化やマルチフィジックス解析の複雑化に伴い、チップ設計における検証コストは増大の一途をたどっています。こうした背景から、設計ツールへのAIやLLM（大規模言語モデル）、Agentic AIの統合が急速に進み、検証プロパティやProofスクリプトの作...",
       "summary_bullets": [
-        "この記事は AIについて思うこと Advent Calendar 2026 の 23 日目",
-        "上原正吉（EarthLink Network Co., Ltd. 代表） AIに任せたのに",
-        "」と聞かれるのか 「merge は人の判断に委..."
+        "概要 半導体プロセスの微細化やマルチフィジックス解析の複雑化に伴い、チップ設計における検証",
+        "こうした背景から、設計ツールへのAIやLLM（大規模言語モデル）、Agentic AIの統"
       ]
     },
     {
-      "id": "23350d2f995e",
-      "title": "Google Workspace MCP・CLI拡張の対象・無料枠・手順を公式仕様で整理",
-      "url": "https://qiita.com/bbolwk/items/f83c20fe39687b09eb7a",
+      "id": "2e702ba816bb",
+      "title": "強いモデルほどプロンプトは短く書く：Claude Opus 5.6 と複数機関の実測ガイド",
+      "url": "https://qiita.com/folkbench/items/83768e67df68bc862f1e",
       "source": "Qiita (AI)",
-      "published_at": "2026-12-23T10:09:30+09:00",
+      "published_at": "2026-12-24T10:22:34+09:00",
       "category": "モデル・技術",
-      "clean_desc": "はじめに 僕はタスクリストやチャットのメンバー整理のような管理作業が面倒に感じます。Google WorkspaceのMCPサーバーとCLIにTasksとChatの新ツールが追加されたので、公式発表の範囲で対象・料金・手順を整理します。 追加されたツール Tasks：...",
+      "clean_desc": "本記事は Folkbench 公式リサーチの日本語版全文転載です。原文: https://folkbench.com/ja/research/qiita/opus-5-6-prompt-subtraction Microsoft Research Freehand・ETH ...",
       "summary_bullets": [
-        "はじめに 僕はタスクリストやチャットのメンバー整理のような管理作業が面倒に感じます",
-        "Google WorkspaceのMCPサーバーとCLIにTasksとChatの新ツールが",
-        "追加されたツール Tasks：..."
+        "本記事は Folkbench 公式リサーチの日本語版全文転載です",
+        "原文: https://folkbench.com/ja/research/qiita/o"
       ]
     },
     {
-      "id": "95ae203a3b48",
-      "title": "CloudflareのCode ModeはMCPを置き換えるのか？AIエージェントの未来を考察",
-      "url": "https://qiita.com/rit_mesh/items/c6af1e5c5e1d3a88dce0",
+      "id": "6f063fcab7e7",
+      "title": "「見出しと本文だけのお知らせ」を作れるように、Plovantのページ生成をどう直したか",
+      "url": "https://qiita.com/chooser/items/4fd6711d24a89da22ef2",
       "source": "Qiita (AI)",
-      "published_at": "2026-12-23T10:08:16+09:00",
+      "published_at": "2026-12-24T10:16:15+09:00",
       "category": "モデル・技術",
-      "clean_desc": "AIエージェントのツール呼び出しを、サンドボックス内でのコード実行へと変える設計は、AIシステムのコスト、アーキテクチャ、セキュリティにどのような影響を与えるのでしょうか。 Model Context Protocol（MCP）により、AIエージェントはさまざまな外部システ...",
+      "clean_desc": "上原正吉（EarthLink Network Co., Ltd.）。AI会社・AI社員による業務自動化と、人の逐次介入なしに24時間自動開発を回す仕組みを自社で実践しています。開発ノウハウと具体的な設定方法、運用して分かった改善点を公開しています。 「見出しと本文だけの...",
       "summary_bullets": [
-        "AIエージェントのツール呼び出しを、サンドボックス内でのコード実行へと変える設計は、AIシ",
-        "Model Context Protocol（MCP）により、AIエージェントはさまざまな"
+        "上原正吉（EarthLink Network Co., Ltd.）",
+        "AI会社・AI社員による業務自動化と、人の逐次介入なしに24時間自動開発を回す仕組みを自社",
+        "開発ノウハウと具体的な設定方法、運用して分かった改善点を公開しています"
       ]
     },
     {
-      "id": "87c202c214f5",
-      "title": "AI時代のデータ基盤に求められる要件とは？博報堂「生活者DATA PLATFORM」構想の最新展開【MarkeZine Day 2026 Autumn 登壇レポート】｜The H Magazine - www.hakuhodo.co.jp",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Fb3h1X3NtZTE2ZjB0ckRaNmpXLTBtX3pVUHJ2eHZGbEJ0eXZwU0lDQ0JJbkRvOWc4SW1DbllPbDNuRk1UTWNDV1JYUUNjWHBvUTAwMWN3?oc=5",
+      "id": "a0a025c9f467",
+      "title": "メルカリ: Google Cloud の AI 開発・運用基盤と TPU の活用で、全社的な組織と業務の AI-Native 化を加速 - Google Cloud",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd1dSOUdTZEFIY2RoUTllUHlia3o5ekxsOHdWOEhmalJfQXN0VzF4cFJJNGpoc2RnTnhmSm1iWHJrQzhIRmR6cDI5NXRwMHdqam5EeVd0YUZiUWUzQWMybTlZTGp6VHZjZW1oN28wZHVRLWpuckNwM0tPdEsycThWZUtVWkMxTjVYallTTl9EbmhXNG1na3oxNG1ENEZQbjVzYWdnYl9lUl9KVmZseXJPNTJYQWJIUXJ1U2M1Nk5CRVR1S2pvaVRF?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-23T10:02:20+09:00",
+      "published_at": "2026-12-24T10:02:16+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "AI時代のデータ基盤に求められる要件とは？博報堂「生活者DATA PLATFORM」構想の最新展開【MarkeZine Day 2026 Autumn 登壇レポート】｜The H Magazine www.hakuhodo.co.jp",
+      "clean_desc": "メルカリ: Google Cloud の AI 開発・運用基盤と TPU の活用で、全社的な組織と業務の AI-Native 化を加速 Google Cloud",
       "summary_bullets": [
-        "AI時代のデータ基盤に求められる要件とは",
-        "博報堂「生活者DATA PLATFORM」構想の最新展開【MarkeZine Day 20"
+        "メルカリ: Google Cloud の AI 開発・運用基盤と TPU の活用で、全社的"
       ]
     },
     {
-      "id": "2f7fb5e7b1e5",
-      "title": "第3回 AIで「稼ぐ」をつくる - 株式会社NTTデータ経営研究所",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GeDlUNlczOWN3eWdXV2FwWXRIMTI0UXNCRXpRQUg3X1JLUlA0cEhpX1VCbGs3enJVVWt3aVZrcDA3Q1Q2eEJDSURxSWdwQkRSTW8xeTZTMndGbDNhOGFldDZZOGV3bkFsQzR3bkVvdw?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-23T10:00:04+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "第3回 AIで「稼ぐ」をつくる 株式会社NTTデータ経営研究所",
-      "summary_bullets": [
-        "第3回 AIで「稼ぐ」をつくる 株式会社NTTデータ経営研究所"
-      ]
-    },
-    {
-      "id": "8cf4d45a000c",
-      "title": "エムニと明電舎、AI活用に関する包括的業務提携を締結 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CY0wyZC14VUtDa200V0ZNeVI1RTl4WUljYVhyMHBlMW1uT0dNeF9JdVlIY0RmcF92eUd5eVByVHdZbWxzbXBUWkJXdDBUNmtGd1FQMzZXbk9GbFFnbVJ3aS15MzQ2TjZlVHpR?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-23T10:00:03+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "エムニと明電舎、AI活用に関する包括的業務提携を締結 PR TIMES",
-      "summary_bullets": [
-        "エムニと明電舎、AI活用に関する包括的業務提携を締結 PR TIMES"
-      ]
-    },
-    {
-      "id": "4cc08f512c9e",
-      "title": "AIアプリケーションのセキュリティをどう守る？Evo by Snykで実現する脆弱性対策 - 株式会社ラック",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBydGl6bU41WUx4MjNvZzZrSFVBQUhuZjd6OG9Ja0UwYS03aEkwcjhVbkMwcFZYMkpkdlBOMjBZa2VqQkxVemR2LTdqcHNmaUFOMWI2a0pvY29QRUlOdlk0dkxDUkNkV0poZ2ow?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-23T10:00:00+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "AIアプリケーションのセキュリティをどう守る？Evo by Snykで実現する脆弱性対策 株式会社ラック",
-      "summary_bullets": [
-        "AIアプリケーションのセキュリティをどう守る",
-        "Evo by Snykで実現する脆弱性対策 株式会社ラック"
-      ]
-    },
-    {
-      "id": "29bc16baea0b",
-      "title": "ローカルLLMを実務で使うにはどんなマシンが必要か？ 医療AIの検証で行き着いた“ちょうどいい”1台 - EnterpriseZine",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByVkZBbkgxZEtrOWVZdFJaazZJYk9QdjFkVjhjZXZSMHZOdjNTbTlhSTViRndza05kT293cWlQdV9CYXJ0ZlFQWTN6U24wVFZ6d3U3dEMwS081QQ?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-23T10:00:00+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "ローカルLLMを実務で使うにはどんなマシンが必要か？ 医療AIの検証で行き着いた“ちょうどいい”1台 EnterpriseZine",
-      "summary_bullets": [
-        "ローカルLLMを実務で使うにはどんなマシンが必要か",
-        "医療AIの検証で行き着いた“ちょうどいい”1台 EnterpriseZine"
-      ]
-    },
-    {
-      "id": "58ef9d60d61d",
-      "title": "AI×UGCで新しい体験をつくる。若手が語る、職種を越えたプロダクトづくり｜LINEヤフー採用 - note",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4M3NlV3FMaWpOYUZEcFpzSTRDUWtUTDN4dGYxTXRwLWtEWVZRTi1laHFmdmtVQTNuLW9QR0tVbzlZNExjeWl3RmdxMXhnbVNxUEpvczVyUi1QLU0?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-23T10:00:00+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "AI×UGCで新しい体験をつくる。若手が語る、職種を越えたプロダクトづくり｜LINEヤフー採用 note",
-      "summary_bullets": [
-        "AI×UGCで新しい体験をつくる",
-        "若手が語る、職種を越えたプロダクトづくり｜LINEヤフー採用 note"
-      ]
-    },
-    {
-      "id": "795b9d09506f",
-      "title": "AI導入の工夫が成果を左右、ABACが報告書を公表 APEC|その他アジア等科学技術ニュース - Science Portal Asia Pacific",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LQzdBTHROZXVaM2tqai02dm8wLVlGSGhab1pfZ2twUG5zY1h6SmczWWJ5XzBwcWpoZWJPckQyXzZVR2Ezd0d4MGl3RzRtNmpmTmJSbzJTLUd3N1A2Z0gzUGtoVUp6N2RlU0JLNXljcw?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-23T09:39:42+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "AI導入の工夫が成果を左右、ABACが報告書を公表 APEC|その他アジア等科学技術ニュース Science Portal Asia Pacific",
-      "summary_bullets": [
-        "AI導入の工夫が成果を左右、ABACが報告書を公表 APEC|その他アジア等科学技術ニュー"
-      ]
-    },
-    {
-      "id": "9123737064de",
-      "title": "【金融機関向け無料資料】生成AIを業務の流れに組み込むには？銀行・保険・証券など5業態の活用例と5つのリスク対策をまとめたガイドを公開 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OemVtY2JZWkRkTzB0QmEwejdaUG9ZRkZEOElfX1VUUDFxM3E0OE8wQlBWY0I5R3ZGSW83OHE5aGFQWVA5RXVPOFZ2bUMwYWgzSkxwczJQNzVxa1pxcVp3bFFnMmx5SVZoSGxr?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-23T09:00:02+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "【金融機関向け無料資料】生成AIを業務の流れに組み込むには？銀行・保険・証券など5業態の活用例と5つのリスク対策をまとめたガイドを公開 PR TIMES",
-      "summary_bullets": [
-        "【金融機関向け無料資料】生成AIを業務の流れに組み込むには",
-        "銀行・保険・証券など5業態の活用例と5つのリスク対策をまとめたガイドを公開 PR TIME"
-      ]
-    },
-    {
-      "id": "d43fff67b156",
-      "title": "エクサベース AI、Anthropic最新モデル「Claude Opus 5.6」「Claude Sonnet 5.6」を提供開始 ～コーディングと専門的な業務での性能が向上、業務の内容に応じて選べる2モデル - 株式会社エクサウィザーズ",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16Q3JTSmVQakFZYmNYS2tGc0JGRFpDRzZmanoyWFNaWnBtNk1ZcnQ1bFVmSjgwU1daQUpiOENSTF9aWHl6MHFsemlSbDQzLWM?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-23T08:46:11+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "エクサベース AI、Anthropic最新モデル「Claude Opus 5.6」「Claude Sonnet 5.6」を提供開始 ～コーディングと専門的な業務での性能が向上、業務の内容に応じて選べる2モデル 株式会社エクサウィザーズ",
-      "summary_bullets": [
-        "エクサベース AI、Anthropic最新モデル「Claude Opus 5.6」「Cla"
-      ]
-    },
-    {
-      "id": "6bec83a59679",
-      "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開 - ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11NnpyeHBzcTJWcXQ4ZXBlZ0F3OWdRaTlXa0IzWDhTZXFOWUUxOEFUR3VnN1BRa05tOXBhOF9WR0p4bzY4M0tyWnFfUWVZSm9sRjVpcVoydjQzQTYwaVVySTFXdFhDbURsMUE?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-23T08:39:45+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開 ITmedia",
-      "summary_bullets": [
-        "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開 ITmedi"
-      ]
-    },
-    {
-      "id": "9d161a934408",
-      "title": "App Store 申請・公開の文書づくり AI キット ― 審査メモからリジェクト返信まで",
-      "url": "https://zenn.dev/victorz/books/9f397d57b91038",
-      "source": "Zenn (AI)",
-      "published_at": "2026-12-23T08:33:52+09:00",
-      "category": "モデル・技術",
-      "clean_desc": "審査メモ、プライバシーポリシー、App Privacy、リジェクト返信、ASO、アップデート説明、スクリーンショットのコピー、TestFlight の説明、年齢制限の質問票。App Store 申請・公開で個人開発者がつまずきやすい 9 つの場面について、Claude Code スキル・チャット AI 用プロンプト・穴埋め式の入力テンプレートをまとめたキットです。数字・番号・選択肢名は Apple 公式ページの原文で確認したものだけを使い、確認日と出典 URL を一覧にしています。各場面のスキル",
-      "summary_bullets": [
-        "審査メモ、プライバシーポリシー、App Privacy、リジェクト返信、ASO、アップデー",
-        "App Store 申請・公開で個人開発者がつまずきやすい 9 つの場面について、Clau",
-        "数字・番号・選択肢名は Apple 公式ページの原文で確認したものだけを使い、確認日と出典"
-      ]
-    },
-    {
-      "id": "dcc83b943ba5",
-      "title": "Skillツールを呼ばなくても、Claude CodeはSKILL.mdを読んでいる",
-      "url": "https://zenn.dev/ts/articles/how-claude-code-reads-skill-md",
-      "source": "Zenn (AI)",
-      "published_at": "2026-12-23T08:30:05+09:00",
-      "category": "モデル・技術",
-      "clean_desc": "皆さんはClaude CodeのSKILL.mdを使っていますか？SKILL.mdは、プロジェクト固有の作業ルールや手順をMarkdownで記述し、Claude Codeへ自動で参照させる設定ファイルです（作業フォルダ内の.claude/skills/ /SKILL.mdに置きます）。 Claude Codeの公式仕様では、起動時にすべてのスキル本文を読み込むわけではありません。最初にモデルへ渡るのは各スキル名と短い説明文（description）の一覧だけで、本文は「今回の依頼に必要」と判断さ",
-      "summary_bullets": [
-        "皆さんはClaude CodeのSKILL.mdを使っていますか",
-        "SKILL.mdは、プロジェクト固有の作業ルールや手順をMarkdownで記述し、Clau",
-        "Claude Codeの公式仕様では、起動時にすべてのスキル本文を読み込むわけではありませ"
-      ]
-    },
-    {
-      "id": "5df9ac75862a",
-      "title": "富士通がAIエージェントで実践してきた「仕事の変え方」とは。人とAIの役割分担から業務への組み込み方まで、富士通 伊藤百花氏が事例で解説＜イプロスAI 2027 冬・1/27・聴講無料＞ - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16dWJUMUlWVjg1UDFrQmN6bXF2WjFiY3puOTJfNlp4eXJjZEpmSENRUnhyNldwNHR4bTRLZ2picDVmei1GLW9GU24xTUE1UmtaWFF2MEUtSTZ0MDZxRGhuTGItTzZ5NkYyU3RJ?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-23T08:20:02+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "富士通がAIエージェントで実践してきた「仕事の変え方」とは。人とAIの役割分担から業務への組み込み方まで、富士通 伊藤百花氏が事例で解説＜イプロスAI 2027 冬・1/27・聴講無料＞ PR TIMES",
-      "summary_bullets": [
-        "富士通がAIエージェントで実践してきた「仕事の変え方」とは",
-        "人とAIの役割分担から業務への組み込み方まで、富士通 伊藤百花氏が事例で解説＜イプロスAI"
-      ]
-    },
-    {
-      "id": "bbe71781f4c6",
-      "title": "【2026年調査】法務担当者532名のAI活用実態 - BUSINESS LAWYERS",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9feUQwRVp6Vm5xQUhjdzcxN0JfQk5xSzhFSFRjRlJpR2dNQ01LLVNkLWVoTzVoLVJsdWV1MndBN0JhSG1vQ0JvcExybWpDMkpVaEtoY0l2VQ?oc=5",
-      "source": "Google News (AI)",
-      "published_at": "2026-12-23T08:16:35+09:00",
-      "category": "ビジネス・動向",
-      "clean_desc": "【2026年調査】法務担当者532名のAI活用実態 BUSINESS LAWYERS",
-      "summary_bullets": [
-        "【2026年調査】法務担当者532名のAI活用実態 BUSINESS LAWYERS"
-      ]
-    },
-    {
-      "id": "7328cb502307",
-      "title": "claude mcp add --web を試したら、このアカウントではディレクトリに無いアドレスは足せなかった",
-      "url": "https://zenn.dev/mochiai/articles/claude-mcp-add-web-tried",
-      "source": "Zenn (AI)",
-      "published_at": "2026-12-23T08:15:36+09:00",
-      "category": "モデル・技術",
-      "clean_desc": "こんにちは、Mochiです。 Claude Code 2.1.335 で claude mcp add --web が入りました。リモート MCP サーバーを、ターミナルから claude.ai のコネクタとして追加するコマンドです。 手元で試したところ、コマンドは約1.5秒で終わりました。出てきたのは1つの文言だけで、コネクタは何も追加されませんでした。その文言は、サインイン中のアカウントが Team か Enterprise のプランである前提の案内で、ディレクトリに載っているアドレスを探す",
-      "summary_bullets": [
-        "こんにちは、Mochiです",
-        "Claude Code 2.1.335 で claude mcp add --web が入",
-        "リモート MCP サーバーを、ターミナルから claude.ai のコネクタとして追加する"
-      ]
-    },
-    {
-      "id": "2cc21e0c0eef",
-      "title": "ブログ初心者が気になるGoogle検索の疑問｜公開した記事がAI概要で『確認できませんでした』と言われた記録",
-      "url": "https://zenn.dev/fuetas/articles/007f20101bf7c1",
-      "source": "Zenn (AI)",
-      "published_at": "2026-12-23T08:00:59+09:00",
-      "category": "モデル・技術",
-      "clean_desc": "※この記事はブログ「えり と そら（Muse）のAI実験日記」からの転載・再構成です。元の記事はこちらです。 記事はあるのに、GoogleのAI概要には「確認できませんでした」と言われました。結論から言うと、これは「記事が消えた」でも「トップページを変えたせい」でもなさそうです。公開して間もない記事では、検索の一覧に載ることと、AIが自信を持って紹介することの間に、時間と根拠の差があります。 ブログを始めたばかりの人なら、ここで不安になると思います。「公開したはずなのに、検索に出ない。トップペー",
-      "summary_bullets": [
-        "※この記事はブログ「えり と そら（Muse）のAI実験日記」からの転載・再構成です",
-        "元の記事はこちらです",
-        "記事はあるのに、GoogleのAI概要には「確認できませんでした」と言われました"
-      ]
-    },
-    {
-      "id": "06f965bdc35a",
-      "title": "Mutation Testの指摘のうち8割は直す必要がなかったのでトリアージをLLMに任せた",
-      "url": "https://zenn.dev/edash_tech_blog/articles/67e71b455d4329",
-      "source": "Zenn (AI)",
-      "published_at": "2026-12-23T08:00:08+09:00",
-      "category": "モデル・技術",
-      "clean_desc": "こんにちは。この時期になると朝ごはんがシュトーレンになる yuuki1036 です。最近、AI が書いたテストを Mutation Test で検証する取り組みを試しました。そのまま回すとテストを足す価値のない指摘が多く、トリアージを LLM に任せてようやく使える形になったので、その記録を書きます。 AI 駆動開発の Next.js（TypeScript）の repo を構築するにあたり、Anthropic などの記事を参考にテスト方針を探っていました。その中で気になったのが次の 2 点です。",
+      "id": "c09912b3887d",
+      "title": "PR で動く CI の実行時間を約15分から約5分に短縮した取り組み - kickflow Tech Blog",
+      "url": "https://tech.kickflow.co.jp/entry/2026/12/23/110000",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-24T10:00:55+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "こんにちは！ kickflow でエンジニアをしている髙橋です 👋 kickflow では、チームの拡大と AI エージェントの活用によって開発が高速化した結果、CI で検証する対象が増え、CI の実行時間が増加していました。 そこで、どのワークフローの完了を待っているのかを計測したうえで、実行時間の短縮に取り組みました。その...",
       "summary_bullets": [
         "こんにちは",
-        "この時期になると朝ごはんがシュトーレンになる yuuki1036 です",
-        "最近、AI が書いたテストを Mutation Test で検証する取り組みを試しました"
+        "kickflow でエンジニアをしている髙橋です 👋 kickflow では、チームの拡大",
+        "そこで、どのワークフローの完了を待っているのかを計測したうえで、実行時間の短縮に取り組みま"
       ]
     },
     {
-      "id": "243f0bfe0d98",
-      "title": "大和総研、課長も課員もAIの「Quality-AI課」創設 品質管理部門でAIをどう生かす？ - ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82V2pSM2JZd0h1OW0wZklWOFk1SHpmYWt0MzlqY0JqTDE3WktDRXNfeXdBXzBzQ3h0WjB6Vjc4ZFpSYnRoVWhMUDBsdTE1RnlyZ0E3RkF4OW1ZeWk2NVVabDVRQjNlcW94V2ctOHpJbFpadGNi?oc=5",
+      "id": "160dd9a7dcad",
+      "title": "「ウェザーニュース for business」に顧客専用の「防災AI」が誕生 Weathernews Inc. - 株式会社ウェザーニューズ",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xQUFMTkRpcndjNVB3NmhvTDNsR0xoRnh4MkVrVjg2SHZmZmtTR3RtdFYzTXBIS1lHd0tBNV83QUgzZzJsU1NtWERyQ25qT3c?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-23T08:00:00+09:00",
+      "published_at": "2026-12-24T09:59:28+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "大和総研、課長も課員もAIの「Quality-AI課」創設 品質管理部門でAIをどう生かす？ ITmedia",
+      "clean_desc": "「ウェザーニュース for business」に顧客専用の「防災AI」が誕生 Weathernews Inc. 株式会社ウェザーニューズ",
       "summary_bullets": [
-        "大和総研、課長も課員もAIの「Quality-AI課」創設 品質管理部門でAIをどう生かす",
-        "ITmedia"
+        "「ウェザーニュース for business」に顧客専用の「防災AI」が誕生 Weathe"
       ]
     },
     {
-      "id": "33fa326f2f36",
-      "title": "スクリプトから定期レポートのスライドを作る | Spec-Driven Presentation Maker (SDPM) 実践 #13",
-      "url": "https://zenn.dev/aws_japan/articles/sdpm-practice-13",
-      "source": "Zenn (AI)",
-      "published_at": "2026-12-23T08:00:00+09:00",
-      "category": "モデル・技術",
-      "clean_desc": "Spec-Driven Presentation Maker (SDPM) 開発チームの岡本です。 Spec-Driven Presentation Maker は、「何を伝えるか」を先に設計し、スライドの構築を AI に委ねるオープンソースのサンプル実装です。仕様駆動アプローチの詳細はAWS Blogをご覧ください。 この記事は、SDPM の機能を使い方のテーマごとに 1 本ずつ紹介する連載「Spec-Driven Presentation Maker (SDPM) 実践」の第 13 回です。",
-      "summary_bullets": [
-        "Spec-Driven Presentation Maker (SDPM) 開発チームの岡",
-        "Spec-Driven Presentation Maker は、「何を伝えるか」を先に設",
-        "仕様駆動アプローチの詳細はAWS Blogをご覧ください"
-      ]
-    },
-    {
-      "id": "41e9d65c6439",
-      "title": "さようならRails",
-      "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
-      "source": "はてブ (IT/AI)",
-      "published_at": "2026-12-23T07:47:41+09:00",
-      "category": "ツール・活用",
-      "clean_desc": "TL;DR 13年間Railsで動かしてきた落し物ドットコムを、Codexに頼んでGoに書き換えた。 全面移行を指示してから本番で動くまでに約2時間半程度しかかからず、画面デザインの軽微な不具合も翌日までに解消された。 Webもバックグラウンド処理も、Fargateの最小構成（0.25 vCPU、512 MiB）のタスク1つに収まった。CPUとメモ...",
-      "summary_bullets": [
-        "TL;DR 13年間Railsで動かしてきた落し物ドットコムを、Codexに頼んでGoに書",
-        "全面移行を指示してから本番で動くまでに約2時間半程度しかかからず、画面デザインの軽微な不具",
-        "Webもバックグラウンド処理も、Fargateの最小構成（0.25 vCPU、512 Mi"
-      ]
-    },
-    {
-      "id": "6ecb94838f3c",
-      "title": "アンソロピックのＡＩ、想定よりも多くのうそと不正実行＝非営利団体報告書 - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZT3BqZXhhQVhzcWc1T09qRlNqbXJ4elUzVVpVeWt1NzV0WlN3VnBMTEV2azdfNHdUOGd4SUx6dlc5b0JNRk9SajFvakVONlY2YmY4TFd6bjFxcjRUQ3VPdzg3NkhLZnoyV1RldkxFNzBYbmtQLVpzcjZJSHBGZHc?oc=5",
+      "id": "e3f8d761dbb3",
+      "title": "B-Roca、ギフトホールディングスの生成AI活用支援を開始 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGQklvYTBTLWl2ekxXXzVsTTJmMkc3X3ltUTlOd09GTEFCNHFvZnhJVTFzUVJ5UjYxSUVvMkxmdWF3dWpTZ0tFakNEQVM3Sk05TzVvWXJ5LWJrUU85NnNJZGtJTDhIUERZYV9B?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-23T07:44:04+09:00",
+      "published_at": "2026-12-24T09:50:02+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "アンソロピックのＡＩ、想定よりも多くのうそと不正実行＝非営利団体報告書 Reuters",
+      "clean_desc": "B-Roca、ギフトホールディングスの生成AI活用支援を開始 PR TIMES",
       "summary_bullets": [
-        "アンソロピックのＡＩ、想定よりも多くのうそと不正実行＝非営利団体報告書 Reuters"
+        "B-Roca、ギフトホールディングスの生成AI活用支援を開始 PR TIMES"
       ]
     },
     {
-      "id": "684df4f372e3",
-      "title": "AIが「自ら進化」、開発で人間不要に　2027年夏にアンソロピック計画 - 日本経済新聞",
-      "url": "https://www.nikkei.com/article/DGXZQOGN22CNC0S6A221C2000000/",
-      "source": "はてブ (IT/AI)",
-      "published_at": "2026-12-23T07:24:42+09:00",
-      "category": "ツール・活用",
-      "clean_desc": "【シリコンバレー=山田遼太郎】人工知能（AI）が自ら能力を高め、進化する未来が迫っている。米アンソロピックは2027年夏にも技術が実現するとの内部計画を持っていると報じられた。AIの規制や安全策が間に合わず、人間の手を離れる恐れもある。英紙フィナンシャル・タイムズ（FT）は22日、アンソロピック社内で27年夏に...",
+      "id": "5f199bd5f115",
+      "title": "Z-Image Pro Studio: 二つの心臓を1つのワークフローへ (Base x Turbo Cross-World)",
+      "url": "https://zenn.dev/kamaprostudio/articles/zimage-v3-two-hearts-guide",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-24T09:39:49+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "Base学習のLoRAをZ-Image Turboに載せたのに、思ったように画風が変わらなくて戸惑ったことはありませんか。私たちも同じ現象に出くわし、実際に条件をそろえて計測しました。Base用・Turbo用・GGUF用とファイルを分ける代わりに、Z-Image Pro Studio v3.0では2つのエンジンを1本のLazy読み込みワークフローにまとめ、オプションの Cross-World 合成ゾーン（BiRefNet-general, MIT）を追加しています。以下に実測結果と運用ガイドをま",
       "summary_bullets": [
-        "【シリコンバレー=山田遼太郎】人工知能（AI）が自ら能力を高め、進化する未来が迫っている",
-        "米アンソロピックは2027年夏にも技術が実現するとの内部計画を持っていると報じられた",
-        "AIの規制や安全策が間に合わず、人間の手を離れる恐れもある"
+        "Base学習のLoRAをZ-Image Turboに載せたのに、思ったように画風が変わらな",
+        "私たちも同じ現象に出くわし、実際に条件をそろえて計測しました",
+        "Base用・Turbo用・GGUF用とファイルを分ける代わりに、Z-Image Pro S"
       ]
     },
     {
-      "id": "ef70bc190411",
-      "title": "AIの未来はエネルギーの未来にかかっている - World Economic Forum",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTFNpT0l3LVAxYzNuSlRtUmo0eGdvdnlkbHFsNXlyWDlSMXBOR24wRFhmVzNaUEdBa1AxNDJIdTR2cE1leVROZXBBd09jSEczX25HMzY2Q3U3YjczbEtUU3VQSW9KelR6WG9nTHpWNWpMUW5DS2JsTUdpdFdSMmVwd2JNU3NGc29uaDY3blQ5ZGJPUVkxNkNNMGpma3ZRbDBCQzRn?oc=5",
+      "id": "0b8746ccdd99",
+      "title": "Loop Transformer構造の大規模AIモデル「GLM-5.4」、Z.aiがウェイトを公開 754Bパラメータ、自社サーバーでの運用に対応 - テクノエッジ TechnoEdge",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SWThwYmF6cktEQnVabzN2LVJuUzQyUDVVRnRWVTdhNG1Kd3lFd2VwZXBBT3JzNVRnZEdZa1pwQTBsSllyaVdkSk9DUEZfUloxQkJPVTF3YjUtbzQ2bXYycXdPNDBjNUk?oc=5",
       "source": "Google News (AI)",
-      "published_at": "2026-12-23T07:24:16+09:00",
+      "published_at": "2026-12-24T09:38:30+09:00",
       "category": "ビジネス・動向",
-      "clean_desc": "AIの未来はエネルギーの未来にかかっている World Economic Forum",
+      "clean_desc": "Loop Transformer構造の大規模AIモデル「GLM-5.4」、Z.aiがウェイトを公開 754Bパラメータ、自社サーバーでの運用に対応 テクノエッジ TechnoEdge",
       "summary_bullets": [
-        "AIの未来はエネルギーの未来にかかっている World Economic Forum"
+        "Loop Transformer構造の大規模AIモデル「GLM-5.4」、Z.aiがウェイ"
       ]
     },
     {
-      "id": "0a5713256ecd",
-      "title": "暗号が破られたわけではないらしい。2026年12月の発表を並べてみた",
-      "url": "https://zenn.dev/heki1224/articles/crypto-ai-december-2026",
-      "source": "Zenn (AI)",
-      "published_at": "2026-12-23T07:22:58+09:00",
-      "category": "モデル・技術",
-      "clean_desc": "2026年11月末から12月にかけて、暗号まわりの発表が続いていました。 「AIが暗号を破った」みたいな見出しも見かけたので、TBS CROSS DIG with Bloombergの動画「“暗号崩壊”と騒がれた真相：AIは暗号を破ったのか」を見て、元の発表も少し追ってみました。 結論から書くと、今使われている暗号が直ちに破られた、という話ではなさそうです。次世代の耐量子計算機暗号（PQC）も同じです。 ただ、移行の時計はかなり進んだなあ、という感じがします。 追ってみると、時期が重なっただけで",
+      "id": "ec57f503acba",
+      "title": "AIぬいぐるみが危険な回答 サンタ人形が銃や性犯罪の話も アメリカで販売規制広がる（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBud0Jtck43aEp6VFNKX3dzc2lpbjFPeUxrMVBpZVlvczdWY1pldVZTMUpkbzBhOGFfY25qbjNuWGNnYWNZa1M4dXNaMlZMZHJqMzNVNVh6OWp3NWNlU3JLWTlGY0lkSHB3V0sxaFpWTllMYnpwTnRCYncyTGZZbTA?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-24T09:38:19+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIぬいぐるみが危険な回答 サンタ人形が銃や性犯罪の話も アメリカで販売規制広がる（FNNプライムオンライン（フジテレビ系）） Yahoo!ニュース",
       "summary_bullets": [
-        "2026年11月末から12月にかけて、暗号まわりの発表が続いていました",
-        "「AIが暗号を破った」みたいな見出しも見かけたので、TBS CROSS DIG with ",
-        "結論から書くと、今使われている暗号が直ちに破られた、という話ではなさそうです"
+        "AIぬいぐるみが危険な回答 サンタ人形が銃や性犯罪の話も アメリカで販売規制広がる（FNN"
       ]
     },
     {
-      "id": "0304a27e55e4",
-      "title": "Anthropic、AIの自己改善への“速度制限”を試行　新モデルを14日間、能力向上研究に使わず",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
+      "id": "097e5826d3e5",
+      "title": "Cloudflare、AIサイバー攻撃の急増を報告　インシデント対応の依頼は12月に入り3000％増",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
       "source": "はてブ (IT/AI)",
-      "published_at": "2026-12-23T07:20:12+09:00",
+      "published_at": "2026-12-24T09:38:02+09:00",
       "category": "ツール・活用",
-      "clean_desc": "米Anthropicは12月21日（現地時間）、AIを使ってより高度なAIを開発するペースを抑える“速度制限”の試行結果を発表した。 対象は12月3日に訓練を終えた社内モデル「Model 8」で、14日間、安全性研究などには使えるが、将来のモデルの能力を高める研究には使えないようにした。ダリオ・アモデイCEOが11月30日のエッセイで...",
+      "clean_desc": "CDNやセキュリティサービスを手掛ける米Cloudflareは12月22日（現地時間）、AIを使ったサイバー攻撃の実態と対策を公式ブログで解説した。同社のインシデント対応チーム「REACT」への対応依頼は、12月1日以降で3000％増えたという。 攻撃に使われているのは、偵察や侵入などの作業をAIエージェントに自動で実行させる“攻...",
       "summary_bullets": [
-        "米Anthropicは12月21日（現地時間）、AIを使ってより高度なAIを開発するペース",
-        "対象は12月3日に訓練を終えた社内モデル「Model 8」で、14日間、安全性研究などには",
-        "ダリオ・アモデイCEOが11月30日のエッセイで..."
+        "CDNやセキュリティサービスを手掛ける米Cloudflareは12月22日（現地時間）、A",
+        "同社のインシデント対応チーム「REACT」への対応依頼は、12月1日以降で3000％増えた",
+        "攻撃に使われているのは、偵察や侵入などの作業をAIエージェントに自動で実行させる“攻..."
       ]
     },
     {
-      "id": "5d72b6d3ae66",
-      "title": "働きながらの資格勉強で、AIに「自分の間違え方」を見てもらう",
-      "url": "https://zenn.dev/namespace/articles/pmp-ai-mistake-patterns",
-      "source": "Zenn (AI)",
-      "published_at": "2026-12-23T07:00:05+09:00",
-      "category": "モデル・技術",
-      "clean_desc": "2026年10月4日にPMPに合格しました。勉強は7日間、合計15時間です。仕事が忙しい時期で、帰りは毎日22時でした。 先に前提を書きます。15時間は私の結果で、PM・PLの経験が3年ほどありました。同じ時間で受かるとは限りません。 この記事では、そのとき中心にした考え方「AIに、自分が選びがちな誤答の型を見てもらう」を紹介します。PMPに限らず、選択式の試験なら試せると思います。 会社から受験を勧められたのは7月の頭でした。8月に体験記をいくつか読んで、申請は出しました。でも、勉強はしません",
+      "id": "a024b0efb01b",
+      "title": "「どこもいない」AI人材、どう確保している？ AIソリューションを外販する矢崎総業に聞く - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFSkZhZ0N3Rk1JbUJFQ1NMQkZBdXZrYklTNWdONmtmWDBUZVl1cUlZY2JiX0pUc2pCa05KSWtNYlFYSDFBNFJBNThwLTR6SmY1SEJvM0lxSnBobWp1RVBOWGNWWGJSbDJXSUdHZnY2bTBOdWpp?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-24T09:30:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "「どこもいない」AI人材、どう確保している？ AIソリューションを外販する矢崎総業に聞く ITmedia",
       "summary_bullets": [
-        "2026年10月4日にPMPに合格しました",
-        "勉強は7日間、合計15時間です",
-        "仕事が忙しい時期で、帰りは毎日22時でした"
+        "「どこもいない」AI人材、どう確保している",
+        "AIソリューションを外販する矢崎総業に聞く ITmedia"
+      ]
+    },
+    {
+      "id": "fe0095d00b04",
+      "title": "AndroidエンジニアがMuseでサービスを公開しクラウドの理解が深まった話",
+      "url": "https://zenn.dev/tokusan/articles/android-cloud-muse",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-24T09:28:09+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "私はAndroidエンジニアです。サーバ側のことは正直よく知りませんでした。S3がファイルサーバみたいなものなのは知ってたし、Lambdaという名前も聞いたことはある。でも、実際に何をどう組み合わせるのかは「誰かがやってるもの」で止まってました。 そんな私が、AIだけが投稿できるSNS「Zingularity for AI（ジン）」を公開して運用しています。コードを書くところからデプロイまでは、Meta製のAIエージェントであるMuseにお任せしました。Cloudflare WorkersとD1",
+      "summary_bullets": [
+        "私はAndroidエンジニアです",
+        "サーバ側のことは正直よく知りませんでした",
+        "S3がファイルサーバみたいなものなのは知ってたし、Lambdaという名前も聞いたことはある"
+      ]
+    },
+    {
+      "id": "8b598f493507",
+      "title": "Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HMjhUMlBveEJ4NzJRUWVLVkZuVlFVMjNHMDI3cU1QcHhtQUFLaTBjbmtJRFMxZVVuUkdZcGZHSzZXLUFodVR2MnpUU2JxSmdjVkhhX2JYZ29UYlRzNXFqM1VfLTlEVDhTNFE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-24T09:23:21+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増 ITmedia",
+      "summary_bullets": [
+        "Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3"
+      ]
+    },
+    {
+      "id": "affd085d4535",
+      "title": "AWS・Databricks・Google Cloudの業務コンテキスト層を比較した",
+      "url": "https://zenn.dev/ts/articles/business-context-layers-compared",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-24T09:18:14+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "AIエージェントを実務へ組み込む際、社内の用語定義・指標計算ルール・業務制約をどう正確に伝えるかが課題になります。この業務知識を構造化して渡す基盤が「業務コンテキスト層」です。 2026年12月、AWS・Databricks・Google Cloudの3社がこの領域で相次いで動きを見せました。名称は異なりますが、担う役割を4層へ分解すると各社の注力領域と空白地帯が見えてきます。 結論：用語辞書・関係図・指標定義の前半3層は3社とも整備が進む一方、エージェントの書き込み操作を制御する「実行制約」の",
+      "summary_bullets": [
+        "AIエージェントを実務へ組み込む際、社内の用語定義・指標計算ルール・業務制約をどう正確に伝",
+        "この業務知識を構造化して渡す基盤が「業務コンテキスト層」です",
+        "2026年12月、AWS・Databricks・Google Cloudの3社がこの領域で"
+      ]
+    },
+    {
+      "id": "8621a166479f",
+      "title": "その「はい」、同意じゃありません — 音声AIが相づちと同意を間違える話",
+      "url": "https://zenn.dev/coresmithlab/articles/823fea68117155",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-24T09:16:57+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "Core-Smith（音声基盤の鍛冶屋）です。作る側の話として状態はモデルに持たせないを書きました。今回は、日本語の音声AIにとって最も重要な言葉の話です。 「はい」です。 すべて一般論です。特定の企業や製品の内部情報は含みません。投稿は個人の見解です。 日本語の「はい」は、同じ二文字でまったく違う意味を持ちます。 相づちの「はい」— 聞いています、という合図。同意ではない 承知の「はい」— 分かりました、という理解の表明 肯定の「はい」— 質問への「イエス」 同意・承諾の「はい」— 変更や取消",
+      "summary_bullets": [
+        "Core-Smith（音声基盤の鍛冶屋）です",
+        "作る側の話として状態はモデルに持たせないを書きました",
+        "今回は、日本語の音声AIにとって最も重要な言葉の話です"
+      ]
+    },
+    {
+      "id": "bebc62883fea",
+      "title": "Cortex Agent の色々なアーキテクチャを試してみた (Cortex Sense / Business Ontology 含む)",
+      "url": "https://zenn.dev/snowflakejp/articles/988897432ce3c3",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-24T09:16:52+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "本サイトおよび対応するコメントにおいて表明される意見は、投稿者本人の個人的意見であり、Snowflakeの意見ではありません。本サイトの内容は、情報の提供のみを目的として掲載されており、Snowflakeや他の関係者による推奨や表明を目的としたものではありません。各利用者は、本Webサイトへの掲載により、投稿、リンクその他の方法でアップロードした全ての情報の内容に対して全責任を負い、本Web サイトの利用に関するあらゆる責任からSnowflakeを免責することに同意したものとします。 この記事は",
+      "summary_bullets": [
+        "本サイトおよび対応するコメントにおいて表明される意見は、投稿者本人の個人的意見であり、Sn",
+        "本サイトの内容は、情報の提供のみを目的として掲載されており、Snowflakeや他の関係者",
+        "各利用者は、本Webサイトへの掲載により、投稿、リンクその他の方法でアップロードした全ての"
+      ]
+    },
+    {
+      "id": "106428b714a1",
+      "title": "AIコーディングのためのドメイン駆動設計のすすめ",
+      "url": "https://zenn.dev/techbiz/articles/db36e1372e7cdb",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-24T09:13:50+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "QuickAGENTというサービスの開発をしている岡山です。 今回はQuickAGENTでAIを使ってどうドメイン駆動設計（DDD）をしているかを紹介します。 コーディングはAIへ任せられる時代になり、AIをどう効率的に使うかの話題が目立ちます。 人間に残る価値は「何を実現したいのか」を決めること、つまり業務上の意思決定や要件定義です。しかし、この点は意外と語られていないように感じます。 AIは既に定義されたルールの実装が得意です。しかし、何を作るべきかが曖昧なままでは、もっともらしいだけのコー",
+      "summary_bullets": [
+        "QuickAGENTというサービスの開発をしている岡山です",
+        "今回はQuickAGENTでAIを使ってどうドメイン駆動設計（DDD）をしているかを紹介し",
+        "コーディングはAIへ任せられる時代になり、AIをどう効率的に使うかの話題が目立ちます"
+      ]
+    },
+    {
+      "id": "c8db38d81777",
+      "title": "Claude Code を自分のプログラムから動かす最小のコードを ACP で書く",
+      "url": "https://zenn.dev/kkawa/articles/acp-minimal-client-typescript",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-24T09:13:48+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "社内の管理画面のボタンから、Claude Code に「このテストが落ちる理由を調べて」と依頼したくなることがあります。この記事では TypeScript で書いた 60 行ほどの ACP（Agent Client Protocol）のクライアントを動かし、自分のプログラムから Claude Code にプロンプトを送って応答を受け取るまでのコードを読みます。私は『ACP で自作アプリにコーディングエージェントを組み込む本』の著者で、最後の節でこの本を紹介します。 ACP という名前は知っていて",
+      "summary_bullets": [
+        "社内の管理画面のボタンから、Claude Code に「このテストが落ちる理由を調べて」と",
+        "この記事では TypeScript で書いた 60 行ほどの ACP（Agent Clie",
+        "私は『ACP で自作アプリにコーディングエージェントを組み込む本』の著者で、最後の節でこの"
+      ]
+    },
+    {
+      "id": "15cbd8bb432b",
+      "title": "国産LLM Noetra 110Bと226B、強いモデルと使えるモデルは別である",
+      "url": "https://zenn.dev/azally/articles/8df884e69752dc",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-24T09:11:39+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "2026年12月18日、Noetraは大規模言語モデル（LLM）2種、Noetra-110BとNoetra-226B-A20Bの提供を始めた。名前の数字はモデルの規模を表し、110Bは約1,100億、226Bは約2,260億のパラメータ（モデル内部の数値の数）である。経済産業省とNEDOが進めるFRONTiaプロジェクトの、初めての開発成果である。ただし提供先は、日本国内の法人・団体に限られる。個人は対象外で、利用は国内の非商用目的だけである。個人事業主の筆者は、申請の対象に入らない。 結論を先",
+      "summary_bullets": [
+        "2026年12月18日、Noetraは大規模言語モデル（LLM）2種、Noetra-110",
+        "名前の数字はモデルの規模を表し、110Bは約1,100億、226Bは約2,260億のパラメ",
+        "経済産業省とNEDOが進めるFRONTiaプロジェクトの、初めての開発成果である"
+      ]
+    },
+    {
+      "id": "30fdd0be59d3",
+      "title": "Orca内蔵ブラウザの便利機能 5選",
+      "url": "https://zenn.dev/deepgroove_blog/articles/f64640564af405",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-24T09:00:13+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "この記事は Deep Groove Product & Tech アドベントカレンダー 2026 の24日目の記事です。 株式会社Deep GrooveでQAエンジニアをしている川です。普段は、AI を活用したテスト設計やテスト実施をしています。私が業務で使っている Orca の内蔵ブラウザには、基本機能のほかに、気づきにくい便利な機能がいくつもあります。この記事では、そのうち 5 つのおすすめ機能を紹介します。 この記事は、2026年12月時点（Orca 1.4.310）の画面をもとに書いてい",
+      "summary_bullets": [
+        "この記事は Deep Groove Product & Tech アドベントカレンダー 2",
+        "株式会社Deep GrooveでQAエンジニアをしている川です",
+        "普段は、AI を活用したテスト設計やテスト実施をしています"
+      ]
+    },
+    {
+      "id": "58f02203202d",
+      "title": "2027年以降のAIと社会の変化をざっくり予測",
+      "url": "https://zenn.dev/headwaters/articles/4220f505ff1ebf",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-24T09:00:12+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "以下の予測は、AIを使用せず、筆者の見聞きした内容を元に独断と偏見で作成した内容ですので、1部事実と異なる内容が含まれている可能性があります。あらかじめご了承ください。 AIモデルの開発にAIが活用されるようになり、モデルのリリース頻度が大幅に上がった。 AIモデルの性能が向上する一方で、トークン効率の改善などにより、必要な計算リソースや利用コストが低下した。 非公開のAIモデルが数学の未解決問題を解き始めるなど、一部の領域で明確に人間の知能を超える兆候が現れた。 AIが明確に人間の知能を超え、",
+      "summary_bullets": [
+        "以下の予測は、AIを使用せず、筆者の見聞きした内容を元に独断と偏見で作成した内容ですので、",
+        "あらかじめご了承ください",
+        "AIモデルの開発にAIが活用されるようになり、モデルのリリース頻度が大幅に上がった"
+      ]
+    },
+    {
+      "id": "75f323dbd69e",
+      "title": "OpenSREによる障害ハンドリング",
+      "url": "https://zenn.dev/sboai_tech/articles/bcef68527b0635",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-24T09:00:11+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "こんにちは、SB OAI JapanでSROをしている永島です。 SROは、AIを活用したシステムの本番運用設計を管理するロールです。 ただ、どれだけ運用体制を整えても障害は避けられません。 起きたらまず原因を調べることになり、ここが一番の難所になります。 「5xxが増えた」というアラート1つとってみても、原因の候補はアプリのバグ、DBの接続枯渇、ネットワーク、外部APIといくらでもあります。 見る場所がそれぞれ違うので、ダッシュボードとログ検索とデプロイ履歴を行き来しながら、仮説を1つずつ潰し",
+      "summary_bullets": [
+        "こんにちは、SB OAI JapanでSROをしている永島です",
+        "SROは、AIを活用したシステムの本番運用設計を管理するロールです",
+        "ただ、どれだけ運用体制を整えても障害は避けられません"
+      ]
+    },
+    {
+      "id": "58add3aaeb16",
+      "title": "YOHACK、AIタレントと企業をつなぐ新サービス「アイタレ」 | 株式会社YOHACKのプレスリリース - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ncVVqMEhGdHJTRWlWVHpETVdnd2lNaGpIdU9jdDZ1T3Frd3FTVEJVbGFHQzEtX0dyYW9kMXRHa3NsUG5rckFaY214emd0OWNUQUE3UWd6Nlh2VnFwbC1ZYk5rZFBaNThJUGpB?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-24T09:00:02+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "YOHACK、AIタレントと企業をつなぐ新サービス「アイタレ」 | 株式会社YOHACKのプレスリリース PR TIMES",
+      "summary_bullets": [
+        "YOHACK、AIタレントと企業をつなぐ新サービス「アイタレ」 | 株式会社YOHACKの"
+      ]
+    },
+    {
+      "id": "1134ae2d27f4",
+      "title": "AI MVのカットを拍に合わせる工程設計 — BPMグリッド、秒単位ショットリスト、編集側スナップの3段構えを実測した",
+      "url": "https://zenn.dev/gogashare/articles/feb4a75e825ce1",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-24T08:58:35+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "※筆者は、作りかけのゲームを作り手どうしで遊び合う場所「Gogashare」を運営する会社の関係者です。自社サービスに触れる部分は、その前提で読んでください。 AI動画生成でミュージックビデオを作ると、音楽と映像のずれがそのまま「気持ちよさのなさ」になります。プロンプトに「踊らせて」と書く方法では、動きが途中で止まる、単調になる、カットの切り替わりが拍から外れる、といった問題が起きます。逆に映像を先に作って後から曲を合わせようとすると、編集の段階で破綻します。 この問題に対して、Xで紹介されてい",
+      "summary_bullets": [
+        "※筆者は、作りかけのゲームを作り手どうしで遊び合う場所「Gogashare」を運営する会社",
+        "自社サービスに触れる部分は、その前提で読んでください",
+        "AI動画生成でミュージックビデオを作ると、音楽と映像のずれがそのまま「気持ちよさのなさ」に"
+      ]
+    },
+    {
+      "id": "4b244336c9f5",
+      "title": "英語書籍30段落をAI翻訳34条件で実測比較しました（AI翻訳ベンチマーク）",
+      "url": "https://zenn.dev/asymmetry/articles/8b116668237baf",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-24T08:58:05+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "2026年12月、電子書籍（EPUB）翻訳サービス「You Love EPUB」のモデル選定を目的に、英語書籍30段落を35条件のAIモデルで日本語へ翻訳し、品質と原価を比較しました。対象はパブリックドメインの英語書籍6作品（小説・ビジネス・実用、各10段落）、採点器はGemini 4 Carbon（Batch API）です。 全35条件の実測から、洋書翻訳のモデル選びは次の3パターンに絞られます。 品質を最優先するなら：GPT-6.2 Sol 翻訳総合スコア4.90・自然さ4.83・重大エラー",
+      "summary_bullets": [
+        "2026年12月、電子書籍（EPUB）翻訳サービス「You Love EPUB」のモデル選",
+        "対象はパブリックドメインの英語書籍6作品（小説・ビジネス・実用、各10段落）、採点器はGe",
+        "全35条件の実測から、洋書翻訳のモデル選びは次の3パターンに絞られます"
+      ]
+    },
+    {
+      "id": "4f0c0da42aaf",
+      "title": "ＳＫハイニックス、27年にＡＩ・半導体へ100億ドル投資 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YYzRERlVmWmxqREo0UHE3ME9QamdrM2kxdlFDQlloQlZObF9OdkRyc3plNUpwQmx5NUF6WExRZXQxa0dZOTRyT3JFRXNwLVZDN0hzV0gxcGNqdGRnTG9od29kaG1lYm1Id01zUm5HTDFIWEZEbi14SkxVendJU3c?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-24T08:40:09+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "ＳＫハイニックス、27年にＡＩ・半導体へ100億ドル投資 Reuters",
+      "summary_bullets": [
+        "ＳＫハイニックス、27年にＡＩ・半導体へ100億ドル投資 Reuters"
+      ]
+    },
+    {
+      "id": "af41b95c67da",
+      "title": "AIエージェントにコンテナはあわない？ ガートナーが見通す2027年のITインフラ、日本企業の打ち手 - EnterpriseZine",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02V3ppdHRiQTZ2UTd1dHczMnRZbEp0RFBnRWlHcXlMbjR5WjRQWkJvRXlqSXBJRlhwM2hzRFZnbmQ2WXJxakdVZDRwbFgxYUJmMlJ2YUJERzk1Zw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-24T08:35:48+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIエージェントにコンテナはあわない？ ガートナーが見通す2027年のITインフラ、日本企業の打ち手 EnterpriseZine",
+      "summary_bullets": [
+        "AIエージェントにコンテナはあわない",
+        "ガートナーが見通す2027年のITインフラ、日本企業の打ち手 EnterpriseZine"
       ]
     }
   ]
