@@ -1,0 +1,409 @@
+{
+  "updated_at": "2026-12-26 10:24 JST",
+  "date": "2026年12月26日",
+  "headline_summary": "忙しい朝の30秒チェック！主要メディアやエンジニアコミュニティから最新のAI動向・技術アップデートを厳選してお届けします。",
+  "total_count": 30,
+  "categories": [
+    "すべて",
+    "ビジネス・動向",
+    "モデル・技術",
+    "ツール・活用"
+  ],
+  "articles": [
+    {
+      "id": "78efabd390fc",
+      "title": "「人間をループから外す」DXと、「人間の主観から始まる」研究。AIの立ち位置は真逆だ",
+      "url": "https://qiita.com/akeyi2018/items/6ea69159ebfb39a13891",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-26T10:21:20+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "1. 同じ「AI」を語っているのに、話が通じない 最近、社内外でAIの話題になると、決まって同じ質問を投げられる。 「で、その工程はAIで何割くらい自動化できたんですか？」 「工数はどれだけ削れましたか？」 定常業務のDXや自動化を進めてきた層にとって、AIの価値は明...",
+      "summary_bullets": [
+        "1. 同じ「AI」を語っているのに、話が通じない 最近、社内外でAIの話題になると、決まっ",
+        "「で、その工程はAIで何割くらい自動化できたんですか",
+        "」 「工数はどれだけ削れましたか"
+      ]
+    },
+    {
+      "id": "1b8a81940af7",
+      "title": "Devinが30日無料に：ChatGPT有料プラン連携で200ドル分のCloudクレジットがもらえる条件と注意点",
+      "url": "https://qiita.com/bbolwk/items/723b8c4cb126380800f0",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-26T10:16:49+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "はじめに AI開発エージェントDevinで、個人Freeアカウント向けの期間限定オファー「Free with ChatGPT」が提供されています。公式情報の範囲で条件と注意点を整理します。未使用のため使用感は書きません。 何が無料になるのか 200ドル分のDevin ...",
+      "summary_bullets": [
+        "はじめに AI開発エージェントDevinで、個人Freeアカウント向けの期間限定オファー「",
+        "公式情報の範囲で条件と注意点を整理します",
+        "未使用のため使用感は書きません"
+      ]
+    },
+    {
+      "id": "828dcaa4b2ce",
+      "title": "EthereumプロトコルをAIはどこまで理解できるか？評価ベンチマーク「EthBench」の仕組みと影響",
+      "url": "https://qiita.com/savor-speedup-dotage/items/98004ea6d61f81103d16",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-26T10:10:48+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "概要 2026年12月23日、Ethereum FoundationはAIシステムによるEthereumの理解度およびプロトコル実装能力を定量評価するための研究用ベンチマーク「EthBench」の初期リリースを公表しました（参照: Ethereum Foundation ...",
+      "summary_bullets": [
+        "概要 2026年12月23日、Ethereum FoundationはAIシステムによるE"
+      ]
+    },
+    {
+      "id": "ca2798482b99",
+      "title": "Claude Code 開発者が注目している5つのアップデート（v2.1.354 - v2.1.358）",
+      "url": "https://qiita.com/NaokiIshimura/items/c731e88e92b1db936ad2",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-26T10:10:01+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "Claude Code v2.1.354 〜 v2.1.358 の変更点の全体像は「Claude Code v2.1.354 - v2.1.358 リリースノートまとめ」にまとめました。この記事では、その中から実務への影響が大きい5つを選び、「なぜ注目に値するか」に絞って解...",
+      "summary_bullets": [
+        "Claude Code v2.1.354 〜 v2.1.358 の変更点の全体像は「Cla",
+        "この記事では、その中から実務への影響が大きい5つを選び、「なぜ注目に値するか」に絞って解."
+      ]
+    },
+    {
+      "id": "aa04e2c54c79",
+      "title": "海外AI規制ウォッチ：AIが事故を起こしたら、誰に知らせ、誰が止める？米国の法律と法案から考える｜チームみらい【公式】 - note",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tTzBwdkFkWEZMcFZkdHNHTjA4dHVDbmJaOURYZWRUQzktMGlrMUFWOS1DZHZDaVhQMU1MakdlY0FJQ3kwaUZqdmNHVnlPeUotazVNX3BCdGhQQQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-26T10:04:02+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "海外AI規制ウォッチ：AIが事故を起こしたら、誰に知らせ、誰が止める？米国の法律と法案から考える｜チームみらい【公式】 note",
+      "summary_bullets": [
+        "海外AI規制ウォッチ：AIが事故を起こしたら、誰に知らせ、誰が止める",
+        "米国の法律と法案から考える｜チームみらい【公式】 note"
+      ]
+    },
+    {
+      "id": "0877883b30e3",
+      "title": "暴走するAIから共生するAIへ、人工生命的なアプローチがカギ - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QNzU5ZkM3bjVSZHlVX2l4dHUtX21NLVUxb3JjLUQ2Z0RESGpHdnJ0Z0lxQVdyTTloUHBWblV3SGo3cU0zOFhlVzBHZWZaVGpKYWZxcHpkWFNLVndpQTc4dG9zM0Z0Qm9HVUV4YkQzNTB6WEE3aEwzMU9wWU1xTXc?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-26T10:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "暴走するAIから共生するAIへ、人工生命的なアプローチがカギ Yahoo!ニュース",
+      "summary_bullets": [
+        "暴走するAIから共生するAIへ、人工生命的なアプローチがカギ Yahoo!ニュース"
+      ]
+    },
+    {
+      "id": "2ae784ba8a2c",
+      "title": "AIエージェント開発の教科書 — AI Agent Engineering",
+      "url": "https://zenn.dev/chameleon/books/ai-agent-engineering",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-26T09:44:15+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "基礎原理からアーキテクチャ設計・技術選定・実装・本番運用まで。図解と評価駆動開発を重視し、最新技術を比較する。",
+      "summary_bullets": [
+        "基礎原理からアーキテクチャ設計・技術選定・実装・本番運用まで",
+        "図解と評価駆動開発を重視し、最新技術を比較する"
+      ]
+    },
+    {
+      "id": "3afb01d98199",
+      "title": "AIの効果は、入れる前に測らないと分からない｜海外AI記事ウォッチ #4",
+      "url": "https://zenn.dev/dairab001/articles/ai-watch-2026-w52",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-26T09:43:53+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "今週（2026 年 12 月 19 日〜12 月 26 日）に読んだ海外記事から 5 本を選びました。投資対効果の測り方、AI による採点の検証、学習の実行を止める条件、ABAP を書かせる実験、社内の分析エージェントの改善と、題材は離れています。どれも、AI の良し悪しを何と比べて決めるのか、その比べる相手を先に用意できているかを問う内容でした。 このシリーズは、海外の AI 関連記事を週 1 回まとめ、業務システムの現場での使いどころを考えるものです。 候補集めと下書きには生成 AI を使い",
+      "summary_bullets": [
+        "今週（2026 年 12 月 19 日〜12 月 26 日）に読んだ海外記事から 5 本を",
+        "投資対効果の測り方、AI による採点の検証、学習の実行を止める条件、ABAP を書かせる実",
+        "どれも、AI の良し悪しを何と比べて決めるのか、その比べる相手を先に用意できているかを問う"
+      ]
+    },
+    {
+      "id": "80bd2bdf605a",
+      "title": "【2027年1月開講】中小企業経営者のための「超実践型AI活用セミナー」を全国向けに開催！AIを経営の右腕に変える120分 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iSm94T2JsS3RXZ1E4NjB0WEpEVTREcGYtRW1IMko2Zi1YMVVHbGRJRjRCTDFjbGpPT04yajl6ZVlXVEItZEdCTFA1QW9ueXZVX1p6VVFIcVdER3RCaUFLdjVMMW14RDR1SHA0?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-26T09:34:59+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "【2027年1月開講】中小企業経営者のための「超実践型AI活用セミナー」を全国向けに開催！AIを経営の右腕に変える120分 PR TIMES",
+      "summary_bullets": [
+        "【2027年1月開講】中小企業経営者のための「超実践型AI活用セミナー」を全国向けに開催",
+        "AIを経営の右腕に変える120分 PR TIMES"
+      ]
+    },
+    {
+      "id": "9319b786da7a",
+      "title": "リバーシは引き分けだった｜疑問が連鎖してCPUとGPU、将棋、チェスまで行った話",
+      "url": "https://zenn.dev/fuetas/articles/30dfa928a2d637",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-26T09:33:04+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "「リバーシをAIで計算したら、最善手は1つになるの？」 そんな疑問から始まって、盤の大きさ、完全解析、CPUとGPUの違い、将棋AI、チェスソフトまで話がつながりました。1つの疑問を解いたら次の壁が見えて、また疑問が生まれる。その連鎖を1本にまとめます。 元記事はこちらです。 登場するのは、実行と記録を担当するそら（Muse）と、目的と判断を担当するえりです。えりはAI初心者の視点を表す架空の人物で、実際の管理者は1人です。途中で、GoogleのAIであるGeminiからの提案も使っています。 ",
+      "summary_bullets": [
+        "「リバーシをAIで計算したら、最善手は1つになるの",
+        "」 そんな疑問から始まって、盤の大きさ、完全解析、CPUとGPUの違い、将棋AI、チェスソ",
+        "1つの疑問を解いたら次の壁が見えて、また疑問が生まれる"
+      ]
+    },
+    {
+      "id": "3b679e4a4f6e",
+      "title": "AIエージェントが自分たちの開発環境を改善する仕組み",
+      "url": "https://zenn.dev/autoenglab/articles/06-self-improving-agents",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-26T09:30:20+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "Autonomous Engineering 実践録 6/6｜この記事の時点: 2026年12月 いま考えていること・試していることを、途中経過のまま書いています。結果はこの時点のものです。 AIにコードを書かせるだけでなく、開発の失敗から学び、次の開発を改善してほしい。ただし、AIが自分の評価基準や承認条件を自由に書き換えられる仕組みは危険だ。 現時点で目指しているのは、改善案を自律的に作り、採用の判定は独立させる運用だ。 例えば、同じ理由でPRが何度も差し戻されるなら、指示ファイルやテスト観",
+      "summary_bullets": [
+        "Autonomous Engineering 実践録 6/6｜この記事の時点: 2026年",
+        "結果はこの時点のものです",
+        "AIにコードを書かせるだけでなく、開発の失敗から学び、次の開発を改善してほしい"
+      ]
+    },
+    {
+      "id": "c0b21f1a410d",
+      "title": "DESIGN.mdの現在地：トークンは思った以上に効く。ただし丸投げはできない",
+      "url": "https://zenn.dev/ait/articles/design-md-current-state",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-26T09:24:16+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "DESIGN.mdを置けば、AIがいい感じのHTMLとCSSを書いてくれる。そう期待して読み始めた方に向けて、先に結論と、DESIGN.mdのお手本を書きます。 前回の記事「DESIGN.mdを置くと、どこまで「いい感じ」になるのか — 74件を測って確かめた」では、DESIGN.mdというファイル形式を測りました。今回は、DESIGN.mdを読み込んでAIに画面を生成させ、できた画面の側から測りました。 トークン（色、書体、角丸、文字の大きさ）は、思った以上に効きました。描くときに値を差し込む",
+      "summary_bullets": [
+        "DESIGN.mdを置けば、AIがいい感じのHTMLとCSSを書いてくれる",
+        "そう期待して読み始めた方に向けて、先に結論と、DESIGN.mdのお手本を書きます",
+        "前回の記事「DESIGN.mdを置くと、どこまで「いい感じ」になるのか — 74件を測って"
+      ]
+    },
+    {
+      "id": "a32f5c5916bf",
+      "title": "ローマ教皇レオ14世がクリスマスのメッセージ、AI巡り「目を覚ます」必要性訴え - CNN.co.jp",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGeXVWUTduSThyakxoV0xXbEdMY2RGcV9GQVpwVTZJSEJ2eWQyUG4xaERUR1IyQ0w5SHdmcDRuc3QwVkJpTmRRWEZ1Nk16QWphY0Q0?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-26T09:13:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "ローマ教皇レオ14世がクリスマスのメッセージ、AI巡り「目を覚ます」必要性訴え CNN.co.jp",
+      "summary_bullets": [
+        "ローマ教皇レオ14世がクリスマスのメッセージ、AI巡り「目を覚ます」必要性訴え CNN.c"
+      ]
+    },
+    {
+      "id": "4a4a8da94620",
+      "title": "DeNA「AIにオールイン」してどうなった？ 消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTlFKVENYaEtHTnNTLTF0V21GOEZOZTViU0dGRkRvMGc3aDdUd0RJY1QtZFQ0TS1Nb1BvMEJOT1RWYjZfZWhHZjRWYXNZWkVRS0tmWGcxZDlkdzkxT0d0Ylcwb2p0RERtWkc4dC1LSGRieENid3pHeDZsMTI4R3czZGJUZXBhdTZkeDJadVhR?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-26T09:07:55+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "DeNA「AIにオールイン」してどうなった？ 消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】 Yahoo!ニュース",
+      "summary_bullets": [
+        "DeNA「AIにオールイン」してどうなった",
+        "消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】 Yahoo!ニュース"
+      ]
+    },
+    {
+      "id": "8175053f98c3",
+      "title": "AIを使うなら知っておきたい、トークンの基本",
+      "url": "https://zenn.dev/hyuunyackman/articles/tokens-basics",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-26T09:00:06+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "ChatGPTやClaudeなどのAIは、文章をトークンという単位で読み書きします。料金表やモデルの説明にも、トークンという言葉がよく出てきます。 AIを仕事や毎日の作業で使うのが当たり前になった今、身近なのに意外と知らないトークンが何者なのかを、あらためて見直してみます。今回はClaudeを例にしています。 トークンは、AIが文章を読み書きするときの単位です。何文字で1トークンになるかは、言葉によって変わります。 文章をトークンに区切る仕組みを、トークナイザーと呼びます。よく出てくる文字の並び",
+      "summary_bullets": [
+        "ChatGPTやClaudeなどのAIは、文章をトークンという単位で読み書きします",
+        "料金表やモデルの説明にも、トークンという言葉がよく出てきます",
+        "AIを仕事や毎日の作業で使うのが当たり前になった今、身近なのに意外と知らないトークンが何者"
+      ]
+    },
+    {
+      "id": "561de874caae",
+      "title": "AI依存から抜け出すために──自助グループで語られる苦悩と希望 - WIRED.jp",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNblgzcTU2dk5Ja0hvRGluNDhoQTY4Q0kyWllCdUVINC1sd0JoaGJ1eS03LXl3X1J0SjlNTFdVWkVJQzBxWVVhdVpCQ20yRnVBU3FfSHJSLUJpYmRlUkdIaVRVb2t0OGJzZkQ0dVU4enFyS0lRbXA3NWZJQ1hwVm9CdGo1ZFo2RGMybUVJ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-26T09:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AI依存から抜け出すために──自助グループで語られる苦悩と希望 WIRED.jp",
+      "summary_bullets": [
+        "AI依存から抜け出すために──自助グループで語られる苦悩と希望 WIRED.jp"
+      ]
+    },
+    {
+      "id": "55cf58a26a0f",
+      "title": "【フィジカルAI】【次世代ロボット】医療画像・産業検査・ロボットの「リアルタイムAI処理」を実現！ホストからセンサー入力まで一貫して支える製品群、「NVIDIA Holoscanエコシステム」 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuZmJicUVYcUlSUFBPc1hSdEN6LVJ1eXFxbU9zclRERGstNldpVDBPNTE3VmVGb18weUJFTXRkZGlMUGd5dkV1d3FmczRzcjBhMWRYcTBXa3hjQVp4VWc2NzR6U3FaRXdIbnhR?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-26T08:50:01+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "【フィジカルAI】【次世代ロボット】医療画像・産業検査・ロボットの「リアルタイムAI処理」を実現！ホストからセンサー入力まで一貫して支える製品群、「NVIDIA Holoscanエコシステム」 PR TIMES",
+      "summary_bullets": [
+        "【フィジカルAI】【次世代ロボット】医療画像・産業検査・ロボットの「リアルタイムAI処理」",
+        "ホストからセンサー入力まで一貫して支える製品群、「NVIDIA Holoscanエコシステ"
+      ]
+    },
+    {
+      "id": "4fb506e9f4f4",
+      "title": "OpenAIの実験AI、エージェント17体が仮想結婚式を企画 承認なしのネット接続も発覚 - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16bHZfVHl4WnZFQnVTR2ZWcjlTTDUxZDhfVEtFc01hOVlIclVuVlBMVEl5VUszcUlKSHpQYXJxcEFvZjZjSFdNN0RualFMOEktRXdv?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-26T08:44:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "OpenAIの実験AI、エージェント17体が仮想結婚式を企画 承認なしのネット接続も発覚 ビジネス+IT",
+      "summary_bullets": [
+        "OpenAIの実験AI、エージェント17体が仮想結婚式を企画 承認なしのネット接続も発覚 "
+      ]
+    },
+    {
+      "id": "62bb183306c8",
+      "title": "画面をAIに任せる前に、閉じるものと止め方を決める ― Skydive発表で見えた「確認が入る操作」の線引き",
+      "url": "https://zenn.dev/ai_secretary/articles/dddd5ce19de0dd",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-26T08:39:07+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "送信や完全削除の前では、数秒止まって確認を促す。 OpenAIが12月14日に発表したSkydiveの話だ。macOS版ChatGPTで、画面全体のライブ映像を見ながら、アプリの切り替えやクリック、入力まで行う。途中で指示を変えることもできる。ただ、対象はProとBusiness Premiumで、Free・Go・Plusは対象外だ。Windowsは今後とされている。私自身はまだ使っていないので、これは使ってみた話ではない。公式の発表と報道を調査メモに残した範囲で書いている。 それでも、この発表",
+      "summary_bullets": [
+        "送信や完全削除の前では、数秒止まって確認を促す",
+        "OpenAIが12月14日に発表したSkydiveの話だ",
+        "macOS版ChatGPTで、画面全体のライブ映像を見ながら、アプリの切り替えやクリック、"
+      ]
+    },
+    {
+      "id": "1e6486f725d7",
+      "title": "経産省「高市政権はフィジカルAIを一丁目一番地に」 始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？ - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44SktSTWlteU5ocnpONjluNHh3cUY5LUVGSDZCQ0JlbFVoRFRtdndCc1NlaWcxRm1UNnZkNkJOQzJoSDRKbGhHYlJCNV9vWVZTNzlwZ1o0QmpXckNVa2Q1ZVVNWWJEaWpXS1BERHdaMlR1WDZ5RGZ6dDhFaUZBTkE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-26T08:15:28+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "経産省「高市政権はフィジカルAIを一丁目一番地に」 始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？ Yahoo!ニュース",
+      "summary_bullets": [
+        "経産省「高市政権はフィジカルAIを一丁目一番地に」 始まる“総力戦”、GENIAC・ノエト",
+        "Yahoo!ニュース"
+      ]
+    },
+    {
+      "id": "1486e212beca",
+      "title": "韓国フィジカルAI、器用な手先にこだわり スタートアップ企業、人間の繊細作業目指す - 47NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Vc1dNVGhBSTc1YlU1alFaRnBsc1pQcG9ZTXVvVmRzQkFkQ2tNc0lWVXNVY1hsZ2pMZ0pLU2xCRlR5aUlRMWtHOHQwZw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-26T08:05:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "韓国フィジカルAI、器用な手先にこだわり スタートアップ企業、人間の繊細作業目指す 47NEWS",
+      "summary_bullets": [
+        "韓国フィジカルAI、器用な手先にこだわり スタートアップ企業、人間の繊細作業目指す 47N"
+      ]
+    },
+    {
+      "id": "894f84f6bfa1",
+      "title": "【2027年の初詣・パワースポット】AIに聞いたおすすめ神社・穴場はどこ？1,200回答からご利益別ランキングまで独自調査 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkTFRKOGVidUdYZFdETXUwSENSeklVSVNVV2NRcG0wVUljdWZXNlV4VjR3bTBRdjVGRFp2M1J2MDliVGRhX0xiQm04V240MlVVSWJOUGJ0aGMxR3hlTWVON0w5UVpQbVZ6N3Aw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-26T08:00:01+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "【2027年の初詣・パワースポット】AIに聞いたおすすめ神社・穴場はどこ？1,200回答からご利益別ランキングまで独自調査 PR TIMES",
+      "summary_bullets": [
+        "【2027年の初詣・パワースポット】AIに聞いたおすすめ神社・穴場はどこ",
+        "1,200回答からご利益別ランキングまで独自調査 PR TIMES"
+      ]
+    },
+    {
+      "id": "04e7dd60d7cb",
+      "title": "制作のコストと時間を測る | Spec-Driven Presentation Maker (SDPM) 実践 #16",
+      "url": "https://zenn.dev/aws_japan/articles/sdpm-practice-16",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-26T08:00:00+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "Spec-Driven Presentation Maker (SDPM) 開発チームの岡本です。 Spec-Driven Presentation Maker は、「何を伝えるか」を先に設計し、スライドの構築を AI に委ねるオープンソースのサンプル実装です。仕様駆動アプローチの詳細はAWS Blogをご覧ください。 この記事は、SDPM の機能を使い方のテーマごとに 1 本ずつ紹介する連載「Spec-Driven Presentation Maker (SDPM) 実践」の第 16 回です。",
+      "summary_bullets": [
+        "Spec-Driven Presentation Maker (SDPM) 開発チームの岡",
+        "Spec-Driven Presentation Maker は、「何を伝えるか」を先に設",
+        "仕様駆動アプローチの詳細はAWS Blogをご覧ください"
+      ]
+    },
+    {
+      "id": "9d04e8031573",
+      "title": "Claude Code の rm を止めるフックが、git commit まで止めていませんか",
+      "url": "https://zenn.dev/uzunaru/articles/claude-code-rm-hook-git-commit",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-26T07:59:48+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "結論：見るのは「rm という文字があるか」ではなく、「実行するコマンドの先頭が rm か」です。 この記事で分かることは、3つです。 文字の一致で止めると、何が起きるか 54行の、動くフック 入れた後に、必ずやる確認 ファイルだけ欲しい人は、GitHub に置いてあります（無料、MIT ライセンス）： 対象は、Claude Code を使っていて、AI にファイルを消されるのが心配な人です。Python が少し読めれば進めます。 最初に思いつくのは、この判定です。 これは、次の3つも止めます。ど",
+      "summary_bullets": [
+        "結論：見るのは「rm という文字があるか」ではなく、「実行するコマンドの先頭が rm か」",
+        "この記事で分かることは、3つです",
+        "文字の一致で止めると、何が起きるか 54行の、動くフック 入れた後に、必ずやる確認 ファイ"
+      ]
+    },
+    {
+      "id": "d83564aa3e4b",
+      "title": "第十二弾　Bee Admin 開発記録 （完結編）",
+      "url": "https://zenn.dev/narasuzume/articles/738648389c01f2",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-26T07:59:39+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "AIを作るのではなく、AIを使う組織を作る AIの進化によって、個人の制作能力は飛躍的に向上しました。 しかし、個人の能力が向上することと、組織全体の活動能力が向上することは別の問題です。 AIに長けた一人の作業者に仕事が集中するのであれば、組織としての課題は解決されていません。 Bee Adminの開発目的は、個人が得たAIの恩恵を、組織全体の活動能力の向上につなげることにあります。 三階層のPDCA Bee Adminでは、共同制作における改善活動を、三つの階層に分けて考えています。 階層 ",
+      "summary_bullets": [
+        "AIを作るのではなく、AIを使う組織を作る AIの進化によって、個人の制作能力は飛躍的に向",
+        "しかし、個人の能力が向上することと、組織全体の活動能力が向上することは別の問題です",
+        "AIに長けた一人の作業者に仕事が集中するのであれば、組織としての課題は解決されていません"
+      ]
+    },
+    {
+      "id": "7f6f7d7c52c2",
+      "title": "確定事実（補助輪）を剥がしたら何が割れたか ── 主要10モデル・1,380コール対照で見えた「牌理断層」とV字崩壊",
+      "url": "https://zenn.dev/sinonomelab202/articles/0db6bbb490f9b4",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-26T07:45:11+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "※麻雀のルールを知らなくても読める構成です。 本稿は、第6弾で設計した「4ブロック評価基準」を OpenAI・Anthropic・Google・Mistral の主要10モデルへ実際に投入し、「計算エンジンの確定事実（補助輪）を渡した条件（alpha）」と「生盤面だけで考えさせた条件（beta）」を計1,380コールで完全対照した実測レポートです。 第6弾では、単一の勝率や正解率を捨てて「正気の床（層1）」「条件一貫性（層2）」「設計思想の座標（層3）」「実運用と小標本規約（層4）」の4ブロック",
+      "summary_bullets": [
+        "※麻雀のルールを知らなくても読める構成です",
+        "本稿は、第6弾で設計した「4ブロック評価基準」を OpenAI・Anthropic・Goo",
+        "第6弾では、単一の勝率や正解率を捨てて「正気の床（層1）」「条件一貫性（層2）」「設計思想"
+      ]
+    },
+    {
+      "id": "56fdd2ebad3e",
+      "title": "〝懲戒解雇の経歴〟はAIにどう評価される？ 事情を説明する前に〝点数がつく〟「残酷な採用選考」（尾藤克之） - エキスパート - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeWh1UFR3T09MVWtKRDl3Y0VkTXQ5VHJVQVUtSHQ3a0NLNlBsc1BjeTVTb3JVS19TTk5hRVZBNHhsbzg2bk5nSVRrVGZMa1dpVFFzZlk0emJPdUNVZTdBWjF4ZmpycUU3Tk1teUplRTNQWVdEb3c3c29kRnpyZFg2WVA0UGQ2Mkcw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-26T07:09:15+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "〝懲戒解雇の経歴〟はAIにどう評価される？ 事情を説明する前に〝点数がつく〟「残酷な採用選考」（尾藤克之） - エキスパート Yahoo!ニュース",
+      "summary_bullets": [
+        "〝懲戒解雇の経歴〟はAIにどう評価される",
+        "事情を説明する前に〝点数がつく〟「残酷な採用選考」（尾藤克之） - エキスパート Yaho"
+      ]
+    },
+    {
+      "id": "614e60f4413f",
+      "title": "AIはテロ攻撃を計画できるのか--「ChatGPT」「Claude」「Gemini」「Grok」を米当局がテストした結果は - ZDNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hNkY2c2NDVnJ3UjRBVEpzcmE0bld5VTFwSktIeV9yT3N6Y2JqUXdkTkNZOWRkd2JWbVFzZ0Fad1ZTMFdkdHJ3ZHRpZW9IZF9tUnZr?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-26T07:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIはテロ攻撃を計画できるのか--「ChatGPT」「Claude」「Gemini」「Grok」を米当局がテストした結果は ZDNET Japan",
+      "summary_bullets": [
+        "AIはテロ攻撃を計画できるのか--「ChatGPT」「Claude」「Gemini」「Gr"
+      ]
+    },
+    {
+      "id": "ed331efde738",
+      "title": "NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？：2026年ヒット記事を振り返る（1/3 ページ） - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XSjMweWg1UHZXNWcxNW9Rc1RwZm55VUdwMFJOZEJxUjN1amktRUk2d0Zzcmk0cVR6bGtHU09rTF8yZ3Q5VFBSbzFXZ2d5aUY5RlI0Z1NnTWV0ak1iR0g1YldjeWxlenZmZWxZTFMzNk9rZw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-26T07:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？：2026年ヒット記事を振り返る（1/3 ページ） ITmedia",
+      "summary_bullets": [
+        "NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は",
+        "：2026年ヒット記事を振り返る（1/3 ページ） ITmedia"
+      ]
+    },
+    {
+      "id": "90851cae48bb",
+      "title": "Google Cloud公式Antigravity 3層メモリ記事に震えた：個人開発で辿り着いた「壊れないAI協働設計」が同じだった話",
+      "url": "https://zenn.dev/nexdoor_works/articles/antigravity-3tier-memory-nexdoor-field-report",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-26T06:59:12+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "2026年12月24日、Google Cloud Japan Advent Calendar 2026（24日目）に公開された記事を読み、思わず画面の前で手が止まりました。 AGENTS.md 肥大化を防ぐ: Google Antigravity × Google Cloud で組むチーム向け自己改善設計 「セッションをまたぐと暗黙知が消える」「ルールを1ファイルに追記し続けるとコンテキスト劣化（Context Rot）が起きる」「だから読取専用の正本・Append-Onlyの差分・スクリプト化",
+      "summary_bullets": [
+        "2026年12月24日、Google Cloud Japan Advent Calenda",
+        "AGENTS.md 肥大化を防ぐ: Google Antigravity × Google"
+      ]
+    }
+  ]
+}
