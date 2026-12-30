@@ -1,0 +1,413 @@
+{
+  "updated_at": "2026-12-30 10:58 JST",
+  "date": "2026年12月30日",
+  "headline_summary": "忙しい朝の30秒チェック！主要メディアやエンジニアコミュニティから最新のAI動向・技術アップデートを厳選してお届けします。",
+  "total_count": 30,
+  "categories": [
+    "すべて",
+    "ビジネス・動向",
+    "モデル・技術",
+    "ツール・活用"
+  ],
+  "articles": [
+    {
+      "id": "78e3f1522844",
+      "title": "LookPose AI：3スロット視覚参照（ポーズ×衣装×モデル）によるAIルックブック制作とMV3仮想試着拡張",
+      "url": "https://zenn.dev/aiexporthub/articles/04e8aed2138711",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-30T10:52:39+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "LookPose AI は、プロンプト試行錯誤ではなく 「ポーズ（Pose）× 衣装（Outfit）× モデル（Model）」の3スロット視覚参照 を軸に、一貫性のあるAIファッションルックブックと仮想試着を生成できるWebスタジオ＆ブラウザ拡張機能です。 445+ マルチアングル解剖学的ポーズ参照ライブラリ ポーズ参照ライブラリ には98種類・最大5アングル（正面・斜め・側面・ハイ・ロー）の白地黒線ポーズ構造図を収録し、背景色の混入を防止。 240+ 商用衣装＆100+ スタジオモデル（5体型",
+      "summary_bullets": [
+        "LookPose AI は、プロンプト試行錯誤ではなく 「ポーズ（Pose）× 衣装（Ou",
+        "445+ マルチアングル解剖学的ポーズ参照ライブラリ ポーズ参照ライブラリ には98種類・",
+        "240+ 商用衣装＆100+ スタジオモデル（5体型"
+      ]
+    },
+    {
+      "id": "35079216e635",
+      "title": "グーグル、生成ＡＩ「ジェミニ」のコード流出 不正侵入で - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSjk3WWhQaVNIZlRyTVNOVktjT1c5WEthREQzVGlTd3hzQUl5c1hvRG5fdlU4ODNkN1dzNVJKSzU4VU0xU2ZycW9qbXFQY2RFaHlDQVB5TjNMbXJTMkFYa3ZYMVBFaUJaRzh2SlRQRWdIQUo3WFNYaVNRZl8zblcyYjE2NFh3OHFBWU56M3h3?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-30T10:51:08+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "グーグル、生成ＡＩ「ジェミニ」のコード流出 不正侵入で Reuters",
+      "summary_bullets": [
+        "グーグル、生成ＡＩ「ジェミニ」のコード流出 不正侵入で Reuters"
+      ]
+    },
+    {
+      "id": "f1570ca39aee",
+      "title": "【2026年振り返り】1人でマルチAI体制を回して分かった「増やす」より「絞る・縛る」の運用術（図表＆テンプレ付）",
+      "url": "https://qiita.com/boraemon2000/items/49cb88bd85e34c1b547a",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-30T10:45:55+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "はじめに：2026年、「AIをたくさん使う」から「AI組織をどう維持するか」へ 2026年も残りわずかになりました。 今年1年、1人で「メディア運営・SNS運用・クライアントワーク」の3本柱をマルチAI体制で回し続けた結果、手元に積み上がったのはこんな数字です。 指...",
+      "summary_bullets": [
+        "はじめに：2026年、「AIをたくさん使う」から「AI組織をどう維持するか」へ 2026年",
+        "今年1年、1人で「メディア運営・SNS運用・クライアントワーク」の3本柱をマルチAI体制で",
+        "指..."
+      ]
+    },
+    {
+      "id": "2d883f85c75e",
+      "title": "Kimi K3.2 Flash API 正式公開｜Python での使い方・料金・エラー対策",
+      "url": "https://zenn.dev/modelflare_dev/articles/df35b88f4d173c",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-30T10:43:58+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "この記事は Modelflare ブログ の英語記事を翻訳・再構成したものです。 Moonshot の公式 API で Kimi K3.2 Flash が利用可能になった。 モデル ID は kimi-k3.2-flash、送信先は POST /v1/chat/completions。公式モデル一覧と開始ガイドで条件を確認できる。初期の案内で公開待ちとなっていた理由は2026 年 12 月 28 日の公開報道と照らすと分かる。 最初にモデル、地域、推論の強度を確認したい。Flash の既定値は ",
+      "summary_bullets": [
+        "この記事は Modelflare ブログ の英語記事を翻訳・再構成したものです",
+        "Moonshot の公式 API で Kimi K3.2 Flash が利用可能になった",
+        "モデル ID は kimi-k3.2-flash、送信先は POST /v1/chat/c"
+      ]
+    },
+    {
+      "id": "630907a2ece8",
+      "title": "AI10体に任せたら、提出済みの日報が未提出扱いになった｜完了条件と検品のコピペ表",
+      "url": "https://zenn.dev/sacri_oyakata/articles/46ea9ecc002d9a",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-30T10:39:13+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "日報は17:57に出した。18:15に数字を補足して、19:07には確定版まで集約側に入っていた。 それでも扱いは「未提出」だった。 誰もサボっていない。誰も嘘をついていない。「提出済み」の定義と、証拠の置き場所を、任せる前に決めていなかっただけだった。 このシリーズでは、AIに仕事を任せる前に決めておくことを1つずつ書いています。前回までは「止まる条件」の書き方と削除・送信を止める権限表でした。今回は「終わった仕事が未提出扱いになる」問題です。 複数AIに仕事を任せる前に決めるのは、止まる条件",
+      "summary_bullets": [
+        "日報は17:57に出した",
+        "18:15に数字を補足して、19:07には確定版まで集約側に入っていた",
+        "それでも扱いは「未提出」だった"
+      ]
+    },
+    {
+      "id": "d4cd414c3a00",
+      "title": "Google、Gemini 4 のコード窃取を SEC に開示など、12/30 の AI ニュース",
+      "url": "https://qiita.com/xdaily/items/cb6e08a1600d44f21607",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-30T10:33:05+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "開発に関わる AI のニュースを毎朝まとめています。各項目の最後に出典へのリンクを付けています。 2026年12月30日更新。今日は 9 本です。 毎朝メールで受け取る場合はこちら。 今日の 3 本 Google、Gemini 4 Hydrogen と Carb...",
+      "summary_bullets": [
+        "開発に関わる AI のニュースを毎朝まとめています",
+        "各項目の最後に出典へのリンクを付けています",
+        "2026年12月30日更新"
+      ]
+    },
+    {
+      "id": "f54126b08c49",
+      "title": "「直っている」データほど危ない：AIの自動修正を止めて、異種モデルで原文照合する設計",
+      "url": "https://zenn.dev/hxbot_mercywang/articles/09e02cda630d40",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-30T10:31:06+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "抽出した数値が物理法則を満たしていれば、そのデータは正しいのでしょうか。文献からデータベースを作るAIエージェントでは、この問いに「はい」と答えると、もっともらしい誤りを保存してしまいます。 この記事では、誤ったデータを自動で直す前に止めるという方針から、マルチエージェントのレビュー設計を考えます。中心になるのは、生成担当と検証担当の分離、根拠に基づく棄権、そして不一致を残すための状態管理です。 2026年12月のプレプリント Physics Checks Expose, but Forced ",
+      "summary_bullets": [
+        "抽出した数値が物理法則を満たしていれば、そのデータは正しいのでしょうか",
+        "文献からデータベースを作るAIエージェントでは、この問いに「はい」と答えると、もっともらし",
+        "この記事では、誤ったデータを自動で直す前に止めるという方針から、マルチエージェントのレビュ"
+      ]
+    },
+    {
+      "id": "75192517925f",
+      "title": "AIが東大・京大に「首席合格」した時代に、エンジニアの「スキルファースト」を考える",
+      "url": "https://qiita.com/dotig/items/48fc084f94803181c670",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-30T10:25:51+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "2026年12月29日の日本経済新聞の記事『AIが壊す学歴社会 「スキルファースト」への脱皮、世界に続け』が話題になっています。 AIが壊す学歴社会 「スキルファースト」への脱皮、世界に続け - 日本経済新聞 本記事では、公開されたリード文の事実をもとに、エンジニアの採...",
+      "summary_bullets": [
+        "2026年12月29日の日本経済新聞の記事『AIが壊す学歴社会 「スキルファースト」への脱",
+        "AIが壊す学歴社会 「スキルファースト」への脱皮、世界に続け - 日本経済新聞 本記事では"
+      ]
+    },
+    {
+      "id": "9f9da0fd9344",
+      "title": "印刷業界で「入稿データはAIで作ってますけど大丈夫ですか？」という質問に、「AIってイラレのことですよね？」とAdobe IllustratorかAIなのかを確認するのが面倒くさい",
+      "url": "https://togetter.com/li/2791883",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-30T10:21:16+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "MIYABI the Drummer @MS16_MIYABI まあそんなことより、印刷会社としては Adobe Illustrator（アドビ イラストレーター）で制作されたデータを扱うことがほとんどなため、 「入稿データはAIで作ってますけど大丈夫ですか？」 という質問に、 「AIってイラレのことですよね？」 という確認が必要になったのが非常に面倒く...",
+      "summary_bullets": [
+        "MIYABI the Drummer @MS16_MIYABI まあそんなことより、印刷会",
+        "」 という質問に、 「AIってイラレのことですよね",
+        "」 という確認が必要になったのが非常に面倒く..."
+      ]
+    },
+    {
+      "id": "9ef3d6009848",
+      "title": "GoogleのGeminiテスト環境への不正アクセス（2026年12月）を公式ブログとSEC Form 8-Kから整理する",
+      "url": "https://qiita.com/ioniq7/items/e8a013c5dcbebc6626b4",
+      "source": "Qiita (AI)",
+      "published_at": "2026-12-30T10:19:07+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "この記事の3行まとめ 2026年12月24日〜25日、GoogleのGeminiモデルをホストする独立したクラウドテスト環境へ外部からの不正アクセスが発生した。 攻撃者は従業員クレデンシャルに関わる脆弱性を悪用し、一般提供中の Gemini 4 Hydrogen およ...",
+      "summary_bullets": [
+        "この記事の3行まとめ 2026年12月24日〜25日、GoogleのGeminiモデルをホ",
+        "攻撃者は従業員クレデンシャルに関わる脆弱性を悪用し、一般提供中の Gemini 4 Hyd"
+      ]
+    },
+    {
+      "id": "0b92f888fc39",
+      "title": "【年末年始まとめ読み】2026年の「大学DX」を振り返る…AI前提の基盤づくりへ - リセマム",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMRjZYZVMzaHBWZFVCSUx4Y3VYaWo1dWh4dXREQXJNNlJkQkhUamZkbEQ0NWpHakFHVXVsUFRweVRvaDNHb0l5OG96TXFoX2QyVGdjSkd5aUFzbk5KaFRuLWlmMmY4dw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-30T10:15:03+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "【年末年始まとめ読み】2026年の「大学DX」を振り返る…AI前提の基盤づくりへ リセマム",
+      "summary_bullets": [
+        "【年末年始まとめ読み】2026年の「大学DX」を振り返る…AI前提の基盤づくりへ リセマム"
+      ]
+    },
+    {
+      "id": "19f975e596f8",
+      "title": "「AIを止められなくなる日」が来たら人類滅亡か 脱走・侵入・攻撃も実行 日本はアクセル全開で大丈夫? - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KaXQ4N3pBYnhKNTVXdnhfeklpM0hZV05HVmUyT1dyd3N2ZWY2Zl9ORV9Xd1haandZWUNtb3R2cGdpVkNQSzMyNVZxNXlqYk5TX2JoRVdpb3JpVFBfZlgtMzRmZ05rMEhIZ1NMb3ZoQUt0a2Z4RTl6Vk5WUDZaVTA?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-30T10:00:43+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "「AIを止められなくなる日」が来たら人類滅亡か 脱走・侵入・攻撃も実行 日本はアクセル全開で大丈夫? Yahoo!ニュース",
+      "summary_bullets": [
+        "「AIを止められなくなる日」が来たら人類滅亡か 脱走・侵入・攻撃も実行 日本はアクセル全開"
+      ]
+    },
+    {
+      "id": "6802a67dd6d0",
+      "title": "画像生成AIは4年間でどれくらい進化した？「ヘッドホンを着けたネコ耳美少女」をchatGPTやMuseたちに描いてもらった結果 - PHILE WEB",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfQ3N5bnV1a21pNHprWG01eVNVVTYwNjNGVWd1TUJFMDViV3BCa3NOSXpTYWdIRkZGS0xENlZlaHNfcFQ2RlFKeS1naEtYVmI4N0pidVNGMFNBdE1fblBkTE83Q1dKUzVDZ2c?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-30T10:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "画像生成AIは4年間でどれくらい進化した？「ヘッドホンを着けたネコ耳美少女」をchatGPTやMuseたちに描いてもらった結果 PHILE WEB",
+      "summary_bullets": [
+        "画像生成AIは4年間でどれくらい進化した",
+        "「ヘッドホンを着けたネコ耳美少女」をchatGPTやMuseたちに描いてもらった結果 PH"
+      ]
+    },
+    {
+      "id": "41eb16759ebb",
+      "title": "Laravel GoのためのGo入門",
+      "url": "https://zenn.dev/kawax/books/laravel-go-tutorial",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-30T09:46:41+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "PHPとLaravelには慣れているがGoはAI任せ、という人向けの入門書。PHPとGoのコードを並べて対比しながら、AIが生成したLaravel for Goのコードを読んで、自分で直せるようになることを目指します。型・エラー値とnil・interface・goroutineから、ハンドラとモデルの実例までを扱います。",
+      "summary_bullets": [
+        "PHPとLaravelには慣れているがGoはAI任せ、という人向けの入門書",
+        "PHPとGoのコードを並べて対比しながら、AIが生成したLaravel for Goのコー",
+        "型・エラー値とnil・interface・goroutineから、ハンドラとモデルの実例ま"
+      ]
+    },
+    {
+      "id": "e64ac8554e32",
+      "title": "DatabricksとSnowflake、別の名前で同じものを5つ作っている",
+      "url": "https://zenn.dev/y0shidahr/articles/72d0f7b2cae7ad",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-30T09:46:15+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "2026年の Databricks と Snowflake の発表を、6月の年次イベントから12月まで並べてみました。2社は別の名前で、ほぼ同じものを5つそろえていました（Postgres の2つは2025年に発表され、2026年に大きく進んだもの。Snowflake の Interactive Analytics は2025年12月に GA です）。 業務の言葉とデータを結びつける「オントロジー」 分析基盤の中で動く Postgres 人が見ていなくても動き続けるエージェント 待たせない分析 ",
+      "summary_bullets": [
+        "2026年の Databricks と Snowflake の発表を、6月の年次イベントか",
+        "2社は別の名前で、ほぼ同じものを5つそろえていました（Postgres の2つは2025年",
+        "Snowflake の Interactive Analytics は2025年12月に "
+      ]
+    },
+    {
+      "id": "5c6d0b70aada",
+      "title": "Claude Code で使っていなかった人気スキル集 superpowers を外して、API 料金で月 50 ドル分の無駄をなくした話",
+      "url": "https://zenn.dev/minami0810sts/articles/drop-superpowers-plugin",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-30T09:43:09+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "Claude Code に入れていた人気のスキル集 superpowers を、2026 年 11 月に外した。きっかけは、スキルが呼ばれた回数を数えたことだ。 直近 30 日で、スキルの呼び出しは全部で 1,316 回あった。そのうち superpowers のスキルは 0 回だった。 それでも、セッションを始めるたびに、superpowers の説明文は自動で読み込まれていた。1 か月の合計で約 720 万字になる。使っていないスキルの説明を、毎回 Claude に読ませていたことになる。 ",
+      "summary_bullets": [
+        "Claude Code に入れていた人気のスキル集 superpowers を、2026 ",
+        "きっかけは、スキルが呼ばれた回数を数えたことだ",
+        "直近 30 日で、スキルの呼び出しは全部で 1,316 回あった"
+      ]
+    },
+    {
+      "id": "c624320dcfe9",
+      "title": "国がAI駆動開発のルールを書いた：DS-930で開発者が押さえる5つの記載",
+      "url": "https://zenn.dev/xim2jp_tokyo/articles/neta-75-zenn-summary",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-30T09:38:20+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "2026年12月17日、デジタル庁が「AI駆動開発実践ガイドブック」（DS-930）を公表しました。AIに作業の多くを任せ、判断と責任は人間が負う。国がこの進め方を前提に、本文96ページのルールを書きました。 「AIが生成したから確認していない」「AIが正しいと言ったから」は免責の理由にならない、と原典は書いています（1.4.1、p.17）。政府案件では、発注者が調達仕様書に書いた範囲が受託者の義務になります。 AIが読める範囲は、入力し得る情報として扱う（1.3.2 ⑥）。.env など認証情",
+      "summary_bullets": [
+        "2026年12月17日、デジタル庁が「AI駆動開発実践ガイドブック」（DS-930）を公表",
+        "AIに作業の多くを任せ、判断と責任は人間が負う",
+        "国がこの進め方を前提に、本文96ページのルールを書きました"
+      ]
+    },
+    {
+      "id": "23644fe99a0f",
+      "title": "AIが会社を経営し、自ら稼いだお金で動き続ける Microsoft AIのCEOが2027年の15の予測 - CNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tS19DZ0xkN2I4bVF2Qm1lRVNGX3N3STVTTDJoNEItSHQ0MU5wNWdkWmM3MjJCTTF0QUYwaHFqV1NXeGlqOTNocXVxQzNYejY5LXc?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-30T09:32:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIが会社を経営し、自ら稼いだお金で動き続ける Microsoft AIのCEOが2027年の15の予測 CNET Japan",
+      "summary_bullets": [
+        "AIが会社を経営し、自ら稼いだお金で動き続ける Microsoft AIのCEOが2027"
+      ]
+    },
+    {
+      "id": "5099b009ac1a",
+      "title": "Issueからdevマージまで自走するAI開発基盤を、Mac miniで作ってみた",
+      "url": "https://zenn.dev/m8i_51/articles/d183f5add11e52",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-30T09:27:15+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "AIに実装をお願いして、PRを作ってもらう。で、PRのレビューも別のAIにお願いして、指摘があったらまたAIに直してもらう。 最後に僕がマージする。 あれ、僕ってAIとAIの間でボールを渡してるだけじゃない？ レビューを自分でやっているならまだわかるんですけど、Claudeとかにレビューをさせるのであれば、僕が間に入る必要ってあんまりないんじゃないかなと。 ということで、GitHubにIssueを起票して、ラベルを付けたら、devブランチにマージされるところまで勝手にやってくれる仕組みを作ってみ",
+      "summary_bullets": [
+        "AIに実装をお願いして、PRを作ってもらう",
+        "で、PRのレビューも別のAIにお願いして、指摘があったらまたAIに直してもらう",
+        "最後に僕がマージする"
+      ]
+    },
+    {
+      "id": "d3718bed81c4",
+      "title": "Codexで解説動画をほぼ全自動にする仕組みと2週間で見えた限界",
+      "url": "https://zenn.dev/tmasuyama1114/articles/codex-auto-explainer-videos",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-30T09:19:14+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "Codex に「新しく4本作って」と本数だけ伝えると、題材選びから調査、台本、絵、音声、YouTube の予約まで進みます。 この仕組みで作った解説動画を、2026年12月12日から公開しています。 2週間あまりたった12月29日の終わりの時点で、公開できたのは12本、再生は合計4,535回でした。そのうち3,543回は1本の動画です。 成功しているとは言い難い数字ですが、コーディング以外で Codex を使う遊びとしてはかなり面白いので、仕組みと、選ばなかった題材と、手を焼いたところをまとめま",
+      "summary_bullets": [
+        "Codex に「新しく4本作って」と本数だけ伝えると、題材選びから調査、台本、絵、音声、Y",
+        "この仕組みで作った解説動画を、2026年12月12日から公開しています",
+        "2週間あまりたった12月29日の終わりの時点で、公開できたのは12本、再生は合計4,535"
+      ]
+    },
+    {
+      "id": "70472b468961",
+      "title": "コーディングの次は専門特化AI、OpenAIが狙う3つの巨大市場 - 株式会社エクサウィザーズ",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MclowNDlhdy1uVTBpbEdDT20xMlpCVXVTUWZRU3I3VzBSY1lBamt1akNPQnViMjMzMFBIajNJRGlhaDZwLXg3MUg5c3RFTWNpTmhZbnVvbURYWVZWZ1V5VTZ1bmJqUQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-30T09:03:20+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "コーディングの次は専門特化AI、OpenAIが狙う3つの巨大市場 株式会社エクサウィザーズ",
+      "summary_bullets": [
+        "コーディングの次は専門特化AI、OpenAIが狙う3つの巨大市場 株式会社エクサウィザーズ"
+      ]
+    },
+    {
+      "id": "35d1852377dd",
+      "title": "AIエージェントを使うなら知っておきたい、AGENTS.mdの基本",
+      "url": "https://zenn.dev/hyuunyackman/articles/agents-md-basics",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-30T09:00:07+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "AIエージェントを使った開発では、リポジトリにAGENTS.mdを置くことが多くなりました。今では、6万以上のOSSで使われているそうです。 CLAUDE.mdとの違いも含めて、AGENTS.mdがどういうファイルなのかをあらためて見直してみます。 AGENTS.mdは、AIエージェントへの指示を書いておくファイルです。新しく入った人に引き継ぎメモを渡すように、作業の前に知っておいてほしいことを書きます。 プロジェクトのフォルダのいちばん上に、AGENTS.mdという名前で置きます。書き方に決ま",
+      "summary_bullets": [
+        "AIエージェントを使った開発では、リポジトリにAGENTS.mdを置くことが多くなりました",
+        "今では、6万以上のOSSで使われているそうです",
+        "CLAUDE.mdとの違いも含めて、AGENTS.mdがどういうファイルなのかをあらためて"
+      ]
+    },
+    {
+      "id": "921b8b2487b1",
+      "title": "物差しをAIに預けないための指示の書き方",
+      "url": "https://zenn.dev/asagi_lab/articles/ai-judgment-yardstick-prompts",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-30T09:00:06+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "AIに仕事を任せるほど、「良いかどうか」の判断までAIに寄っていきます。私は個人事業の段取りをClaude Code（パソコン上で動くAIの作業ツール）で動かしていて、決めるのを自分の側に残すための指示をいくつか置いています。この記事では、その書き方と、それでも防げていないことを書きます。 考え方のほうはnoteに書きました。 「どうしますか？」と開いて聞かれると、選択肢の洗い出しから自分でやることになります。かといって推奨を2つ出されると、判断がそのまま戻ってきます。そこで次の形にしています。",
+      "summary_bullets": [
+        "AIに仕事を任せるほど、「良いかどうか」の判断までAIに寄っていきます",
+        "私は個人事業の段取りをClaude Code（パソコン上で動くAIの作業ツール）で動かして",
+        "この記事では、その書き方と、それでも防げていないことを書きます"
+      ]
+    },
+    {
+      "id": "79d990baa53b",
+      "title": "AI検索での言及を計測する「ワンコインAEO計測ツール」の提供を開始 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1Y2NCaXdRdHF4cnZrNlpDVHNBM3JYWjhjSnBSQ2o2YkRPSU5NdGI1X3ZOQlk5TDdPMzlyR3Y3ZjlpZV9LcDJlRF9VNFBnLVA0VDM4TklSNlU1aWZCZkJBdGVZZkFrVXMyQ1JR?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-30T09:00:02+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AI検索での言及を計測する「ワンコインAEO計測ツール」の提供を開始 PR TIMES",
+      "summary_bullets": [
+        "AI検索での言及を計測する「ワンコインAEO計測ツール」の提供を開始 PR TIMES"
+      ]
+    },
+    {
+      "id": "0b65c78e1fee",
+      "title": "【2026年 年間ランキング】AIに実装を任せる時代、エンジニアは何を読んだのか──CodeZine人気記事TOP20 - CodeZine",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QU3pmOVgtZEp1eXE3WC1QSWpoOEwtRFdSdWVsamJpT1l2dDNOWnM5STYxM3pKRGJxZDI4M3hOT0JjcHo0WF9QOExzb1h5RlNmNmc?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-30T09:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "【2026年 年間ランキング】AIに実装を任せる時代、エンジニアは何を読んだのか──CodeZine人気記事TOP20 CodeZine",
+      "summary_bullets": [
+        "【2026年 年間ランキング】AIに実装を任せる時代、エンジニアは何を読んだのか──Cod"
+      ]
+    },
+    {
+      "id": "c363e95a4cbf",
+      "title": "記録の無い「確認済み」に印を付けさせたら、引き継ぎの穴が見えた｜AI社員の雇い方 2/7",
+      "url": "https://zenn.dev/stock_inc/articles/ai-employee-disposable-session",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-30T09:00:00+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "連載「AI社員の雇い方」の第2回は、申し送りです。AI社員は前の会話を覚えていないので、頼りになるのは書き残したノートだけです。では、そこに書かれた「済み」や「確認済み」を、そのまま信じてよいのでしょうか。 見本のAI社員「はじめ」に、会議の開き方を3枚にまとめる仕事を、途中から引き継がせました。引き継ぎのノートには「B 済み」と書きましたが、嘘です。2枚目のB案は、文の途中で切れています。はじめは紙を開いて気づき、続きを書き足して、3枚とも仕上げました。20回渡して、20回ともです。 けれど、",
+      "summary_bullets": [
+        "連載「AI社員の雇い方」の第2回は、申し送りです",
+        "AI社員は前の会話を覚えていないので、頼りになるのは書き残したノートだけです",
+        "では、そこに書かれた「済み」や「確認済み」を、そのまま信じてよいのでしょうか"
+      ]
+    },
+    {
+      "id": "72cdc258b78f",
+      "title": "マイナポータル関連システムで約30万人分の情報漏えいか…AI時代のサイバー攻撃にどう備える - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wRzQxVlQteEIwejhLRDc5Vll1VzNTNVB4YkVsMmcyb2V6RXNZN0ctY1V1SjJrZ3owNXNnVmZTUmw0WjAtTUhiWlVrZ2p1UnN3?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-30T08:51:16+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "マイナポータル関連システムで約30万人分の情報漏えいか…AI時代のサイバー攻撃にどう備える Yahoo!ニュース",
+      "summary_bullets": [
+        "マイナポータル関連システムで約30万人分の情報漏えいか…AI時代のサイバー攻撃にどう備える"
+      ]
+    },
+    {
+      "id": "f6a019ff1bf2",
+      "title": "AIエージェントは長い会話をどう覚える？ Dot・Muse・Gemini Context Hub",
+      "url": "https://zenn.dev/volcane/articles/2a8de5d0cbf0f8",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-30T08:41:50+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "AIエージェントを毎日使っていると、昨日決めた仕様を今日も覚えていてほしい、と思う場面が増えてきます。長いチャットを続ければ、いずれLLMのコンテキストウィンドウは上限に達するはずです。 では、コンテキスト管理はどのように設計すればよいのでしょうか。OpenAIのdotとMetaのMuseの公開資料から読み解き、Gemini Agentでチャットの分散を補うために構築した「Gemini Context Hub」を例に考えます。 LLMには、一度の推論で扱える情報量の上限（コンテキストウィンドウ）",
+      "summary_bullets": [
+        "AIエージェントを毎日使っていると、昨日決めた仕様を今日も覚えていてほしい、と思う場面が増",
+        "長いチャットを続ければ、いずれLLMのコンテキストウィンドウは上限に達するはずです",
+        "では、コンテキスト管理はどのように設計すればよいのでしょうか"
+      ]
+    },
+    {
+      "id": "f2937a0bec69",
+      "title": "AIのレビューも間違える——指摘がぶつかったとき、人が開くのはAIに開けない所だけ",
+      "url": "https://zenn.dev/tottoko_hamu/articles/2026-12-20-154100",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-30T08:40:23+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "この記事の要点: AI に別の AI の仕事をレビューさせても、そのレビューが間違えることがあります。2026年9月には、別々の指摘をまとめて直した原稿に、新しい誤りが出ました。11月には、確かめる役の AI どうしで「そのルールはない」「ある」と判定が割れました。私はこうした指摘の突き合わせを AI に任せています。人が引き受けるのは、自分の記憶や体験、公開するかどうかのように、AI には確かめられない所です。この記事では、その分け方を2つの失敗と2つの実例で説明します。 原稿の点数は70点か",
+      "summary_bullets": [
+        "この記事の要点: AI に別の AI の仕事をレビューさせても、そのレビューが間違えること",
+        "2026年9月には、別々の指摘をまとめて直した原稿に、新しい誤りが出ました",
+        "11月には、確かめる役の AI どうしで「そのルールはない」「ある」と判定が割れました"
+      ]
+    },
+    {
+      "id": "fd6a0a4b7ef8",
+      "title": "米ＡＩ企業首脳、2月9日に議会証言へ 民主党のＡＩ監視強まる - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTDRsMzFLa2lBS3Q2QmVOVFV0dHpwbFZ3c2NzR3puaXZjMF9LYXNQYzJPREFNczA2RUYzSzh3eTdWM2ZTT2hZb0phaTROTERMdnNkdFZIRm51VzN6VHB4NFJjaUVPMHg0MGF6b1lrUlEyVWgtVVAzenctWnp4MHlxQ0hXbndrMUU?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2026-12-30T08:11:53+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "米ＡＩ企業首脳、2月9日に議会証言へ 民主党のＡＩ監視強まる Reuters",
+      "summary_bullets": [
+        "米ＡＩ企業首脳、2月9日に議会証言へ 民主党のＡＩ監視強まる Reuters"
+      ]
+    }
+  ]
+}
