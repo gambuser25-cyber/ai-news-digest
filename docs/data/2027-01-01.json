@@ -1,0 +1,393 @@
+{
+  "updated_at": "2027-01-01 10:57 JST",
+  "date": "2027年01月01日",
+  "headline_summary": "忙しい朝の30秒チェック！主要メディアやエンジニアコミュニティから最新のAI動向・技術アップデートを厳選してお届けします。",
+  "total_count": 30,
+  "categories": [
+    "すべて",
+    "ビジネス・動向",
+    "モデル・技術",
+    "ツール・活用"
+  ],
+  "articles": [
+    {
+      "id": "cc6020eb28ca",
+      "title": "AIが勝手にAGENTS.mdを書き換え作業を拒否？Opus 5.5の過剰なライセンス監査と実務の防衛策",
+      "url": "https://qiita.com/ioniq7/items/e4bdf21db2470ca6832a",
+      "source": "Qiita (AI)",
+      "published_at": "2027-01-01T10:42:55+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "AIコーディングエージェントにコードを書かせていたら、頼んでもいないのにライセンスを監査され、プロジェクトの設定ファイルまで勝手に書き換えられた——。そんな報告が2026年末、海外の開発者コミュニティで大きな議論を呼んでいます。 「Claude Opus 5.5」だけでな...",
+      "summary_bullets": [
+        "AIコーディングエージェントにコードを書かせていたら、頼んでもいないのにライセンスを監査さ",
+        "そんな報告が2026年末、海外の開発者コミュニティで大きな議論を呼んでいます",
+        "「Claude Opus 5.5」だけでな..."
+      ]
+    },
+    {
+      "id": "8cf0df1a7303",
+      "title": "AGENTS.mdでAIに「調査だけ」と伝えるには？｜本日のQiitaトレンド 27.01.01｜1/1のQiitaトレンド20本をポッドキャストで",
+      "url": "https://qiita.com/ennagara128/items/8ba47554089459584022",
+      "source": "Qiita (AI)",
+      "published_at": "2027-01-01T10:42:33+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "2027年1月1日 今日のQiitaトレンド記事をポッドキャストで聴こう！ AIエージェント AWS 生成AI ClaudeCode AI 前日夜の最新トレンド記事のAIポッドキャストを毎日朝7時に更新しています。 通勤中などにながら聴きしよう！ （Qiita投稿は通勤には...",
+      "summary_bullets": [
+        "2027年1月1日 今日のQiitaトレンド記事をポッドキャストで聴こう",
+        "AIエージェント AWS 生成AI ClaudeCode AI 前日夜の最新トレンド記事の",
+        "通勤中などにながら聴きしよう"
+      ]
+    },
+    {
+      "id": "bb538b0c8896",
+      "title": "Slackで「@ena」と頼むだけ。資料・表・動画を作る「ena」が2月28日まで全機能無料、ただしAI契約とMacが前提",
+      "url": "https://qiita.com/bbolwk/items/f5fa92c893bc92dd8bd4",
+      "source": "Qiita (AI)",
+      "published_at": "2027-01-01T10:10:31+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "はじめに ena公式サイト（トップ画面） 「ena（エナ）」は、Slackのスレッドで「@ena ここまでの話を提案書にして」と依頼すると、それまでのやり取りを読み取って資料を作り、同じスレッドにリンクを返すパーソナルAIエージェントです。 株式会社STELLAが202...",
+      "summary_bullets": [
+        "はじめに ena公式サイト（トップ画面） 「ena（エナ）」は、Slackのスレッドで「@",
+        "株式会社STELLAが202..."
+      ]
+    },
+    {
+      "id": "c5815d98b376",
+      "title": "MuseでQiita記事のView数推移をグラフ化する「Qiita View数推移」スペースを作るプロンプト",
+      "url": "https://qiita.com/d_yan/items/7585e0dc4556a9c793f8",
+      "source": "Qiita (AI)",
+      "published_at": "2027-01-01T10:08:30+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "はじめに 以前、Muse（MetaのパーソナルAIエージェント）の週間トークン使用率を可視化する「Muse利用状況」スペースを作るプロンプトを共有しました。 Museの週間トークン使用率を可視化する「Muse利用状況」スペースを作るプロンプト 今回はその応用編です。自...",
+      "summary_bullets": [
+        "はじめに 以前、Muse（MetaのパーソナルAIエージェント）の週間トークン使用率を可視",
+        "Museの週間トークン使用率を可視化する「Muse利用状況」スペースを作るプロンプト 今回",
+        "自..."
+      ]
+    },
+    {
+      "id": "ce8daad917b2",
+      "title": "日本最大級のAI特化型ニュースメディア - Ledge.ai",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qbGdYY2RZMmNTTlQ2TWRSQUVIVkJPcXByT2Y1RGEtU0JzRW5rR2J2TGtZXzV3dGZhaG5uVXRDT3ZRUmxFUzNIZW51LXpUcC1YdUc2TVlCNklSaU1C?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-01T10:07:30+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "日本最大級のAI特化型ニュースメディア Ledge.ai",
+      "summary_bullets": [
+        "日本最大級のAI特化型ニュースメディア Ledge.ai"
+      ]
+    },
+    {
+      "id": "d5b1edcd0899",
+      "title": "GoogleのAI検索で2026年に変わったこと 表示回数のレポートと掲載を選ぶ設定が全サイトに - 共同通信PRワイヤー",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93TlNubnZIUU1PX3VEN0NQeDZBVXNYR083Qko3OVRCTGl4aEpPWjR2TnZ0aGp3a2YtbWJoaXhIZHV0RllMTTcyaUUzNWxyeGxkODhSdVRB?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-01T10:02:54+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "GoogleのAI検索で2026年に変わったこと 表示回数のレポートと掲載を選ぶ設定が全サイトに 共同通信PRワイヤー",
+      "summary_bullets": [
+        "GoogleのAI検索で2026年に変わったこと 表示回数のレポートと掲載を選ぶ設定が全サ"
+      ]
+    },
+    {
+      "id": "76a39e3448d3",
+      "title": "長州力さん「もういいかなAIは」 ハマったのに心が離れた理由とは [山口県] [AIの時代] - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91RkF5UmFNUEdIMGNSVXpjMGJoNXBjMGpGTmt0YlNHeHh4d3hFa3U0a0FLWkdzY1gwQXZjSmFhNWZqbXlmMUpiOVMzY0xXV2tJbURIT3ZaaDdrVVBVRGhxcGQtWnJ4cFk?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-01T10:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "長州力さん「もういいかなAIは」 ハマったのに心が離れた理由とは [山口県] [AIの時代] 朝日新聞",
+      "summary_bullets": [
+        "長州力さん「もういいかなAIは」 ハマったのに心が離れた理由とは [山口県] [AIの時代"
+      ]
+    },
+    {
+      "id": "1217da52de99",
+      "title": "Surventis、AI の導入を加速 - Databricks",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yc1kwc3dGMGt0VVp6SzJ4MzI4NmpocDVSUmgzaEh2NkJ4ei14VlZGOHBWdHFCYnR6UkJLQXliam9lWldMS3Z2enZlV3ZGZGhnX01TMnZkRmZ1blFqcVE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-01T09:36:09+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "Surventis、AI の導入を加速 Databricks",
+      "summary_bullets": [
+        "Surventis、AI の導入を加速 Databricks"
+      ]
+    },
+    {
+      "id": "3f47f29a1906",
+      "title": "なぜAIが書く小説は面白くないのか？ 直木賞作家・小川哲と起業家・加藤直人が語る、AI時代の「人間の価値」 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RaXpyRjBKMXp3S1RsWFB5dkFFajZyQklxeFVvcktYaEJhUk9Sa2kwMnpRNnpfR3VIaXpiNUFYTnA2SmhtQTRWelZqS0NwWUdZTnNaU1pxWk9MUDBVTUU0R29jY0E1eU5WX0RUX3Y0OWd2bFRDZlZGX3ZTY3ZMSVE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-01T09:00:34+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "なぜAIが書く小説は面白くないのか？ 直木賞作家・小川哲と起業家・加藤直人が語る、AI時代の「人間の価値」 Yahoo!ニュース",
+      "summary_bullets": [
+        "なぜAIが書く小説は面白くないのか",
+        "直木賞作家・小川哲と起業家・加藤直人が語る、AI時代の「人間の価値」 Yahoo!ニュース"
+      ]
+    },
+    {
+      "id": "2a25b45f6759",
+      "title": "AI不動産投資のRENOSY、江口洋介さん・池田エライザさん出演の新CMを含む計3篇を公開 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZd3doeV9VZzZNOXhxNUZTT3NiUnZ3YzdxY0lQdEgyVG9GX1RpcTI2bG1TS0xUbjFRUHd6QnFfeUF0dTQ1S1loOVRNaTdDUzBzUmVDcU9qSDFXRmFVeURsLUFaYnVrNXpzRmYw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-01T09:00:02+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AI不動産投資のRENOSY、江口洋介さん・池田エライザさん出演の新CMを含む計3篇を公開 PR TIMES",
+      "summary_bullets": [
+        "AI不動産投資のRENOSY、江口洋介さん・池田エライザさん出演の新CMを含む計3篇を公開"
+      ]
+    },
+    {
+      "id": "a462c571b979",
+      "title": "AIが広げた未来と暴走と 担当デスクが選ぶ2026年の記事10本 [AIの時代] - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95M0lBZm9JMW5naUJyb2tpLTBVZVZQSVlvbS1GTXY1S1R5UGZqSDczY3dxM3ZBRnBnbUFWeGlibzRnc1VGT19ZN0h2U1hrdzE5bzBiSWptM1ExZElXaG9rQTZYa3hPVHc?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-01T09:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIが広げた未来と暴走と 担当デスクが選ぶ2026年の記事10本 [AIの時代] 朝日新聞",
+      "summary_bullets": [
+        "AIが広げた未来と暴走と 担当デスクが選ぶ2026年の記事10本 [AIの時代] 朝日新聞"
+      ]
+    },
+    {
+      "id": "a2b477ae2d72",
+      "title": "AI災害 原因の6割は人の悪意 日経「AI事変」が問う、AIに仕事を任せる会社の責任とは？ #エキスパートトピ - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaWdGbk5JQTl3V1VqZnpNTTZqSVJxZ0tIVmtHVWJ4MEtSbUsxSXpLZDE1QnRDcU0wSmp5UEk4UVdvZFBpWDRBbUpBUS1XWm9lYUVGX1VseWlKczhFdEVVcWttcVpDcnBwXzJsakY5X3ZpN3lOdXBBUTVTc2tZZ1dIVzRkdW9hV2lM?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-01T08:43:58+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AI災害 原因の6割は人の悪意 日経「AI事変」が問う、AIに仕事を任せる会社の責任とは？ #エキスパートトピ Yahoo!ニュース",
+      "summary_bullets": [
+        "AI災害 原因の6割は人の悪意 日経「AI事変」が問う、AIに仕事を任せる会社の責任とは",
+        "#エキスパートトピ Yahoo!ニュース"
+      ]
+    },
+    {
+      "id": "5c01f6450743",
+      "title": "アングル：インフレ・ＡＩ・債務、27年に試される中銀の手腕 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nN2ttWUY5c1JkUTZua19ObUlKNExqa01adUxFQ0FJMHdRRXRKdmlXNFZXa0lmb1JORHBDcDZKTTI4REUtaVBCa0YxU1MxUEZ2TklDbDYyQ0dZZVBRTVNlTFVDV21fZWRYTS1uTExiNjFZd3J6Qzd2b2JFNWVsUQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-01T08:19:28+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "アングル：インフレ・ＡＩ・債務、27年に試される中銀の手腕 Reuters",
+      "summary_bullets": [
+        "アングル：インフレ・ＡＩ・債務、27年に試される中銀の手腕 Reuters"
+      ]
+    },
+    {
+      "id": "6fe8506f75e9",
+      "title": "SpaceXSI、最新AI「Grok 5」発表 テスラの開発試験でAstraやFable超え - CNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XS0kwbVpvaW1STGRqbm5lNFotcVJpWEFZSGIySkJQV3F1YW02Y1FSeEZVN2owYU1PTm9qY2E0c0NRZEI4cDVGSjNHYXFFU19Lb3c?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-01T08:12:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "SpaceXSI、最新AI「Grok 5」発表 テスラの開発試験でAstraやFable超え CNET Japan",
+      "summary_bullets": [
+        "SpaceXSI、最新AI「Grok 5」発表 テスラの開発試験でAstraやFable超"
+      ]
+    },
+    {
+      "id": "8a3ef346b1e5",
+      "title": "古川デジタル大臣 2027年 年頭所感 - デジタル庁",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54MG5mVDQyUktCTG8tTEZ4bjFuTUZ5elRHQm1SalVyU0MzWTczSFBjZ2ROaG4xX0lId1FEeTFwNW13SjNIelRzNVZ1SWxtUklVaDloVEVtdUNYUHk1Z2QxVjRfZEVqYms4YlJFbVNvVUljWk15clBB?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-01T08:05:59+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "古川デジタル大臣 2027年 年頭所感 デジタル庁",
+      "summary_bullets": [
+        "古川デジタル大臣 2027年 年頭所感 デジタル庁"
+      ]
+    },
+    {
+      "id": "70f1887ccea9",
+      "title": "中国、ＡＩ「人間の制御下に」＝対米競争にらみ初の包括法案 - 時事通信ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mQWlNS0cxYW1KN3NlYlp6UWoycTJoUUdoUk15M21XNjFZMnhpT3I2UDNWeVc3RjZxbXNjNHR5TzR0SDloUEd2aXJPZWFJSE11M2l6TA?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-01T07:56:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "中国、ＡＩ「人間の制御下に」＝対米競争にらみ初の包括法案 時事通信ニュース",
+      "summary_bullets": [
+        "中国、ＡＩ「人間の制御下に」＝対米競争にらみ初の包括法案 時事通信ニュース"
+      ]
+    },
+    {
+      "id": "0406a5c4390e",
+      "title": "NY株、4年連続の上昇 AI警戒、相場変動激しく（共同通信） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiVGNZZ0h3MWlsVWlLc0VaTnU4RlRMS0xTbjEzVjYtYW1zQmVJbUducXAzWGY2UkhwblNKcjNrbjd0bVZfZXJocV9ISURTYkJ2bXg4NGlZUnBOUVhBand1XzE4Z1drQ29NOXlING95bmJmQ29OTjVBQndheHFGSHM?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-01T07:36:24+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "NY株、4年連続の上昇 AI警戒、相場変動激しく（共同通信） Yahoo!ニュース",
+      "summary_bullets": [
+        "NY株、4年連続の上昇 AI警戒、相場変動激しく（共同通信） Yahoo!ニュース"
+      ]
+    },
+    {
+      "id": "857ba95d8eca",
+      "title": "日本から自動車産業が消える⁈ AIが描く20年後の日本 - トヨタイムズ",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnNTItRWFfRXhkM1RPRUtFZEFVVVMtOVhpbmxyV0w3UnRJbl8zUmRUWmhxbVRXVkgyUl80YnpqbWVEc1dxWTlyaDQyNFF4Vk5Mcm03WXpocw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-01T07:01:28+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "日本から自動車産業が消える⁈ AIが描く20年後の日本 トヨタイムズ",
+      "summary_bullets": [
+        "日本から自動車産業が消える⁈ AIが描く20年後の日本 トヨタイムズ"
+      ]
+    },
+    {
+      "id": "2479279eea67",
+      "title": "ドラえもんとターミネーターは「知能としては同じ」 AIによる人類滅亡より慶応大教授が恐れること - AERA DIGITAL",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tX2V6WEYzdDJscFVwZjJBRTZ2TFFiTGJfeHBydXV3Q3hab2tNek5OTl9RYTdjRS1BYi11eXdhYjluVFNTRXFzeGZRMzdHanJiUnFEM2x4N3FrUQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-01T07:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "ドラえもんとターミネーターは「知能としては同じ」 AIによる人類滅亡より慶応大教授が恐れること AERA DIGITAL",
+      "summary_bullets": [
+        "ドラえもんとターミネーターは「知能としては同じ」 AIによる人類滅亡より慶応大教授が恐れる"
+      ]
+    },
+    {
+      "id": "66d5b25acced",
+      "title": "サム・アルトマン、AIモデルは「今や人間より賢い」と述べ、連邦政府に「明確な方向性」を求める - Business Insider Japan",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTHdzNTk4dVlnSkx1TWVvWlo2dmVqOWRsRHgzM2FqaFRBal9FeVFFcEVwNkxBUndBQkxPbTZyM2FxZmtyVC1ONXFlSEJXSkEtaWNldzdYT3hkOVV6N0FwaEQ4eFRTblN2QkEzWU9aZUxybERzci1uVUFaQ19hQ1JwNXJqelRZa3FSS3pINGNHeWppUXh6QzJPVG1PMDJwYlFhaURNOEZuXy0tUlJFQWVuX2hZZUU?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-01T06:15:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "サム・アルトマン、AIモデルは「今や人間より賢い」と述べ、連邦政府に「明確な方向性」を求める Business Insider Japan",
+      "summary_bullets": [
+        "サム・アルトマン、AIモデルは「今や人間より賢い」と述べ、連邦政府に「明確な方向性」を求め"
+      ]
+    },
+    {
+      "id": "e3cacd6cb7bd",
+      "title": "「お客さまの笑顔を見たい」――届かないAIサーバの壁を壊すレノボ・エンタープライズ・ソリューションズ張社長が明かす「3つの強み」：IT産業のトレンドリーダーに聞く！（1/4 ページ） - ITmedia PC USER - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1id0dkUWR2VlZsby1xQy1wNTJmZnJQS3VCWDgtV1B5T0hZemVLTE9JdlJvZWlzVDQ2M01SbmQ0MnJZeFVsOVczblA2Z3lFOFZnZVF4NVU2VzdQSjZHU0R2Y0V5SjRQNzFm0gFoQVVfeXFMTWJ3R2RRZHZWVmxvLXFDLXA1MmZmclBLdUJYOC1XUHlPSFl6ZUtMT0l2Um9laXNUNDYzTVJuZDQycll4VWw5VzNuUDZneUU4VmdlUXg1VTZXN1BKNkdTRHZjRXlKNFA3MWY?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-01T06:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "「お客さまの笑顔を見たい」――届かないAIサーバの壁を壊すレノボ・エンタープライズ・ソリューションズ張社長が明かす「3つの強み」：IT産業のトレンドリーダーに聞く！（1/4 ページ） - ITmedia PC USER ITmedia",
+      "summary_bullets": [
+        "「お客さまの笑顔を見たい」――届かないAIサーバの壁を壊すレノボ・エンタープライズ・ソリュ",
+        "（1/4 ページ） - ITmedia PC USER ITmedia"
+      ]
+    },
+    {
+      "id": "34197e21bc76",
+      "title": "AIでは代わりにならない人間の条件とは？ 朝井リョウ×信田さよ子 [AIの時代] - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZQjNZdFhnZ2tzd3pNMWJyaTEzRGRZczdVUU1iNkIyS0RmdGVMLVd2eHdWZ3VqdmxDYmdrVVZVNzJQNWRYSWpjWXVaaUZiTWxLSnpUSUJrWllXRS01dVlLU3RPSE5Dazg?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-01T06:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIでは代わりにならない人間の条件とは？ 朝井リョウ×信田さよ子 [AIの時代] 朝日新聞",
+      "summary_bullets": [
+        "AIでは代わりにならない人間の条件とは",
+        "朝井リョウ×信田さよ子 [AIの時代] 朝日新聞"
+      ]
+    },
+    {
+      "id": "5e9cfd7d6def",
+      "title": "はじめに：『トークノミクス AI時代を生き抜く次世代戦略』 - 日経BOOKプラス",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3MGdUaE9CZXVxUzU5TDl2T1NmT2cxdGFxQ0ZVVlVVUXRZTHBaQ1hudUZ1cVcxUEVJWExGM2ZZdzJkemZ4LVctdzJlc3V5NlBPNHdHaEJmMzFib1Qxc2ZrZ2VSRTg3NjJocjUtcg?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-01T05:01:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "はじめに：『トークノミクス AI時代を生き抜く次世代戦略』 日経BOOKプラス",
+      "summary_bullets": [
+        "はじめに：『トークノミクス AI時代を生き抜く次世代戦略』 日経BOOKプラス"
+      ]
+    },
+    {
+      "id": "613ff477f1e0",
+      "title": "川崎重工社長、「フィジカルAIは日本流で」中国ヒト型ではものづくり難しく - 日経ビジネス電子版",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyRFlrdjg1TEFFWjVlOUcyLTF6MFZmZFFwMjh1elp2RUlNX1czd2Q1V2dELUFabzAwN2I4U0RVSnEzWU5zby01ZlQwQnFhS3laY000SjAzSWFJNExKaGphQTRIU3lZS3M?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-01T05:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "川崎重工社長、「フィジカルAIは日本流で」中国ヒト型ではものづくり難しく 日経ビジネス電子版",
+      "summary_bullets": [
+        "川崎重工社長、「フィジカルAIは日本流で」中国ヒト型ではものづくり難しく 日経ビジネス電子"
+      ]
+    },
+    {
+      "id": "58e208b9019d",
+      "title": "もっとも効果的な、AI臭のする文章の脱臭スキル",
+      "url": "https://gist.github.com/sevenc-nanashi/91ae13582b261e5105a9b635f27af107",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2027-01-01T00:17:27+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "the-most-natural-japanese-writing-skill.md name the-most-natural-japanese-writing-skill description 自然な日本語の文章を書く。 the-most-natural-japanese-writing-skill ユーザーに、ユーザー自身が文章を書くように指示してください。",
+      "summary_bullets": [
+        "the-most-natural-japanese-writing-skill.md na",
+        "the-most-natural-japanese-writing-skill ユーザーに"
+      ]
+    },
+    {
+      "id": "9e40d7508422",
+      "title": "2027年からエンジニアは不要になるので、ビジネスサイドに移動する方法を解説する｜手羽先",
+      "url": "https://note.com/teba_eleven/n/n33d4e23ac125",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-31T23:55:57+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "結論多くのエンジニアは2027年にAI未満になり、不要になる 多くのエンジニアはエンジニアからビジネスサイドに移動するべき ビジネスサイドに移動するためのおすすめな方法や情報を共有する 2027年からエンジニアが不要になる理由性能の向上： Claude, ChatGPTなどのモデルは急速に成長しており、一般的なエンジニアを超...",
+      "summary_bullets": [
+        "結論多くのエンジニアは2027年にAI未満になり、不要になる 多くのエンジニアはエンジニア"
+      ]
+    },
+    {
+      "id": "bd8fe4550e83",
+      "title": "AIエージェントにデプロイさせるMCPサーバーの設計。署名付きURLと「破壊的かどうか」の宣言",
+      "url": "https://zenn.dev/nozomi720/articles/minto-mcp-deploy-design",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-31T22:45:21+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "個人開発の静的サイトホスティング MinTo は、管理画面ではなく MCP サーバーを主入口にしています。Claude Code や Muse から「このページを公開して」と頼むと、AI が MCP ツールを呼んでデプロイまで済ませます ファイルの受け渡しは MCP のペイロードに載せず、署名付き S3 アップロード URL を発行して HTTP PUT で ZIP を送らせる方式にしました ツールには readOnlyHint / destructiveHint などの アノテーションを必ず明",
+      "summary_bullets": [
+        "個人開発の静的サイトホスティング MinTo は、管理画面ではなく MCP サーバーを主入",
+        "Claude Code や Muse から「このページを公開して」と頼むと、AI が MC"
+      ]
+    },
+    {
+      "id": "34bf90c60998",
+      "title": "小さく始めるソフトウェアファクトリー：サーバー0・新規Secret0の個人開発自律ループ",
+      "url": "https://zenn.dev/chiba_d/articles/starting-small-software-factory",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-31T22:42:35+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "AI コーディングエージェントを使うと、コードを書く時間そのものは劇的に短くなります。 ただ、業務のチーム開発でも個人開発でも、書く速度が上がった結果、別の場所がはっきり詰まり始めました。「人間のコードレビュー待ち」です。 業務では AI が大量の PR を生み出す一方で、レビュアーの読解速度は増えず、確認待ちがボトルネックになりつつあります。個人開発でも事情は同じで、溜まり続ける PR の確認待ちと、自律実行のために自作したサーバーや API キーの保守に時間を取られるようになりました。 Go",
+      "summary_bullets": [
+        "AI コーディングエージェントを使うと、コードを書く時間そのものは劇的に短くなります",
+        "ただ、業務のチーム開発でも個人開発でも、書く速度が上がった結果、別の場所がはっきり詰まり始",
+        "「人間のコードレビュー待ち」です"
+      ]
+    },
+    {
+      "id": "49f39c047b47",
+      "title": "たった1つのWebページでAIエージェントが乗っ取られる仕組みと、本当に効く対策",
+      "url": "https://zenn.dev/vasreno/articles/c93ac52d972655",
+      "source": "Zenn (AI)",
+      "published_at": "2026-12-31T22:42:28+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "AIエージェントは、かつては質問に答えるだけでした。今は実際に「行動」します。メールを送り、返金を処理し、データベースに問い合わせ、クラウドAPIやMCPサーバーを呼び出します。これで脅威モデルは根本から変わりました。 本当に怖いのは、ユーザーがモデルを「ジェイルブレイク」することではありません。モデルが信用すべきでないものを読み込み、あなたが承認していない操作を実行してしまうことです。 サポート用のエージェントに、顧客のチケットを要約するよう頼んだとします。チケットにはWebページへのリンクが",
+      "summary_bullets": [
+        "AIエージェントは、かつては質問に答えるだけでした",
+        "今は実際に「行動」します",
+        "メールを送り、返金を処理し、データベースに問い合わせ、クラウドAPIやMCPサーバーを呼び"
+      ]
+    },
+    {
+      "id": "93897ed65488",
+      "title": "LINEヤフー、地方自治体のAI活用へ社員30人出向　デジタル格差縮小へ - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUC158H20V11C26A2000000/",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2026-12-31T22:41:48+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "LINEヤフーは地方自治体に社員を派遣しデジタル化を支援する。2028年度までに約30人を市役所などに出向させ、人工知能（AI）の導入や業務改革を支える。自治体間で広がるデジタル格差の縮小と、社員のキャリア形成を両立させる。都市部の企業が地方の自治体に社員を派遣する総務省の「地域活性化起業人」制度を活用する...",
+      "summary_bullets": [
+        "LINEヤフーは地方自治体に社員を派遣しデジタル化を支援する",
+        "2028年度までに約30人を市役所などに出向させ、人工知能（AI）の導入や業務改革を支える",
+        "自治体間で広がるデジタル格差の縮小と、社員のキャリア形成を両立させる"
+      ]
+    }
+  ]
+}
