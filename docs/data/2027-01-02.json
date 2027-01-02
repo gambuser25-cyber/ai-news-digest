@@ -1,0 +1,394 @@
+{
+  "updated_at": "2027-01-02 11:03 JST",
+  "date": "2027年01月02日",
+  "headline_summary": "忙しい朝の30秒チェック！主要メディアやエンジニアコミュニティから最新のAI動向・技術アップデートを厳選してお届けします。",
+  "total_count": 30,
+  "categories": [
+    "すべて",
+    "ビジネス・動向",
+    "モデル・技術",
+    "ツール・活用"
+  ],
+  "articles": [
+    {
+      "id": "f2940204a771",
+      "title": "AIボイスレコーダーの「PLAUD」に不正アクセス 一部録音データなどに（Impress Watch） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MSHRMOXUtWXR2Q25nUnFQZ3dnT3hmdzRpd2R1MEp4Tjc3N0k5SXcwZjRFd0VSZzV5YTM5Y1F1QVdfTC10QTFqQTBUcHhIS0pnZmVEalpvaEtfendYa1NMdzdhVWRlZjJyMjV2S0dqZnVMRWtwWUoycGc2X2kweWc?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-02T10:46:06+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIボイスレコーダーの「PLAUD」に不正アクセス 一部録音データなどに（Impress Watch） Yahoo!ニュース",
+      "summary_bullets": [
+        "AIボイスレコーダーの「PLAUD」に不正アクセス 一部録音データなどに（Impress "
+      ]
+    },
+    {
+      "id": "0b76eb242ad3",
+      "title": "Microsoft AIのCEOとVercelのCEOが、2027年予測を15本ずつ出した。見ている未来は近いのに、受け止め方が正反対だった",
+      "url": "https://qiita.com/tkymato/items/b5fb1504a72a4f98582d",
+      "source": "Qiita (AI)",
+      "published_at": "2027-01-02T10:42:18+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "Microsoft AIのCEO、Mustafa Suleymanが2026年12月29日に出した「2027年のAI予測」15本を、前の記事で読んだ。 年が明けた2027年1月1日、今度はVercelのCEO、Guillermo Rauchが「2027 predict...",
+      "summary_bullets": [
+        "Microsoft AIのCEO、Mustafa Suleymanが2026年12月29日",
+        "年が明けた2027年1月1日、今度はVercelのCEO、Guillermo Rauchが"
+      ]
+    },
+    {
+      "id": "cb87ce1fd8ac",
+      "title": "AIでアプリは急増、でも需要は動かない？「供給ではなく需要がボトルネック」論争を徹底解説",
+      "url": "https://qiita.com/vivoje/items/bec094ac8ca9a06d1446",
+      "source": "Qiita (AI)",
+      "published_at": "2027-01-02T10:36:06+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "AIコーディングツールの普及で、アプリを「作れる量」はかつてないほど膨れ上がっています。それなのに、新しいアプリがダウンロードされない・使われないという現実がデータで浮かび上がり始めました。 2027年元日に公開された1本のブログ記事をきっかけに、海外の開発者コミュニティ...",
+      "summary_bullets": [
+        "AIコーディングツールの普及で、アプリを「作れる量」はかつてないほど膨れ上がっています",
+        "それなのに、新しいアプリがダウンロードされない・使われないという現実がデータで浮かび上がり",
+        "2027年元日に公開された1本のブログ記事をきっかけに、海外の開発者コミュニティ..."
+      ]
+    },
+    {
+      "id": "1b6f609c0057",
+      "title": "Anthropic が Claude のプライバシー事案を謝罪など、1/2 の AI ニュース",
+      "url": "https://qiita.com/xdaily/items/b370628b3aee4f9e0d80",
+      "source": "Qiita (AI)",
+      "published_at": "2027-01-02T10:32:00+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "開発に関わる AI のニュースを毎朝まとめています。各項目の最後に出典へのリンクを付けています。 2027年1月2日更新。今日は 5 本です。 毎朝メールで受け取る場合はこちら。 今日の 3 本 Anthropic、Claude のプライバシー事案 2 件につい...",
+      "summary_bullets": [
+        "開発に関わる AI のニュースを毎朝まとめています",
+        "各項目の最後に出典へのリンクを付けています",
+        "2027年1月2日更新"
+      ]
+    },
+    {
+      "id": "c38f75fbc657",
+      "title": "Claude Codeって結局なに？ 使い方の基本から、ゲームを作るところまで図解する",
+      "url": "https://qiita.com/enomoso_pm/items/0f37c517b2979b07bc6d",
+      "source": "Qiita (AI)",
+      "published_at": "2027-01-02T10:31:30+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "「Claude Code、流行ってるけど結局なんなの？」 という人のために、図でまとめました。前半は基本の使い方、後半は「使いこなすと、ゲームまで作れるよ」という実例です。プログラムを書いた事がなくても読めるように書いています。 この記事の図解は、自作のスキルを使って作...",
+      "summary_bullets": [
+        "「Claude Code、流行ってるけど結局なんなの",
+        "」 という人のために、図でまとめました",
+        "前半は基本の使い方、後半は「使いこなすと、ゲームまで作れるよ」という実例です"
+      ]
+    },
+    {
+      "id": "853c5de9cc64",
+      "title": "タカラトミー 木村貴幸氏「ワクワクする楽しいことに役立つAI利用を」（DIGIDAY［日本版］） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fd2VMaExMY1RNNmNteGFDVUFtbDRaM2tLRW92U2c1VXdVQ3BVcTlOMEo5RjVoN1lWM0RKMF91X19KLWZIcHVpNXp4YWdLdDlJOFpXbWpLeENIZkI0eHJ0YkxJUXFyNjlXQUVibDN3eHpJT2RGdGlGT25ueEtYeUU?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-02T10:11:01+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "タカラトミー 木村貴幸氏「ワクワクする楽しいことに役立つAI利用を」（DIGIDAY［日本版］） Yahoo!ニュース",
+      "summary_bullets": [
+        "タカラトミー 木村貴幸氏「ワクワクする楽しいことに役立つAI利用を」（DIGIDAY［日本"
+      ]
+    },
+    {
+      "id": "faf7a0c35674",
+      "title": "AIに職を奪われる？ 歌手AIさん語る、完璧なAIに足りないもの [AIの時代] - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54Y1E3Q0IxYVhiT3Fjd0ltU18xTFBMVkEzVFpwMThqeGF0WWhvTnJxOTB3YUZzNjZkXy1YYVNldTVPRnQyQy10U29DR3NYLUIwSTBtM0pBMGFNVGtVZHl2bmJkOWRIU1E?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-02T10:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIに職を奪われる？ 歌手AIさん語る、完璧なAIに足りないもの [AIの時代] 朝日新聞",
+      "summary_bullets": [
+        "AIに職を奪われる",
+        "歌手AIさん語る、完璧なAIに足りないもの [AIの時代] 朝日新聞"
+      ]
+    },
+    {
+      "id": "08592d824dc1",
+      "title": "ローカルAI環境がすぐ手に入る！ RTX Sparkの実力を14のベンチマークで測定特集 (1/3) - ASCII.jp",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96WDZ5SWRGNlEzS1BfaHlENUpFTWR2el83dTdTR1NGUTZFR1FpdUxKYnA1VzdvNEhIWGJWWnhqOVFPellHNGF3TzhGNGhGdHQ1N1dkVw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-02T10:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "ローカルAI環境がすぐ手に入る！ RTX Sparkの実力を14のベンチマークで測定特集 (1/3) ASCII.jp",
+      "summary_bullets": [
+        "ローカルAI環境がすぐ手に入る",
+        "RTX Sparkの実力を14のベンチマークで測定特集 (1/3) ASCII.jp"
+      ]
+    },
+    {
+      "id": "f49dfe89ccd6",
+      "title": "中国、初の包括的AI法案を公表－外国の規制への対抗措置可能に - TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DblpmdW8wd2hZaFllRHZWVTYtU09md1NuWHpjY01KQ2tCTnVCbWNyYklxeWdoRjBLRXlIeEl0R1Mza05PZ2R0OFRaRm5SWDgzZXZfWnF1QUIwQ1JVWE1rUG1OM2RsMElyUmwyRVJfXzlYSDl5?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-02T10:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "中国、初の包括的AI法案を公表－外国の規制への対抗措置可能に TBS NEWS DIG",
+      "summary_bullets": [
+        "中国、初の包括的AI法案を公表－外国の規制への対抗措置可能に TBS NEWS DIG"
+      ]
+    },
+    {
+      "id": "a90aa8749936",
+      "title": "AIに職を奪われる？ 歌手AIさん語る、完璧なAIに足りないもの 動画 - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96dVVDSmp6NGVlZ2JBcUdmQnF3UnIxMHpiSUpjMXgyT2JkNHVqVlR1UXFwSjdoTlRWUGZtSy1naDA0Qk5JWTVJZmtmaUhjYUJUT1VESTZmbDVzTEViSU5lcmhnX0c2UWx3QUVVTGFwbw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-02T10:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIに職を奪われる？ 歌手AIさん語る、完璧なAIに足りないもの 動画 朝日新聞",
+      "summary_bullets": [
+        "AIに職を奪われる",
+        "歌手AIさん語る、完璧なAIに足りないもの 動画 朝日新聞"
+      ]
+    },
+    {
+      "id": "5948893fea50",
+      "title": "解約も返金も値下げ交渉も 「面倒なやりとり」をAIに任せる人が急増中（クーリエ・ジャポン） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LZ0oyYV9iWG44aEpvXzR5X3NpOFBXREN3YTE0WG9CcWVxV1lDY2REcmFocDZkWWdLOEoyeVBudzBQNFRCRXZyS3FrREF3MFRCN0pUNEk2ZDVyNVhBbGE2SGhxTFZVeENBaGwzRGdqSWplaDBpX2RjeUtJMXJiR0U?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-02T10:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "解約も返金も値下げ交渉も 「面倒なやりとり」をAIに任せる人が急増中（クーリエ・ジャポン） Yahoo!ニュース",
+      "summary_bullets": [
+        "解約も返金も値下げ交渉も 「面倒なやりとり」をAIに任せる人が急増中（クーリエ・ジャポン）"
+      ]
+    },
+    {
+      "id": "059cd0b3b231",
+      "title": "AIが生活に深く入り込む未来、私たちは幸せになれるのか 人工知能研究者・佐久間洋司「『わたし』を忘れないで」 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lOWY4bVpVbTBUdVRPOEl2aktIdkdCczA4WDNINVo0YUZuMERLS2dWYjltbEZua1VQejNDRDFBVU01RUh6NC1BSnltaHhWd01uZDNVWmkxM2FQRkt6WDVqb3BnTzdtdVktdlkxOWwycWo3TEZsNGViYUV4S24wWVU?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-02T09:30:36+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIが生活に深く入り込む未来、私たちは幸せになれるのか 人工知能研究者・佐久間洋司「『わたし』を忘れないで」 Yahoo!ニュース",
+      "summary_bullets": [
+        "AIが生活に深く入り込む未来、私たちは幸せになれるのか 人工知能研究者・佐久間洋司「『わた"
+      ]
+    },
+    {
+      "id": "e3e0fd473f1e",
+      "title": "ニュース番組は「取材合戦」から「情報まとめ競争」へ…「AI」の普及で問われるテレビ報道の存在意義 - 弁護士ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5zN2RnRFdOdk9aV3JTX01OWnFiM0hIcW5kNWZmRW9NLUgzR0M2TlpEN0RqanFxeURZbHlOVUV4Wjg3dUFEZFVOdlhmX3U?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-02T09:24:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "ニュース番組は「取材合戦」から「情報まとめ競争」へ…「AI」の普及で問われるテレビ報道の存在意義 弁護士ドットコム",
+      "summary_bullets": [
+        "ニュース番組は「取材合戦」から「情報まとめ競争」へ…「AI」の普及で問われるテレビ報道の存"
+      ]
+    },
+    {
+      "id": "3b0853be0887",
+      "title": "「AI研修を受けた。でも、明日の仕事で何に使うの？」に終止符を。佐賀発、12業界の実務を教材にしたAI活用研修『AI匠』を展開 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tUmllNEtqcmJzV21OOFhLTXBMSWpZc2g2aE5JVUxRZTFXUzRkdWZqbi1EdGp4SDRDZk1RWDV0UGY1WWcxM1Z6X0ctUFk1a09BN1lwVjhGNnE3cEpsTWoxZ1U5ZXg1QzFYbWpV?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-02T09:00:01+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "「AI研修を受けた。でも、明日の仕事で何に使うの？」に終止符を。佐賀発、12業界の実務を教材にしたAI活用研修『AI匠』を展開 PR TIMES",
+      "summary_bullets": [
+        "「AI研修を受けた",
+        "でも、明日の仕事で何に使うの",
+        "」に終止符を"
+      ]
+    },
+    {
+      "id": "234647fe756b",
+      "title": "プログラミングも野球も未経験、それでもAIで戦略を立案　「東大野球部」学生アナリスト組織運営の工夫",
+      "url": "https://www.itmedia.co.jp/news/article/2701/02/2000004289/",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2027-01-02T08:29:27+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "2026年5月、東京大学野球部が東京六大学野球で2017年秋以来9年ぶりの「勝ち点」を挙げた。春季リーグ戦では1997年以来、29年ぶりのことだった。 東大野球部は、全国の強豪校出身者が集まる他の5大学と異なりスポーツ推薦制度がない。過去には引き分けを挟んで5年にわたって94連敗を喫しただけでなく、1998年春から30年近...",
+      "summary_bullets": [
+        "2026年5月、東京大学野球部が東京六大学野球で2017年秋以来9年ぶりの「勝ち点」を挙げ",
+        "春季リーグ戦では1997年以来、29年ぶりのことだった",
+        "東大野球部は、全国の強豪校出身者が集まる他の5大学と異なりスポーツ推薦制度がない"
+      ]
+    },
+    {
+      "id": "0ed3f617068c",
+      "title": "「会津にシリコンバレー作る」 AI活用ベンチャー、久田雅之さん3社目の起業:地域ニュース - 福島民友新聞社",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYZ012S1lReGJWZzJhV0ljVld2U3RHTXg5WUxQaEdnVXFNdU9CWVdCUlB0Q2Utckg2dkgwZEN0QTdLV05YeFltelpnVHFLNUp1YWJnR2FnSlAzVEhoaUQwcXIwOXVQMTd2?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-02T08:25:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "「会津にシリコンバレー作る」 AI活用ベンチャー、久田雅之さん3社目の起業:地域ニュース 福島民友新聞社",
+      "summary_bullets": [
+        "「会津にシリコンバレー作る」 AI活用ベンチャー、久田雅之さん3社目の起業:地域ニュース "
+      ]
+    },
+    {
+      "id": "4e8c20726144",
+      "title": "自作PCで始めるローカルLLM 第1回 ～なぜ今、自作PCユーザーが注目するのか～ - エルミタージュ秋葉原",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zd0ZkOFNNMWV2WWdlOHl1Mlc1YkhVZFdGTXE5NWdMZFRfTVFnaUxad3JLODVFOWhhcVpMdEpQVEw2dWNvQ2x3Y1ZzZlpILUtwc2FlVlZmNnQ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-02T08:06:39+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "自作PCで始めるローカルLLM 第1回 ～なぜ今、自作PCユーザーが注目するのか～ エルミタージュ秋葉原",
+      "summary_bullets": [
+        "自作PCで始めるローカルLLM 第1回 ～なぜ今、自作PCユーザーが注目するのか～ エルミ"
+      ]
+    },
+    {
+      "id": "ee7a9c38f925",
+      "title": "『AI 2027』が描く人工超知能（ASI）への道筋――AIによる研究開発の加速と二つの未来（佐藤仁） - エキスパート - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWFBUa3E3WVpsZDVnY1FtQjJmeXZHNmFEaGExdy1EeUcyMFN4N2I1M3BLb2toXzNIZHloX0tnRVBQS015OV9MVW53Q1A5RGdPal83ZW1vSGU0OXJDbWhnZ3o1bHVSalotTk1pNFRVbEdaOVJ4TERkd3FGQU0wY3IzWHNncFBpQ1VI?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-02T08:00:52+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "『AI 2027』が描く人工超知能（ASI）への道筋――AIによる研究開発の加速と二つの未来（佐藤仁） - エキスパート Yahoo!ニュース",
+      "summary_bullets": [
+        "『AI 2027』が描く人工超知能（ASI）への道筋――AIによる研究開発の加速と二つの未"
+      ]
+    },
+    {
+      "id": "89a7f3a5bb0b",
+      "title": "プログラミングも野球も未経験、それでもAIで戦略を立案 「東大野球部」学生アナリスト組織運営の工夫（1/3 ページ） - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DVHlkdzBxcld2RW55VXA0N05hYmlCNEJjbVRhelZKVGZlcHlKdEZ4VkpFLUNrRWlTUGpzTWJ2MFNnRjd5cDJlR3J3SDJkWXdkVE01clZLa25LZDNiMmNlbnpHQkdFX2RQelE?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-02T08:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "プログラミングも野球も未経験、それでもAIで戦略を立案 「東大野球部」学生アナリスト組織運営の工夫（1/3 ページ） ITmedia",
+      "summary_bullets": [
+        "プログラミングも野球も未経験、それでもAIで戦略を立案 「東大野球部」学生アナリスト組織運"
+      ]
+    },
+    {
+      "id": "e7aaafcd391e",
+      "title": "2027年は「思い出作り」が流行する？ AI研究者が説く、人類がAIにとっての「佐渡島のトキ」になる生存戦略（AERA DIGITAL） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2R08tRzFJX1NCWDZSWWlBeEdnX1oxeXhOcXRFYUZrdWdyT3J5bkJVOUxUMUoxLU82MkFEWEtkQ19FOUhKVU9CcVFwcS1OaVE1VmRuc1JrUnF5clhwb3lfTHd0UnF0RFc0aGExakgwNGpxX1RmMXcxdXFCTWJRejA?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-02T07:33:03+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "2027年は「思い出作り」が流行する？ AI研究者が説く、人類がAIにとっての「佐渡島のトキ」になる生存戦略（AERA DIGITAL） Yahoo!ニュース",
+      "summary_bullets": [
+        "2027年は「思い出作り」が流行する",
+        "AI研究者が説く、人類がAIにとっての「佐渡島のトキ」になる生存戦略（AERA DIGIT"
+      ]
+    },
+    {
+      "id": "a92925471d6e",
+      "title": "たった一週間でAIだらけ50体の会社ができるまで｜shi3z",
+      "url": "https://note.com/shi3zblog/n/n62d2d5989d0c",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2027-01-02T07:31:33+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "まえがき最初に断っておくがこの「まえがき」と最後の「あとがき」は100%僕自身が書いている。「僕自身」というのは生身の人間である清水亮(shi3z)のことである。最近、「軍都を歩く」がベストセラーになってしまった別の同姓同名の人と区別をするためにわざわざ(shi3z)とつけなくてはならなくなってしまった。 それにし...",
+      "summary_bullets": [
+        "まえがき最初に断っておくがこの「まえがき」と最後の「あとがき」は100%僕自身が書いている",
+        "「僕自身」というのは生身の人間である清水亮(shi3z)のことである",
+        "最近、「軍都を歩く」がベストセラーになってしまった別の同姓同名の人と区別をするためにわざわ"
+      ]
+    },
+    {
+      "id": "68ce39f2f31d",
+      "title": "米ニューヨーク州でAI安全法が施行--悪質な違反には300万ドルの罰金 - ZDNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nZkZfYWhGRmUtNHBmTWh1Y0RQcDVFRmhMZTFzMGs5S05naUxoaE1vazF3OEFXTTZLMWNSZWlvSHFiT3lQdVQ3eXJ5VjZ0Tk1TSFdJ?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-02T07:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "米ニューヨーク州でAI安全法が施行--悪質な違反には300万ドルの罰金 ZDNET Japan",
+      "summary_bullets": [
+        "米ニューヨーク州でAI安全法が施行--悪質な違反には300万ドルの罰金 ZDNET Jap"
+      ]
+    },
+    {
+      "id": "505029c67434",
+      "title": "AIが学習できない「暗黙知」を競争優位に変える方法 「粘着性の高い知識」を発見して活かす | 戦略 - DIAMOND ハーバード・ビジネス・レビュー",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QNUFjYmpCTGUwZEFBanFxZXhfWW1zSmlYMHQzYVYwdDctTGtLR1hSSDIzY3d0anZ4N1JfTDQwQ0h3SlFzY2pGVjBlU2tvZGFJZ1E?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-02T07:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "AIが学習できない「暗黙知」を競争優位に変える方法 「粘着性の高い知識」を発見して活かす | 戦略 DIAMOND ハーバード・ビジネス・レビュー",
+      "summary_bullets": [
+        "AIが学習できない「暗黙知」を競争優位に変える方法 「粘着性の高い知識」を発見して活かす "
+      ]
+    },
+    {
+      "id": "97d1f6e974d3",
+      "title": "2027年、AIは「信頼の試練」に直面──437兆円投資の先に待つリスクと現実 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85TEZQTDVTdGxDbUE0TXJLSW5od2VTdXFVSzRMNXpBVmRBRW56R05sc2ZEQzdTaEZzSDlCOXBYUTJVN1hILXAxN0JnRV9IMUktcWlseW9vMlhSOEFWMWxFcjk1X2tlclBFVTM4QklXOFEwWGZKQXJOMVRldjFYckk?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-02T07:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "2027年、AIは「信頼の試練」に直面──437兆円投資の先に待つリスクと現実 Yahoo!ニュース",
+      "summary_bullets": [
+        "2027年、AIは「信頼の試練」に直面──437兆円投資の先に待つリスクと現実 Yahoo"
+      ]
+    },
+    {
+      "id": "697afd329671",
+      "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KNHdjM0hydHZzQ3BpeW1hYnZUdkJBMktqbE5BTmFtMEJqYkdXd0wzMjRzbmxCQkFhRlNuYlBuclhxclBMUEFqRTgydDlIS0xDM3JoNjJKcVNJbXFiMGEzT2hRRXZta292enBhM043emc0Zw?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-02T05:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "2027年を“AI実装元年”にできるか否かの分かれ道とは ITmedia",
+      "summary_bullets": [
+        "2027年を“AI実装元年”にできるか否かの分かれ道とは ITmedia"
+      ]
+    },
+    {
+      "id": "f65df3fe4a3e",
+      "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
+      "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2027-01-02T00:47:20+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "この関数型ドメインモデリングを教わって約 2 年 いろんなプロジェクトで採用したけど、今の AI 駆動の時代でさらに良いというか流れが来ているなと感じている 1 年半前くらいに社内で「CLINE と関数型ドメインモデリングはたぶん相性がいい」という LT をしたが、それが今確信に変わりつつあるのでゆるく布教していきた...",
+      "summary_bullets": [
+        "この関数型ドメインモデリングを教わって約 2 年 いろんなプロジェクトで採用したけど、今の"
+      ]
+    },
+    {
+      "id": "7416bb8f9c96",
+      "title": "MIT FutureTechニール・トンプソン氏「AIの革新と安全のバランス探る」 - 日経ビジネス電子版",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwZXRMa0JPVWl5c0lRcVV6SmQtU01odzFsU2xuTjNLdC1ScFRQOXZCVnhzbThYdU13YUF1LTU0cmVWY0YtT1RSbTRsYmV0UUNqVmRBQlBscE5TVzZtSWVqM0hCeVo0bTA?oc=5",
+      "source": "Google News (AI)",
+      "published_at": "2027-01-02T00:00:00+09:00",
+      "category": "ビジネス・動向",
+      "clean_desc": "MIT FutureTechニール・トンプソン氏「AIの革新と安全のバランス探る」 日経ビジネス電子版",
+      "summary_bullets": [
+        "MIT FutureTechニール・トンプソン氏「AIの革新と安全のバランス探る」 日経ビ"
+      ]
+    },
+    {
+      "id": "d5980d5db3cc",
+      "title": "投機的デコーディングを4コアCPUで測ったら、コード修正は1.5〜2.1倍、日本語メールは0.64倍でした",
+      "url": "https://zenn.dev/zguo/articles/3e3c18f8dd6d00",
+      "source": "Zenn (AI)",
+      "published_at": "2027-01-01T23:26:01+09:00",
+      "category": "モデル・技術",
+      "clean_desc": "こんにちは、Ziyu です。 小さいモデルが続きを予想し、大きいモデルがまとめて確かめる「投機的デコーディング」を試しました。4コアのクラウド CPU（Mac ではありません）で測ると、コードの修正は1.5〜2.1倍速くなり、日本語のメールと英語の物語は逆に4割ほど遅くなりました。 結果を再生して見られるデモも作りました（リンクは記事の最後にあります）。その途中で、Mac での所要時間の見積もりに3つの見落としがありました。この記事では、計測結果と、見落としをどう直したかをまとめます。 測った平",
+      "summary_bullets": [
+        "こんにちは、Ziyu です",
+        "小さいモデルが続きを予想し、大きいモデルがまとめて確かめる「投機的デコーディング」を試しま",
+        "4コアのクラウド CPU（Mac ではありません）で測ると、コードの修正は1.5〜2.1倍"
+      ]
+    },
+    {
+      "id": "498032fbb1f9",
+      "title": "How we exposed customer account details on December 30",
+      "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2027-01-01T23:18:18+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "Last updated: 12:51 UTC, January 1, 2027. We’ll update this page as the remaining work lands. On December 30, someone outside 37signals used one of our internal keys to read the details of 75,868 customer accounts from our billing system. We had put ",
+      "summary_bullets": [
+        "Last updated: 12:51 UTC, January 1, 2027. We’"
+      ]
+    },
+    {
+      "id": "55b1a925082f",
+      "title": "宇宙際タイヒミューラー理論の形式化とAIの性能の限界への挑戦 - 新一の「心の一票」：楽天ブログ",
+      "url": "https://plaza.rakuten.co.jp/shinichi0329/diary/202701010001/",
+      "source": "はてブ (IT/AI)",
+      "published_at": "2027-01-01T23:16:53+09:00",
+      "category": "ツール・活用",
+      "clean_desc": "2027.01.01 宇宙際タイヒミューラー理論の形式化とAIの性能の限界への挑戦 カテゴリ：研究関連の現状報告 そもそも理論の形式化にこれほど時間が掛かるのは何故か？ 昨年1月1日に公開したブログ記事（および新年のご挨拶）でもご報告した通り、一昨年（2025年）の後半以降、私は定理証明支援系ソフトLeanによる宇宙際タ...",
+      "summary_bullets": [
+        "2027.01.01 宇宙際タイヒミューラー理論の形式化とAIの性能の限界への挑戦 カテゴ",
+        "昨年1月1日に公開したブログ記事（および新年のご挨拶）でもご報告した通り、一昨年（2025"
+      ]
+    }
+  ]
+}
